@@ -1,0 +1,53 @@
+
+> fuse-agent-guard@1.0.0 test
+> node --test --test-isolation=none test/*.test.mjs
+
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_137.node'
+Require stack:
+- <project>/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- <project>/node_modules/ganache/dist/node/core.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+✔ model output retains exact decimal strings (0.700909ms)
+✔ model cannot bypass schema with numeric or excessive precision amounts (0.256917ms)
+✔ invalid chain, recipient, and fabricated decision rejected (2.429084ms)
+✔ ambiguous model response may ask clarification without payment (0.06121ms)
+✔ unconfigured model is explicit and does not fabricate inference (0.552375ms)
+✔ grounded selection retains exact source address and decimals (0.598619ms)
+✔ candidate scan rejects negative and excessive precision amounts (0.489148ms)
+▶ FUSE security and cross-chain local integration
+  ✔ authorized payment transfers exact amount (314.639679ms)
+  ✔ nonce replay rejected (326.516606ms)
+  ✔ forged signature cannot revoke (32.466144ms)
+  ✔ cross-chain signature rejected (28.585724ms)
+  ✔ unauthorized callback rejected (4.300358ms)
+  ✔ wrong reactive sender rejected through proxy (6.053418ms)
+  ✔ unauthorized react rejected (8.090144ms)
+  ✔ hard breach persists event without transferring (233.30505ms)
+  ✔ remote quota still allows conforming payment during propagation (256.001238ms)
+  ✔ coordinator and callbacks revoke remotely (182.621101ms)
+  ✔ revoked session cannot spend (29.4753ms)
+  ✔ fresh session unaffected by late callback (284.920016ms)
+  ✔ per-payment ceiling triggers incident in reverse direction (480.543566ms)
+  ✔ quota exhaustion does not revoke and cannot overspend (1217.790347ms)
+  ✔ old nonce cannot pay twice and local state is exported (15.779609ms)
+  ✔ owner can recover remaining tokens (168.831237ms)
+  ✔ invalid mandate leaves the active session unchanged (171.769497ms)
+  ✔ custom mandate is enforced and manual stop closes both vaults (562.047319ms)
+  ✔ failed local callback can resume without losing deduplicated request (512.13951ms)
+  ✔ unknown origin and invalid event topic cannot request callbacks (50.955128ms)
+  ✔ duplicate incidents do not queue callbacks; retries have time and count limits (892.23564ms)
+  ✔ expired signed intent cannot transfer or revoke (297.322744ms)
+  ✔ expired mandate is enforced on chain (172.884958ms)
+✔ FUSE security and cross-chain local integration (8189.816389ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8813.809785

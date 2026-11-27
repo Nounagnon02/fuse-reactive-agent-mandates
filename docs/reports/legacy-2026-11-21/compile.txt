@@ -1,0 +1,5 @@
+
+> fuse-agent-guard@1.0.0 compile
+> node scripts/compile.mjs
+
+Contracts compiled

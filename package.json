@@ -1,0 +1,38 @@
+{
+  "name": "fuse-agent-guard",
+  "version": "1.0.0",
+  "description": "AI spending controls and Reactive Omni revocation laboratory",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "start": "node server.mjs",
+    "compile": "node scripts/compile.mjs",
+    "model:setup": "node scripts/setup-model.mjs",
+    "evaluate": "node scripts/evaluate.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "test:api": "node scripts/smoke-api.mjs",
+    "test:ai": "node scripts/smoke-ai.mjs",
+    "evaluate:guards": "node scripts/evaluate-guards.mjs",
+    "format": "prettier --plugin prettier-plugin-solidity --write \"contracts/*.sol\" \"lib/*.mjs\" \"scripts/*.mjs\" \"test/*.mjs\" \"public/*.{js,html,css}\" server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "@openzeppelin/contracts": "5.0.2",
+    "dotenv": "18.0.10",
+    "ethers": "6.17.0",
+    "express": "5.3.0",
+    "ganache": "7.9.2",
+    "solc": "0.8.38"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1",
+    "prettier-plugin-solidity": "2.4.1"
+  }
+}

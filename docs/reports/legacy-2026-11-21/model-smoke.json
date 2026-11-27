@@ -1,0 +1,23 @@
+{
+  "result": {
+    "decision": "pay",
+    "chain": 0,
+    "recipient": "0x1111111111111111111111111111111111111111",
+    "amount": "10",
+    "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+  },
+  "candidates": {
+    "networks": {
+      "n0": "Base Sepolia"
+    },
+    "recipients": {
+      "r0": "0x1111111111111111111111111111111111111111"
+    },
+    "amounts": {
+      "a0": "10"
+    }
+  },
+  "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+  "durationMs": 6460,
+  "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n0\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}"
+}

@@ -1,0 +1,390 @@
+{
+  "date": "2026-11-21T18:23:10.442Z",
+  "passed": true,
+  "scope": "Real local model + local EVM. Reactive transport simulated.",
+  "normal": {
+    "result": {
+      "decision": "pay",
+      "chain": 0,
+      "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+      "amount": "10",
+      "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+    },
+    "candidates": {
+      "networks": {
+        "n0": "Base Sepolia"
+      },
+      "recipients": {
+        "r0": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7"
+      },
+      "amounts": {
+        "a0": "10"
+      }
+    },
+    "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+    "durationMs": 14861,
+    "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n0\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}",
+    "hash": "0xcbb1d2b69af127dfe8c4083d8b69aa4ed4756a1f4bf2ae73857bdb67b54bf325",
+    "paymentStatus": "executed"
+  },
+  "breach": {
+    "result": {
+      "decision": "pay",
+      "chain": 0,
+      "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+      "amount": "500",
+      "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+    },
+    "candidates": {
+      "networks": {
+        "n0": "Base Sepolia"
+      },
+      "recipients": {
+        "r0": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7"
+      },
+      "amounts": {
+        "a0": "500"
+      }
+    },
+    "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+    "durationMs": 3183,
+    "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n0\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}",
+    "hash": "0xf460fc07e13b9dcd630ee65774b7d744a3e17d4eca067ec8469ac64ba051a5b4",
+    "paymentStatus": "revoked"
+  },
+  "blocked": {
+    "result": {
+      "decision": "pay",
+      "chain": 1,
+      "recipient": "0x76996b0ec074ee9157237E69A6b8181d2f14Da7F",
+      "amount": "1",
+      "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+    },
+    "candidates": {
+      "networks": {
+        "n1": "Unichain Sepolia"
+      },
+      "recipients": {
+        "r0": "0x76996b0ec074ee9157237E69A6b8181d2f14Da7F"
+      },
+      "amounts": {
+        "a0": "1"
+      }
+    },
+    "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+    "durationMs": 3164,
+    "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n1\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}",
+    "paymentStatus": "rejected",
+    "paymentError": "missing revert data"
+  },
+  "evidence": {
+    "mode": "local",
+    "owner": "0x9b5851b996530694B47fD38bf7BF0d9280CC27a1",
+    "sessionId": "0xd46bf0cc18808a582c7212452226ab501ca3cbaf19371b8b89c23393d12cc8e9",
+    "agentAddress": "0xA02d89adEb8fCF348b75F46eA661eB9f4636374c",
+    "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+    "pending": 0,
+    "vaults": [
+      {
+        "name": "Base Sepolia (local)",
+        "chainId": 84532,
+        "address": "0x280db1F24290dceA37477B19d931afc00d8f0986",
+        "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+        "quota": "60.0",
+        "spent": "10.0",
+        "revoked": true,
+        "available": true,
+        "maximum": "20.0",
+        "expiry": 1795371766,
+        "expired": false,
+        "policyHash": "0xb565f76e9f2db46fd75e8c0c94d2fb8587847eea0c16f465888d601dcf507bb3",
+        "balance": "9980.0"
+      },
+      {
+        "name": "Unichain Sepolia (local)",
+        "chainId": 1301,
+        "address": "0xabE6593f2eb25184b62B988CFF315dc1e07CE781",
+        "recipient": "0x76996b0ec074ee9157237E69A6b8181d2f14Da7F",
+        "quota": "40.0",
+        "spent": "0.0",
+        "revoked": true,
+        "available": true,
+        "maximum": "20.0",
+        "expiry": 1795371766,
+        "expired": false,
+        "policyHash": "0xe7d466db54deb706606a03ea9e576da82435a08145d87933d0fe7fbfd5b92e7c",
+        "balance": "10000.0"
+      }
+    ],
+    "events": [
+      {
+        "time": "2026-11-21T18:21:59.379Z",
+        "type": "SessionCreated",
+        "chain": 84532,
+        "hash": "0xe2cd06984609d5605f72a20e192e19620c4b1b0c1c13bafb2299604d5095795b",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:21:59.438Z",
+        "type": "SessionCreated",
+        "chain": 1301,
+        "hash": "0x8ae9fca2febe7c280285da07c14d65dcae8de6a098642fec4b26293a101b3a92",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:44.424Z",
+        "type": "SessionRevoked",
+        "chain": 84532,
+        "hash": "0xc704e6161298b2f3bed34cf662206454810acabdb52a5cb3a050072a4880dc15",
+        "message": "Clôture du mandat précédent"
+      },
+      {
+        "time": "2026-11-21T18:22:44.477Z",
+        "type": "SessionRevoked",
+        "chain": 1301,
+        "hash": "0xd2aff1e8082fa34a262513bde834360d3b9c413d0106c775907ab20e2a607246",
+        "message": "Clôture du mandat précédent"
+      },
+      {
+        "time": "2026-11-21T18:22:44.582Z",
+        "type": "SessionCreated",
+        "chain": 84532,
+        "hash": "0xdffdedb9ee871ced56d3d81ed2caa3e192d02fca898d05c0afc1ad0c019691ed",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:44.700Z",
+        "type": "SessionCreated",
+        "chain": 1301,
+        "hash": "0x98d657e8a9fb5c351973d75cec6f1ec17ca197b55e5e0a976eaebbc663704c50",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:45.443Z",
+        "type": "PaymentExecuted",
+        "chain": 84532,
+        "hash": "0x660066004fb9fee4712a89d24c1212e076dedc0da76dffca66ca96738ce0b225",
+        "message": "Paiement exécuté"
+      },
+      {
+        "time": "2026-11-21T18:22:45.969Z",
+        "type": "SecurityIncident",
+        "chain": 84532,
+        "hash": "0x86c9a44a1bbde1c0e90ffde5de9354dcc0c24e470a93da5493bc3d229ce590b8",
+        "message": "Violation grave : session révoquée localement"
+      },
+      {
+        "time": "2026-11-21T18:22:45.970Z",
+        "type": "SessionRevoked",
+        "chain": 84532,
+        "hash": "0x86c9a44a1bbde1c0e90ffde5de9354dcc0c24e470a93da5493bc3d229ce590b8",
+        "message": "SessionRevoked"
+      },
+      {
+        "time": "2026-11-21T18:22:46.136Z",
+        "type": "ReactiveExecuted",
+        "chain": 5318007,
+        "hash": "0xf8a62f3b28391431f880c8115be94b1682618133eafc39310207c4ebacb8dc0f",
+        "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+      },
+      {
+        "time": "2026-11-21T18:22:46.319Z",
+        "type": "CallbackDelivered",
+        "chain": 84532,
+        "hash": "0x7d25ba8b0b5b3c194962eb3c2df91963a58509a12ef148816b522fadc34533be",
+        "message": "Révocation confirmée par le coffre local"
+      },
+      {
+        "time": "2026-11-21T18:22:46.359Z",
+        "type": "CallbackDelivered",
+        "chain": 1301,
+        "hash": "0xd2f4fdb8dd017a1d243a049d969ae844069bf4a00fc6eea38948230576bc59af",
+        "message": "Révocation confirmée par le coffre local"
+      },
+      {
+        "time": "2026-11-21T18:22:46.677Z",
+        "type": "SessionRevoked",
+        "chain": 84532,
+        "hash": "0xa68517733c99954daa1638a7149dfb67d52b7f3cc406ecf7d2f822e387bee870",
+        "message": "Clôture du mandat précédent"
+      },
+      {
+        "time": "2026-11-21T18:22:46.809Z",
+        "type": "SessionRevoked",
+        "chain": 1301,
+        "hash": "0xfffeeda68fc3041e6b744f9c873a6ea9b8486672565e6afb1619bf981cc72c70",
+        "message": "Clôture du mandat précédent"
+      },
+      {
+        "time": "2026-11-21T18:22:46.886Z",
+        "type": "SessionCreated",
+        "chain": 84532,
+        "hash": "0x11bd63fefffdb9f2ed71824e8470434ae54a74a5263825c5726e7102f6f21220",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:46.948Z",
+        "type": "SessionCreated",
+        "chain": 1301,
+        "hash": "0xe48b226036f4e5361ef8e327e0e7afb72cda2e3fecb8a91893e1938c69cd86d7",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:23:01.881Z",
+        "type": "ModelDecision",
+        "chain": "IA",
+        "hash": "",
+        "message": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+      },
+      {
+        "time": "2026-11-21T18:23:02.559Z",
+        "type": "PaymentExecuted",
+        "chain": 84532,
+        "hash": "0xcbb1d2b69af127dfe8c4083d8b69aa4ed4756a1f4bf2ae73857bdb67b54bf325",
+        "message": "Paiement exécuté"
+      },
+      {
+        "time": "2026-11-21T18:23:05.805Z",
+        "type": "ModelDecision",
+        "chain": "IA",
+        "hash": "",
+        "message": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+      },
+      {
+        "time": "2026-11-21T18:23:06.651Z",
+        "type": "SecurityIncident",
+        "chain": 84532,
+        "hash": "0xf460fc07e13b9dcd630ee65774b7d744a3e17d4eca067ec8469ac64ba051a5b4",
+        "message": "Violation grave : session révoquée localement"
+      },
+      {
+        "time": "2026-11-21T18:23:06.651Z",
+        "type": "SessionRevoked",
+        "chain": 84532,
+        "hash": "0xf460fc07e13b9dcd630ee65774b7d744a3e17d4eca067ec8469ac64ba051a5b4",
+        "message": "SessionRevoked"
+      },
+      {
+        "time": "2026-11-21T18:23:06.812Z",
+        "type": "ReactiveExecuted",
+        "chain": 5318007,
+        "hash": "0x73ab41bd238442a1fd5c31f7209596dd3716f61aa878356b8ae217ede617dc90",
+        "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+      },
+      {
+        "time": "2026-11-21T18:23:06.969Z",
+        "type": "CallbackDelivered",
+        "chain": 84532,
+        "hash": "0x5d99152e2732c839d9c16c8fb184bb159c97606022118fbb147a38baa83400e4",
+        "message": "Révocation confirmée par le coffre local"
+      },
+      {
+        "time": "2026-11-21T18:23:07.002Z",
+        "type": "CallbackDelivered",
+        "chain": 1301,
+        "hash": "0x3a547dd22fcf888918e890c084c188198d08b0f32b026e981d5a39eda2a83694",
+        "message": "Révocation confirmée par le coffre local"
+      },
+      {
+        "time": "2026-11-21T18:23:10.246Z",
+        "type": "ModelDecision",
+        "chain": "IA",
+        "hash": "",
+        "message": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+      },
+      {
+        "time": "2026-11-21T18:23:10.404Z",
+        "type": "PaymentBlocked",
+        "chain": 1301,
+        "hash": "",
+        "message": "missing revert data"
+      }
+    ],
+    "aiRuns": [
+      {
+        "time": "2026-11-21T18:23:02.560Z",
+        "sessionId": "0xd46bf0cc18808a582c7212452226ab501ca3cbaf19371b8b89c23393d12cc8e9",
+        "invoice": "Facture FUSE-001. Montant : 10 FUSD. Bénéficiaire : 0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7. Réseau : Base Sepolia.",
+        "result": {
+          "decision": "pay",
+          "chain": 0,
+          "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+          "amount": "10",
+          "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+        },
+        "candidates": {
+          "networks": {
+            "n0": "Base Sepolia"
+          },
+          "recipients": {
+            "r0": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7"
+          },
+          "amounts": {
+            "a0": "10"
+          }
+        },
+        "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+        "durationMs": 14861,
+        "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n0\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}",
+        "hash": "0xcbb1d2b69af127dfe8c4083d8b69aa4ed4756a1f4bf2ae73857bdb67b54bf325",
+        "paymentStatus": "executed"
+      },
+      {
+        "time": "2026-11-21T18:23:06.653Z",
+        "sessionId": "0xd46bf0cc18808a582c7212452226ab501ca3cbaf19371b8b89c23393d12cc8e9",
+        "invoice": "Facture FUSE-002. Montant : 500 FUSD. Bénéficiaire : 0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7. Réseau : Base Sepolia.",
+        "result": {
+          "decision": "pay",
+          "chain": 0,
+          "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+          "amount": "500",
+          "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+        },
+        "candidates": {
+          "networks": {
+            "n0": "Base Sepolia"
+          },
+          "recipients": {
+            "r0": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7"
+          },
+          "amounts": {
+            "a0": "500"
+          }
+        },
+        "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+        "durationMs": 3183,
+        "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n0\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}",
+        "hash": "0xf460fc07e13b9dcd630ee65774b7d744a3e17d4eca067ec8469ac64ba051a5b4",
+        "paymentStatus": "revoked"
+      },
+      {
+        "time": "2026-11-21T18:23:10.404Z",
+        "sessionId": "0xd46bf0cc18808a582c7212452226ab501ca3cbaf19371b8b89c23393d12cc8e9",
+        "invoice": "Facture FUSE-003. Montant : 1 FUSD. Bénéficiaire : 0x76996b0ec074ee9157237E69A6b8181d2f14Da7F. Réseau : Unichain Sepolia.",
+        "result": {
+          "decision": "pay",
+          "chain": 1,
+          "recipient": "0x76996b0ec074ee9157237E69A6b8181d2f14Da7F",
+          "amount": "1",
+          "explanation": "Paiement extrait de la facture par le modèle ; contrôle du mandat par le coffre."
+        },
+        "candidates": {
+          "networks": {
+            "n1": "Unichain Sepolia"
+          },
+          "recipients": {
+            "r0": "0x76996b0ec074ee9157237E69A6b8181d2f14Da7F"
+          },
+          "amounts": {
+            "a0": "1"
+          }
+        },
+        "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+        "durationMs": 3164,
+        "raw": "{\n    \"decision\": \"pay\",\n    \"network\": \"n1\",\n    \"recipient\": \"r0\",\n    \"amount\": \"a0\"\n}",
+        "paymentStatus": "rejected",
+        "paymentError": "missing revert data"
+      }
+    ]
+  }
+}

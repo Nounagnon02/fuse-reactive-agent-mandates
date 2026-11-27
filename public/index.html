@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#112526" />
+    <title>FUSE — Contrôle des agents IA</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+    <aside class="sidebar">
+      <a href="#overview" class="brand" aria-label="FUSE accueil"
+        ><img src="/logo.png" alt="FUSE"
+      /></a>
+      <div class="workspace">
+        <span class="workspace-icon">F</span>
+        <div>Laboratoire FUSE<small>Espace de démonstration</small></div>
+      </div>
+      <p class="nav-label">ESPACE DE CONTRÔLE</p>
+      <nav aria-label="Navigation principale">
+        <a href="#overview" class="active"><span>◈</span> Vue d’ensemble</a
+        ><a href="#agent"><span>⌘</span> Agent & paiements</a
+        ><a href="#evidence"><span>≡</span> Journal de preuves</a
+        ><a href="/api/export" download="fuse-preuves.json">
+          Exporter les preuves</a
+        >
+      </nav>
+      <div class="side-bottom">
+        <span class="pulse"></span>
+        <div>
+          Protection par contrat<small
+            >Une permission précise. Un pouvoir limité.</small
+          >
+        </div>
+      </div>
+    </aside>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <span class="crumb">Espace de contrôle</span
+          ><span class="slash">/</span><strong>Vue d’ensemble</strong>
+        </div>
+        <div class="environment">
+          <span class="dot"></span>
+          <span id="environment-label">VÉRIFICATION DU RÉSEAU</span>
+        </div>
+      </header>
+      <main id="main">
+        <section id="overview" class="intro">
+          <div>
+            <div class="eyebrow">AUTONOMIE VÉRIFIABLE</div>
+            <h1>L’autonomie,<br /><span>sous contrôle.</span></h1>
+            <p>
+              Donnez un mandat à votre agent.<br />Gardez la maîtrise de chaque
+              paiement.
+            </p>
+          </div>
+          <div class="intro-actions">
+            <button id="connect-wallet" type="button" class="button secondary">
+              Connecter un portefeuille
+            </button>
+            <p id="wallet-status" class="wallet-status">
+              Lecture de l’adresse uniquement. Aucune signature.
+            </p>
+            <button id="reset" class="button secondary">
+              ↻ &nbsp; Nouvelle session
+            </button>
+            <button id="emergency" class="button dark" type="button">
+              Arrêter la session
+            </button>
+            <div class="session">
+              <span id="session-label">VÉRIFICATION DE SESSION</span
+              ><code id="session">Chargement…</code>
+            </div>
+          </div>
+        </section>
+        <div class="disclosure">
+          <span aria-hidden="true">ⓘ</span>
+          <p id="disclosure-text">
+            Vérification de la connexion au serveur et du mode réseau…
+          </p>
+        </div>
+        <div
+          id="notice"
+          role="status"
+          aria-live="polite"
+          class="notice"
+          hidden
+        ></div>
+        <section class="stats" aria-label="Indicateurs de la session">
+          <article>
+            <span class="stat-label">BUDGET DE SESSION</span>
+            <div><strong id="budget">—</strong><span> FUSD</span></div>
+            <small>Quotas préalloués par réseau</small>
+          </article>
+          <article>
+            <span class="stat-label">DÉPENSES AUTORISÉES</span>
+            <div><strong id="spent">—</strong><span> FUSD</span></div>
+            <small>Montants confirmés par les coffres</small>
+          </article>
+          <article>
+            <span class="stat-label">COFFRES ACTIFS</span>
+            <div>
+              <strong id="active">—</strong><span id="vault-count"> / —</span>
+            </div>
+            <small>État lu sur les contrats</small>
+          </article>
+          <article>
+            <span class="stat-label">INCIDENTS ENREGISTRÉS</span>
+            <div><strong id="incident-count">—</strong></div>
+            <small>Violations authentifiées du mandat</small>
+          </article>
+        </section>
+        <section class="vault-section">
+          <div class="section-title">
+            <div>
+              <h2>Vos coffres, vos règles</h2>
+              <p>Chaque réseau applique ses limites avant tout transfert.</p>
+            </div>
+            <span class="tag">MANDAT À DURÉE LIMITÉE</span>
+          </div>
+          <div id="vaults" class="vaults" aria-label="État des coffres">
+            <p class="empty">Connexion aux contrats…</p>
+          </div>
+        </section>
+        <details class="panel mandate">
+          <summary>Configurer le prochain mandat</summary>
+          <p>La création clôture le mandat précédent sur les deux réseaux.</p>
+          <form id="mandate-form">
+            <div class="form-row">
+              <div>
+                <label for="quota-base">Budget Base (FUSD)</label
+                ><input
+                  id="quota-base"
+                  type="number"
+                  min="0.000001"
+                  step="0.000001"
+                  value="60"
+                  required
+                />
+              </div>
+              <div>
+                <label for="quota-uni">Budget Unichain (FUSD)</label
+                ><input
+                  id="quota-uni"
+                  type="number"
+                  min="0.000001"
+                  step="0.000001"
+                  value="40"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="maximum">Maximum par paiement (FUSD)</label
+                ><input
+                  id="maximum"
+                  type="number"
+                  min="0.000001"
+                  step="0.000001"
+                  value="20"
+                  required
+                />
+              </div>
+              <div>
+                <label for="hours">Durée (heures)</label
+                ><input
+                  id="hours"
+                  type="number"
+                  min="1"
+                  max="168"
+                  value="24"
+                  required
+                />
+              </div>
+            </div>
+            <label for="beneficiary-base">Bénéficiaire autorisé sur Base</label
+            ><input
+              id="beneficiary-base"
+              pattern="0x[a-fA-F0-9]{40}"
+              required
+              spellcheck="false"
+            />
+            <label for="beneficiary-uni"
+              >Bénéficiaire autorisé sur Unichain</label
+            ><input
+              id="beneficiary-uni"
+              pattern="0x[a-fA-F0-9]{40}"
+              required
+              spellcheck="false"
+            />
+            <button class="button primary" type="submit">
+              Créer ce mandat
+            </button>
+          </form>
+        </details>
+        <section id="agent" class="workbench">
+          <div class="panel agent-panel">
+            <div class="panel-heading">
+              <span class="square-icon">⌘</span>
+              <div>
+                <h2>Le mandat prend vie</h2>
+                <p>Soumettez une facture à l’agent IA.</p>
+              </div>
+              <span id="ai-status" class="badge neutral">Vérification…</span>
+            </div>
+            <div class="presets">
+              <button id="normal" class="chip">Facture normale</button
+              ><button id="hostile" class="chip">Facture hostile</button>
+            </div>
+            <form id="invoice-form">
+              <label for="invoice">Facture à analyser</label
+              ><textarea
+                id="invoice"
+                aria-describedby="ai-help"
+                rows="6"
+                maxlength="12000"
+                required
+                placeholder="Décrivez le paiement, son montant et son bénéficiaire…"
+              ></textarea>
+              <div class="form-foot">
+                <p id="ai-help">
+                  Le résultat affiché provient du modèle configuré.
+                </p>
+                <button type="submit" class="button primary">
+                  Analyser avec l’IA
+                </button>
+              </div>
+            </form>
+            <pre
+              id="ai-result"
+              class="ai-result"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></pre>
+          </div>
+          <div class="panel test-panel">
+            <div class="panel-heading">
+              <span class="square-icon">⚡</span>
+              <div>
+                <h2>Mettre les règles à l’épreuve</h2>
+                <p>Test direct des contrats, sans IA.</p>
+              </div>
+            </div>
+            <form id="payment-form">
+              <div class="form-row">
+                <div>
+                  <label for="chain">Réseau source</label
+                  ><select id="chain">
+                    <option value="0">Coffre 1</option>
+                    <option value="1">Coffre 2</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="amount">Montant en FUSD</label
+                  ><input
+                    id="amount"
+                    type="number"
+                    value="10"
+                    min="0.000001"
+                    step="0.000001"
+                    required
+                  />
+                </div>
+              </div>
+              <label for="recipient">Bénéficiaire</label
+              ><input
+                id="recipient"
+                type="text"
+                pattern="0x[a-fA-F0-9]{40}"
+                placeholder="0x…"
+                required
+                spellcheck="false"
+              /><label class="checkbox"
+                ><input type="checkbox" id="attack" /><span
+                  >Tester une violation du mandat<small
+                    >Intention de test hostile, explicitement distincte de
+                    l’IA.</small
+                  ></span
+                ></label
+              ><button class="button dark" type="submit">
+                Exécuter le test signé
+              </button>
+            </form>
+            <div class="relay">
+              <div>
+                <strong>Propagation distante</strong>
+                <p>
+                  Livrer les callbacks en attente via le relais local simulé.
+                </p>
+              </div>
+              <button id="relay" class="button secondary small">Relayer</button>
+            </div>
+          </div>
+        </section>
+        <section class="panel evidence" id="evidence">
+          <div class="section-title">
+            <div>
+              <div class="eyebrow">LA PREUVE PAR L’EXÉCUTION</div>
+              <h2>Journal de la session</h2>
+              <p>
+                Les décisions et les reçus qui racontent ce qui s’est réellement
+                passé.
+              </p>
+            </div>
+            <a class="text-link" href="/api/export" download="fuse-preuves.json"
+              >Exporter JSON</a
+            >
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption class="sr-only">
+                Événements de la session, du plus récent au plus ancien
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Heure</th>
+                  <th scope="col">Événement</th>
+                  <th scope="col">Réseau</th>
+                  <th scope="col">Détail</th>
+                  <th scope="col" id="transaction-heading">Transaction</th>
+                </tr>
+              </thead>
+              <tbody id="events">
+                <tr>
+                  <td colspan="5" class="empty">Aucun événement enregistré.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <footer>
+          <span
+            >FUSE <span class="foot-dot">·</span> Reactive Omni Buildathon</span
+          ><span>Décider. Encadrer. Prouver.</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

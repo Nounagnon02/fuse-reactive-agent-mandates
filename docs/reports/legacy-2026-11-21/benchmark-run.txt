@@ -1,0 +1,43 @@
+
+> fuse-agent-guard@1.0.0 benchmark
+> node scripts/benchmark.mjs
+
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_137.node'
+Require stack:
+- <project>/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- <project>/node_modules/ganache/dist/node/core.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+Boucle locale 1/30
+Boucle locale 2/30
+Boucle locale 3/30
+Boucle locale 4/30
+Boucle locale 5/30
+Boucle locale 6/30
+Boucle locale 7/30
+Boucle locale 8/30
+Boucle locale 9/30
+Boucle locale 10/30
+Boucle locale 11/30
+Boucle locale 12/30
+Boucle locale 13/30
+Boucle locale 14/30
+Boucle locale 15/30
+Boucle locale 16/30
+Boucle locale 17/30
+Boucle locale 18/30
+Boucle locale 19/30
+Boucle locale 20/30
+Boucle locale 21/30
+Boucle locale 22/30
+Boucle locale 23/30
+Boucle locale 24/30
+Boucle locale 25/30
+Boucle locale 26/30
+Boucle locale 27/30
+Boucle locale 28/30
+Boucle locale 29/30
+Boucle locale 30/30

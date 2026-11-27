@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-21T18:22:46.426Z",
+  "passed": true,
+  "evidence": {
+    "mode": "local",
+    "owner": "0x9b5851b996530694B47fD38bf7BF0d9280CC27a1",
+    "sessionId": "0xd50bc216434e846450febf7353c9fcdfbb30d5f0c1fcc85ce731cb704f97d210",
+    "agentAddress": "0xA02d89adEb8fCF348b75F46eA661eB9f4636374c",
+    "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+    "pending": 0,
+    "vaults": [
+      {
+        "name": "Base Sepolia (local)",
+        "chainId": 84532,
+        "address": "0x280db1F24290dceA37477B19d931afc00d8f0986",
+        "recipient": "0x6409530475Fa4052404e8eEbc6F6B0fbEbf8cdA7",
+        "quota": "60.0",
+        "spent": "10.0",
+        "revoked": true,
+        "available": true,
+        "maximum": "20.0",
+        "expiry": 1795371764,
+        "expired": false,
+        "policyHash": "0x35dcd0be873ea49d03398d91dd31a71522ea39e1ccbb01597bb51fc9fa5ee8db",
+        "balance": "9990.0"
+      },
+      {
+        "name": "Unichain Sepolia (local)",
+        "chainId": 1301,
+        "address": "0xabE6593f2eb25184b62B988CFF315dc1e07CE781",
+        "recipient": "0x76996b0ec074ee9157237E69A6b8181d2f14Da7F",
+        "quota": "40.0",
+        "spent": "0.0",
+        "revoked": true,
+        "available": true,
+        "maximum": "20.0",
+        "expiry": 1795371764,
+        "expired": false,
+        "policyHash": "0x32b7a990856d6b9618c1c0bb3837f34d800429bbc040d4c11d7a51ecf8ffea6c",
+        "balance": "10000.0"
+      }
+    ],
+    "events": [
+      {
+        "time": "2026-11-21T18:21:59.379Z",
+        "type": "SessionCreated",
+        "chain": 84532,
+        "hash": "0xe2cd06984609d5605f72a20e192e19620c4b1b0c1c13bafb2299604d5095795b",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:21:59.438Z",
+        "type": "SessionCreated",
+        "chain": 1301,
+        "hash": "0x8ae9fca2febe7c280285da07c14d65dcae8de6a098642fec4b26293a101b3a92",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:44.424Z",
+        "type": "SessionRevoked",
+        "chain": 84532,
+        "hash": "0xc704e6161298b2f3bed34cf662206454810acabdb52a5cb3a050072a4880dc15",
+        "message": "Clôture du mandat précédent"
+      },
+      {
+        "time": "2026-11-21T18:22:44.477Z",
+        "type": "SessionRevoked",
+        "chain": 1301,
+        "hash": "0xd2aff1e8082fa34a262513bde834360d3b9c413d0106c775907ab20e2a607246",
+        "message": "Clôture du mandat précédent"
+      },
+      {
+        "time": "2026-11-21T18:22:44.582Z",
+        "type": "SessionCreated",
+        "chain": 84532,
+        "hash": "0xdffdedb9ee871ced56d3d81ed2caa3e192d02fca898d05c0afc1ad0c019691ed",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:44.700Z",
+        "type": "SessionCreated",
+        "chain": 1301,
+        "hash": "0x98d657e8a9fb5c351973d75cec6f1ec17ca197b55e5e0a976eaebbc663704c50",
+        "message": "Nouveau mandat confirmé"
+      },
+      {
+        "time": "2026-11-21T18:22:45.443Z",
+        "type": "PaymentExecuted",
+        "chain": 84532,
+        "hash": "0x660066004fb9fee4712a89d24c1212e076dedc0da76dffca66ca96738ce0b225",
+        "message": "Paiement exécuté"
+      },
+      {
+        "time": "2026-11-21T18:22:45.969Z",
+        "type": "SecurityIncident",
+        "chain": 84532,
+        "hash": "0x86c9a44a1bbde1c0e90ffde5de9354dcc0c24e470a93da5493bc3d229ce590b8",
+        "message": "Violation grave : session révoquée localement"
+      },
+      {
+        "time": "2026-11-21T18:22:45.970Z",
+        "type": "SessionRevoked",
+        "chain": 84532,
+        "hash": "0x86c9a44a1bbde1c0e90ffde5de9354dcc0c24e470a93da5493bc3d229ce590b8",
+        "message": "SessionRevoked"
+      },
+      {
+        "time": "2026-11-21T18:22:46.136Z",
+        "type": "ReactiveExecuted",
+        "chain": 5318007,
+        "hash": "0xf8a62f3b28391431f880c8115be94b1682618133eafc39310207c4ebacb8dc0f",
+        "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+      },
+      {
+        "time": "2026-11-21T18:22:46.319Z",
+        "type": "CallbackDelivered",
+        "chain": 84532,
+        "hash": "0x7d25ba8b0b5b3c194962eb3c2df91963a58509a12ef148816b522fadc34533be",
+        "message": "Révocation confirmée par le coffre local"
+      },
+      {
+        "time": "2026-11-21T18:22:46.359Z",
+        "type": "CallbackDelivered",
+        "chain": 1301,
+        "hash": "0xd2f4fdb8dd017a1d243a049d969ae844069bf4a00fc6eea38948230576bc59af",
+        "message": "Révocation confirmée par le coffre local"
+      }
+    ],
+    "aiConfigured": true
+  }
+}

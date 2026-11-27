@@ -1,0 +1,7 @@
+Téléchargement/chargement du modèle CPU : onnx-community/Qwen2.5-0.5B-Instruct
+Modèle chargé.
+{
+    "invoice": {
+        "amount": "$10"
+    }
+}

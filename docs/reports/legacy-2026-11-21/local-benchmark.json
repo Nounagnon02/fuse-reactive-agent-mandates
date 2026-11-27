@@ -1,0 +1,849 @@
+{
+  "mode": "LOCAL ONLY - not Reactive public latency",
+  "date": "2026-11-21T14:21:48.447Z",
+  "n": 30,
+  "medianMs": 88.77380799999992,
+  "p95Ms": 129.52438299999994,
+  "rows": [
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0xd20e896ea1ce5cea4dae8009623c4acfbfd64b9e069eb26ae84f2e61f387799a",
+      "localRelayMs": 112.1537400000002,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:38.513Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xf296f680aba380d489004d9ad83bff0a001e9875251f8138a8a00753e3daaa75",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:38.561Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xbca0d3d58306232f3ae88741475150c72990af3b9af93f65bda99803069042f1",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:38.582Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x37b94e497158b72cf27e111b906e19b54d56a4b38db9e6c4295f8b7fc2e92bb4",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x33fecdef79e83b063a0544a74eafaa74cae6d73f932d8d46365027723eff162f",
+      "localRelayMs": 89.67963299999974,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:38.919Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xfd1753e4895e3db885b44ec24402f9e71be5e0aa64cb94f48c272360f2e8de8a",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:38.937Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x0ece42fd75adae3df7716cd593bc9acd05e68a46e4759081c3d426c1019b23df",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:38.976Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x9139cdbefa5eaf26c03afe2bbe72428ce58af2ecce8a97ff243c9f0a6231c8ef",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0xdc395567d016de54c92737c0629269f17045dc99188625e807d510f934490e85",
+      "localRelayMs": 118.14354100000037,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:39.287Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x0d91c565793250a1bbe414de47b47e65a794b1aa44c0b04fa0be01f4cd06196b",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:39.332Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x3fe6fc808d94a0e7a88a7c7348b14cb9065b75de29e32019a1c36704bee4c085",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:39.348Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x8d165f9cdee3d28b9bcbd6336fb776f6d00497f5477322a8e351a1a53362a78a",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0xe683fe04a3a64b4c055bf714b830f8bd9f4f80a474199eced02d64437ac0af85",
+      "localRelayMs": 93.2958220000005,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:39.621Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x39191ad3703b03b533480d438e15064514933f88c0c363b685d389826631da16",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:39.638Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xd9b0fcc56e223f111fa80e4819483aee838c708a4a15d7dcc08225e4c1de888f",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:39.687Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xee0bd2304ba0eb80331facc57693d1ca16af4a5aa5adaa8cf60da63c67eb2553",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x9f6fb54a19d11290a80ae20d1c0f53b6de5d48a07636eb508b0b34095519314d",
+      "localRelayMs": 83.36396999999943,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:39.939Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x84192ae54fb6878d9de8babd384909fd884b1ea0d813deba826ee7ef4c562e27",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:39.978Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xe8011f13ab0d7f4049194ba12e7b48490667d54a298fa149d981e76e4640491b",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:39.993Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xa94f9c79683ad0409e7bf6c603f83fef14c3913ce4a832c1f83506dda5307f20",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0xe3afc4d2020b20dd69abb964afd4301d56c6b2e20c6074948621aa9877cc52a4",
+      "localRelayMs": 80.81855700000051,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:40.241Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xd94e5bf74145c6c47a2f7b50271ac7cee79712added7241a888d65c39b5c5fbc",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:40.256Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xfc6eb969da85a241603ffd13accde4c63e6f1d1c66c18b70a252f3bc562b7a71",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:40.294Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x13bac65ab7b2af62fc4aa5541bcfbb5285fd8206ba72c9826694fb28bf63366e",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x970b679c472ea3be17a011d7f8fd2cadfdd3ff7dd6a11f16a07af7ad8fa5d87f",
+      "localRelayMs": 79.68504799999937,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:40.533Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x3e3f58631065655d519a82a28e7e2d9cab3439d40765f1c31428029d2eef3203",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:40.571Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x2fff03f92691521c640c49b3821b270a23584e684bb48356c8c837e0295e72e0",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:40.585Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xb9e3ed00ef7751fbaece70cd0bbf708e3d25f4f6c428edc08856a8b78b510583",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0xc6d43c4df555444e3e431456af395f03ae78557c838ff398c7a6b29bbd56e8bf",
+      "localRelayMs": 86.08166999999958,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:40.844Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xe98c58f639be2318c7bcc1ae7eb9aa3f0196fda539b0247e3ff2e59cc5cb4395",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:40.860Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xacb1832ab7c38db9874a0dc61f65c0c1de8f8356e5d85f2f58b2375389a44768",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:40.900Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x1c0aac2674ecb2d3dcfe6d4bb17681030d0982d3e5ad161da83e5ad37e9347af",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0xb80532cc4d486ebe5293d14fe94e9e78577d9ee9aa4f8a29d80db31feb5382f0",
+      "localRelayMs": 92.93017399999917,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:41.200Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xb9ebe617269f3ccd241383e036e246ed70bc0c3d046aa5c1c979770b4150873a",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:41.247Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xc7b38799a6048badc794068778a310fafcf4df0e4bd685ac8d37446c247593cc",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:41.263Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xdccbcff23cb486968ec6ccbbd14033d5dc577a968e50dc72b0aa32318e5c1920",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x8be0e10c6abc2cf7727f7326a6b87d7d9c69d2223ef4af64b6291e83cc8d34d0",
+      "localRelayMs": 100.25411299999996,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:41.556Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xb4cace0328b95852e6125c32c092150b3096cb7af257acfd50cf87ab011b393f",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:41.571Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xa49a76295127a6ffd94d3744524f45e28a8916c9cc827af522866389a2704d0d",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:41.619Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xc0f1125b3d8a61ca3f8452803c956a133ec4ef2ce3acee7e8c9f37402a048bbd",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x62249fa0d9178d398f6000af7162ec231b72f220edf3a34e00553877c99a0c68",
+      "localRelayMs": 87.58189000000039,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:41.905Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x8de80dd772775f2b952b693070aa7b7da180300b9d02d608ec3e6a09187fd74f",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:41.946Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x10805aaa3b8cd3fc094e92b9a2188938e8dd1e4f94c3157790ddf117116ee086",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:41.965Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x045f0c5c0e485f926e611b1656449a641478839c98844c81563e2b4eebc3b03b",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x99726892b40d0a4ef715114a31c565d5619e464057223f447dee155baf062d41",
+      "localRelayMs": 130.63140899999962,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:42.215Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x3322b7cecffb8ef1814a898bd55b1ef15133f1dcccd8b57ea80efc1434cc0319",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:42.244Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x1516903db87c7fb2d6b5c1ef20ea3752b36f57fb58b32c69d59b64f945ddeb13",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:42.315Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x667cc8249083dc0e8a9067177d4bb4f9f82b1bf38d46aa0d434ca9d01913bf42",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x469df8c5482bc9ba3bcb5fa14acce3de7835bc7f668d06fa8d8e97d19205bdce",
+      "localRelayMs": 90.45475799999986,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:42.682Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x751cf8cb5118383227f77fd51927df3bc2ba9e8855b92af2bf4c6a18aa50d939",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:42.722Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xe05fd8c69104710ab0b2e008b3f9dca9c4e973f82f3411dec4f49a3b61402a8f",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:42.738Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x28ac924a89a623c7882a49c11ee55f236e7d62d9f98bab5fa2c544d342e59d3b",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x48bb0bbbd4916143040bfea4fe23c4d75b9e535c313cb7be3eb35e66b03688df",
+      "localRelayMs": 89.40973699999995,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:43.022Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xb927747cad6067f5a5fca9f83ad7d0f0dc974ff0c87510b5ab26bd538cc9a0d0",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:43.038Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x9b0bcd2705ce7f12858db4cbdfea3cc7331851efe11ed8d8124ff5326862268e",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:43.078Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xa9b90605525e16cd79e1039f2b6e7140d72c564535ffe39524563fa1fc49b2f9",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x6f9167d04d539d35177caa7322ead90930319aefae85b75a490ff6f577436d8b",
+      "localRelayMs": 90.31799000000046,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:43.368Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xfa0ba29b5f5404588e89a2e0fc08cb1eba700322ed6a3140d78ece623fae87f2",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:43.408Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x77250894d14b8c7a26006bcd41219cfe00b90afeae11989581792eb1fa644fb1",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:43.428Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x35186cd9e80050366f5a35f180cf9ef59d44f3456c3f25879ccb036fbc53193f",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x26fb2652cf9c90b8e949dd4a55871615103b38230e579d7fbe77c36f51e27900",
+      "localRelayMs": 81.77722999999878,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:43.697Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x3efb01fea1396f3f50c11e4736f5f4c3bd76a2c33b2194e63fe276295c2e95c9",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:43.711Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xacba17af0ff9440e99f81af7591df5b39030a0828da7dcb91788e90ad07b570f",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:43.749Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xc602c15525ecc09733947ae4f5318aff6180a3a134d7e682947b236678d01ae2",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x8283459c3715905b73938699dfb536542aeb1e79e8359156a10237fa11a99126",
+      "localRelayMs": 83.28593700000056,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:44.016Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x087ab8452cbdb0c37003f5b5be757d5b45854be1ef6425ad801217397b027d69",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:44.055Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x969fd4e0929c566331dd518896115c726ca0665bde4c936ce7c2f195e25c2e5c",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:44.069Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x864b6ddff8ed9059158bc8110bfcb479629cfc34545f33b305dba51377230236",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x3b6a1b19fb653cdbde0df9ffa7a339d4fe6dffcc0405d33fcaddc8fc5dd52989",
+      "localRelayMs": 85.39414300000135,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:44.335Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xfa2eed6806f03feef10ae07a541d4541aa9232ef5b5d5fdeb8e9183bd31fa65e",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:44.350Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x34bf7e78bae3bd09c60b14046cd8005bdbe8e591470a7a73efc0593124a708b4",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:44.392Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x9a4aa80c82703d5f0837c885ad0ad393aa2bb81421ddf44f5c708853ccdbefb2",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x379877e323ee13113434f362d2ccc2f187de88fa9cd7d276b9334dbd5638bb1a",
+      "localRelayMs": 82.30753399999958,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:44.653Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xe3dbe668996007744549d256421e851bf09bece60b16d8e16cdfc15e1cf389fc",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:44.693Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x08172d4a5cb35d127289136b770b3fac6294d43f71e99eb59ab39d1b93bbbdd6",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:44.707Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x5e11dd81aa224a20a149ad57cad06524e911fce0b50bff1d6808c6399a68ae7e",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x49590ebb8a0ce5ba3f2afe6c1008f87b9d934d377d9a2e8603f93400b05d14e8",
+      "localRelayMs": 104.77495700000145,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:44.957Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x074d2705c66f2b9b2f4b5841b1a9ac6460012841e4d722dd0b74319ba0b7886f",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:44.990Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x661fa0e5d8948b6f518369bb65b37587eea5cdc040824160a0a37a71f09ca394",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:45.031Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x87f25066476809b6761ddb00cef19bc9340718bda4b68fd5c4d2a05bb122686f",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x42ab9bd9018e9bc4a6b4ef17b1a91755f786043a351201f9cf8337aacc75d8e3",
+      "localRelayMs": 83.25935899999968,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:45.290Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x4374f4cea9d82327f4292ec47d4b6fdf860823f6721d6be163082b1512551468",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:45.330Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xbfa2c5321a53cfca69d44d77b20cf89040921c32fe3818a084cc60e906d55b21",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:45.344Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x49e95807e4736de438eefa7fb871b03802e241d33c0142b7f6f71ee349690042",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x730393c2f1285eefc4e6122e34bdf223f9a5e3af518c421b2b8473cdbb11d061",
+      "localRelayMs": 129.52438299999994,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:45.696Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x29ecd20c6fa6ef70f4ef219a6a9a079ad2d9c58beec257cf28cacd127db731da",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:45.719Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xbf871331734aa7a7d71b022950be223cb1aeecfacbc2a239073f86f20fbaacbd",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:45.777Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xcffcfc4225b164c8f50e6ecef59780e93e115ffa15b13d2d0b283159939fed80",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x4504c0c2c46f4217a78943114dc74e44b060ac9b8118b896da2ec838e05f1410",
+      "localRelayMs": 103.43677500000013,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:46.141Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x319d8b67ded89306ddc2bb72317c9aa34c55540ea8ea315dd339f90df23671c2",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:46.185Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x7121d9df36942f59e17f26ba71fe1cd65488dd65c394f73aad0bfbd44a644f46",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:46.200Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x98443013463affb792f70f775b5d772cacd2e51f7a3f610be04567d4e32399e4",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0xd7449d8f4c3d01bc52b6c9a0ef39db83e14846546ee359547ca3f6c076151ee3",
+      "localRelayMs": 89.87151699999959,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:46.480Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x8b85212058e40ca9d67f4adda8b2c44e3c93e4a3fbd00a8b2a78b8574730f342",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:46.496Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x8a32b99b9dbd45e9c32fd202878a156a8df0ac718994299275f55b3f0c8db05a",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:46.537Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xdf20284470eb7bfd13937b9a32a84f9e645be7e8a3917c7d53f9ccca6f4b20f3",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0xae9d34eea873056147edba0131269d02464a6aeef90f4f80161c3d48389b57c9",
+      "localRelayMs": 88.18918099999973,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:46.824Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x072ff3a99c2add1647ac7095729c2fd9f92ffcb75397fb43fe08b8dc74a3b2af",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:46.867Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x42424c74c5303463f3143dbb0fb3ee16dda98851174d4c440400cf94a7f5c6f3",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:46.882Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x0e4c0c153fcb312d05fecfb211ba389dae8c4b91eb59e97b6f0d557094216654",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x9517eafd8cac1ddba0b5664c134ea7087bc2404c9438830dd3358f8d1a148f8e",
+      "localRelayMs": 89.3584350000001,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:47.159Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x724245f81392ea7f5acf31754453b305ddeb8eb69b64a92b0895c8b4a449ae65",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:47.174Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xbc07b3f405767a9af547a7779c9de7d2e87a515818cf2b667b168d2fc9a4c44d",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:47.212Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xb23be171685b1b9fa75f0327a8c9d9a339790410a2296a52e9dd1cc7de4e8519",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0xa52c677e7a199e4edc0f296333ada42906d3ac36175c54c2230a009f20d28726",
+      "localRelayMs": 86.02583599999889,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:47.475Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x70387922f8bc05f425354aa8f51397e6c0c7b1dce7d4ed56eb13c477b3e82908",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:47.516Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xf91cea0510649b5b40990f982492434d631cedcae8e1058a2dca6d87b9a80d7c",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:47.532Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x830c22b3e5de1b08a83da2843df587ff4b5de7c38cca6b7040529a360c1455a3",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x47feca3952c47a441e68fccab8fcce08e49c96aa9d29d7e726f95cbfda5d9c57",
+      "localRelayMs": 80.64781000000039,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:47.780Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x92d524106470ae72df27f06dfe7121fa6c018b5d9fde9a13c4ad420651b235ff",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:47.795Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x502431ed2d0c9077ee783c5bd298c1d08c4b661630977be6715ac080b1a5c3bf",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:47.830Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0x29d9f1e9e60722bac141e2693def3b3a231bbb0f83505cbe7179a1f5e9678d56",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Base → Unichain",
+      "sourceHash": "0x26cfd8e85b90fe962fd7823c5b70264d1d8265d8671d147e3160c150ca35ced5",
+      "localRelayMs": 78.4148069999992,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:48.078Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0x4341e6b8b0321a5fbb9adc525b56e1934458956c488ce8b11d3d4792821187fe",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:48.116Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0x9e7a8e70bd7ffae489bfc4165c2571e313cb6d3159c91c64787519942a3b1662",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:48.129Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xe1115729866faf51204fb5ba501e61b8cf330addf0b90bd4c97862288815f25e",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    },
+    {
+      "direction": "Unichain → Base",
+      "sourceHash": "0x59c5a0497eb7e7fa0adbf23c6453db82b8600fd78825d23d246213c06aa542b2",
+      "localRelayMs": 80.81187300000056,
+      "events": [
+        {
+          "time": "2026-11-21T14:21:48.395Z",
+          "type": "ReactiveExecuted",
+          "chain": 5318007,
+          "hash": "0xbdfa323faf8781d7a3aec916514a01d74f2004a1218293b26a8f8461b79723d6",
+          "message": "Coordinateur exécuté sur EVM locale ; transport Reactive simulé"
+        },
+        {
+          "time": "2026-11-21T14:21:48.409Z",
+          "type": "CallbackDelivered",
+          "chain": 84532,
+          "hash": "0xf8d9a89beb388c0fe0e048413a006b4a407123d9ea85cb688a100e01959ef898",
+          "message": "Révocation confirmée par le coffre local"
+        },
+        {
+          "time": "2026-11-21T14:21:48.446Z",
+          "type": "CallbackDelivered",
+          "chain": 1301,
+          "hash": "0xe5e57ef5287e76bc1409cf698f81af5b1d7f06a45dc8c1ada88ddbf1583603ec",
+          "message": "Révocation confirmée par le coffre local"
+        }
+      ]
+    }
+  ]
+}
