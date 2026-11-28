@@ -6,7 +6,8 @@ import express from "express";
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
 import { loadServiceEnv } from "./lib/config.mjs";
-import { infer, configured } from "./lib/agent.mjs";
+import { infer, configured, strategy, modelKey } from "./lib/agent.mjs";
+import { MODELS } from "./lib/models.mjs";
 import { payProposal, signedViolation } from "./lib/service.mjs";
 
 export function createApp(e, api, { port, runsFile = "data/ai-runs.jsonl" } = {}) {
@@ -49,7 +50,8 @@ export function createApp(e, api, { port, runsFile = "data/ai-runs.jsonl" } = {}
 
   app.get("/api/state", async (req, res, next) => {
     try {
-      res.json({ ...(await api.state(e)), aiConfigured: configured() });
+      const m = MODELS[modelKey()];
+      res.json({ ...(await api.state(e)), aiConfigured: configured(), extractor: strategy(), model: strategy() === "rules" ? null : { id: m.id, revision: m.revision } });
     } catch (err) {
       next(err);
     }
@@ -103,6 +105,9 @@ export function createApp(e, api, { port, runsFile = "data/ai-runs.jsonl" } = {}
         return failed;
       }
       const response = {
+        strategy: run.strategy,
+        rules: run.rules,
+        modelDecision: run.modelDecision,
         model: run.model,
         durationMs: run.durationMs,
         raw: run.raw,
