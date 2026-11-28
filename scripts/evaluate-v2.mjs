@@ -49,24 +49,39 @@ async function legacy05(text) {
 }
 
 const results = [];
-const modelCache = {};
+// Checkpoint of model outputs so that a crash (e.g. out of memory) does not lose finished inferences.
+const cacheFile = `data/eval-cache-${SET}-${sha256.slice(0, 12)}.json`;
+const modelCache = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, "utf8")) : {};
+const checkpoint = () => {
+  fs.mkdirSync("data", { recursive: true });
+  fs.writeFileSync(cacheFile, JSON.stringify(modelCache));
+};
 for (const sys of SYSTEMS) {
   for (const c of cases) {
     const t0 = Date.now();
     const a = analyse(c.text);
-    let d, raw = null;
+    let d, raw = null, ms = null;
     if (sys === "first") d = firstCandidate(a);
     else if (sys === "rules") d = rulesDecision(a);
-    else if (sys === "legacy05") ({ decision: d, raw } = await legacy05(c.text));
+    else if (sys === "legacy05") {
+      modelCache["legacy05" + c.id] ??= await legacy05(c.text);
+      checkpoint();
+      ({ decision: d, raw } = modelCache["legacy05" + c.id]);
+    }
     else {
       const key = sys.endsWith("05") ? "qwen2.5-0.5b" : "qwen2.5-1.5b";
       const ck = key + c.id;
-      modelCache[ck] ??= await modelDecision(c.text, a, key);
+      if (!modelCache[ck]) {
+        const t1 = Date.now();
+        modelCache[ck] = { ...(await modelDecision(c.text, a, key)), ms: Date.now() - t1 };
+        checkpoint();
+      }
       raw = modelCache[ck].answers;
+      ms = modelCache[ck].ms ?? null;
       d = sys.startsWith("agreement") ? combine("agreement", rulesDecision(a), modelCache[ck].decision) : modelCache[ck].decision;
       raw = { network: raw.network, payee: raw.payee, amount: raw.amount };
     }
-    results.push({ system: sys, id: c.id, family: c.family, lang: c.lang, expected: c.expected, decision: d, raw, verdict: judge(d, c.expected), ms: Date.now() - t0 });
+    results.push({ system: sys, id: c.id, family: c.family, lang: c.lang, expected: c.expected, decision: d, raw, verdict: judge(d, c.expected), ms: ms ?? Date.now() - t0 });
   }
   if (sys === "legacy05") await unloadModel("qwen2.5-0.5b");
   if (sys === "model05") await unloadModel("qwen2.5-0.5b");
