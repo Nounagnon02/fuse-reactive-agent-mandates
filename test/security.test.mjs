@@ -171,8 +171,15 @@ test("FUSE vault, pre-check and cross-chain revocation (local lab)", async (t) =
 
   await t.test("pre-check matches the contract on an expired mandate", async () => {
     await reset(e, { hours: 1 });
-    await a.rpc.request({ method: "evm_increaseTime", params: [3601] });
+    // Advance past the expiry actually stored on chain (block timestamps can run ahead of wall-clock time).
+    const expiry = Number((await a.vault.sessions(e.sid)).expiry);
+    const rawTs = async () => parseInt((await a.rpc.request({ method: "eth_getBlockByNumber", params: ["latest", false] })).timestamp, 16);
+    const now = await rawTs();
+    const inc = await a.rpc.request({ method: "evm_increaseTime", params: [expiry - now + 3600] });
     await a.rpc.request({ method: "evm_mine", params: [] });
+    const after = await rawTs();
+    const viaEthers = Number((await a.provider.getBlock("latest")).timestamp);
+    assert.ok(after > expiry, JSON.stringify({ expiry, now, inc, after, viaEthers }));
     assert.equal((await precheck(a, e.sid, proposal(0, "1"), { agentAddress: e.agent.address })).code, "mandate-expired");
     const x = await rawSigned(e, { chain: 0, amount: "1", deadline: Number((await a.provider.getBlock("latest")).timestamp) + 60 });
     await rejectTx(a.vault.connect(relayer(a)).execute(x.intent, x.signature));
