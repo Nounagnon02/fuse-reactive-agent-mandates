@@ -13,7 +13,8 @@
     "public:loop": "node scripts/public-loop.mjs",
     "rehearsal": "node scripts/rehearsal.mjs",
     "verify:sources": "node scripts/verify-sources.mjs",
-    "format": "prettier --plugin prettier-plugin-solidity --write \"contracts/*.sol\" \"lib/*.mjs\" \"scripts/*.mjs\" \"test/*.mjs\" \"public/*.{js,html,css}\" server.mjs"
+    "format": "prettier --plugin prettier-plugin-solidity --write \"contracts/*.sol\" \"lib/*.mjs\" \"scripts/*.mjs\" \"test/*.mjs\" \"public/*.{js,html,css}\" server.mjs",
+    "evidence": "node scripts/evidence-report.mjs"
   },
   "keywords": [],
   "author": "",
