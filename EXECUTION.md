@@ -35,3 +35,19 @@ Status values: `todo`, `doing`, `done` (acceptance met, proof linked), `blocked`
 - 2026-11-27 — Audit findings reproduced earlier: honest 25 FUSD invoice with a 20 FUSD cap revokes both vaults; `1,000 FUSD` parsed as 1; model picks first candidate.
 - 2026-11-27 — Three dedicated test accounts created locally; balances 0 on Base Sepolia, Unichain Sepolia, Lasna.
 - 2026-11-27 — Reactive SDK licence: repository has no licence file, sources carry `UNLICENSED`; official demos (GPL-2.0-or-later) consume it as a git submodule. FUSE references it the same way and does not redistribute its files. Legal status still unconfirmed (see T18).
+
+## Pre-registration before the test-set run (2026-11-28, before opening eval/test-set.json)
+
+Development-set results (30 cases, rules written while looking at this set, hence optimistic):
+first-candidate 16/30 (6 wrong payments executed even with the pre-check), rules 30/30, legacy 0.5B 7/30 (14 invalid outputs),
+0.5B constrained 7/30 (abstains), 1.5B constrained 23/30 (7 wrong proposals), agreement rules+1.5B 26/30 (0 wrong proposals).
+
+Product default chosen now: `EXTRACTOR=agreement` with Qwen2.5-1.5B (pinned). Rationale: the model is an independent second
+reader; a payment is proposed only when the deterministic rules and the model agree exactly.
+
+Hypotheses evaluated on the frozen test set (families B–F = "semantic selection" subset):
+- H1: the 1.5B model alone beats the first-candidate rule on the semantic subset (correct decisions).
+- H2: the agreement strategy proposes fewer wrong payments than the rules alone (the model catches rule errors).
+  If the rules make no wrong proposal on the test set, H2 cannot be demonstrated and is reported as not shown.
+- H3: the 1.5B model alone is at least as accurate as the rules (expected to be false; reported either way).
+No prompt, rule or code change between this note and the test run.
