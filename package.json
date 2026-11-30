@@ -14,7 +14,13 @@
     "rehearsal": "node scripts/rehearsal.mjs",
     "verify:sources": "node scripts/verify-sources.mjs",
     "format": "prettier --plugin prettier-plugin-solidity --write \"contracts/*.sol\" \"lib/*.mjs\" \"scripts/*.mjs\" \"test/*.mjs\" \"public/*.{js,html,css}\" server.mjs",
-    "evidence": "node scripts/evidence-report.mjs"
+    "evidence": "node scripts/evidence-report.mjs",
+    "blackout": "node blackout-server.mjs",
+    "blackout:deploy": "node scripts/blackout/deploy.mjs",
+    "blackout:ops": "node scripts/blackout/ops.mjs",
+    "blackout:campaign": "node scripts/blackout/campaign-public.mjs",
+    "blackout:compare": "node scripts/blackout/campaign-local.mjs",
+    "blackout:rehearsal": "node scripts/blackout/rehearsal.mjs"
   },
   "keywords": [],
   "author": "",
