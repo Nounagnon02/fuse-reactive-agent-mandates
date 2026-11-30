@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BLACKOUT — freshness leases for multichain apps</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/blackout.css" />
+    <script src="/blackout.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap row">
+        <strong class="logo">BLACKOUT</strong>
+        <span class="tag">New risk is refused when security data is not fresh enough — even if the renewal service dies.</span>
+        <span id="env" class="env" data-env="unknown">State not verified</span>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <p id="env-note" class="note" role="note">…</p>
+      <ul class="legend" aria-label="Provenance labels">
+        <li><span class="lbl" data-l="public-confirmed">Public transaction confirmed</span></li>
+        <li><span class="lbl" data-l="local-simulation">Local simulation</span></li>
+        <li><span class="lbl" data-l="injected-fault">Fault injected by our demo</span></li>
+        <li><span class="lbl" data-l="replayed">Historical data replayed</span></li>
+        <li><span class="lbl" data-l="unverified">Currently not verifiable</span></li>
+      </ul>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+      <section class="grid3" aria-label="System state">
+        <article class="card" aria-labelledby="dep-h">
+          <h2 id="dep-h">Dependency <small>Unichain Sepolia</small></h2>
+          <dl id="dep"></dl>
+        </article>
+        <article class="card" aria-labelledby="co-h">
+          <h2 id="co-h">Reactive coordinator <small>Lasna</small></h2>
+          <dl id="coord"></dl>
+        </article>
+        <article class="card lease" aria-labelledby="le-h">
+          <h2 id="le-h">Lease for borrowing <small>Base Sepolia</small></h2>
+          <p id="lease-big" class="big" data-s="unknown">—</p>
+          <p id="countdown" class="countdown" aria-live="off">—</p>
+          <dl id="lease"></dl>
+        </article>
+      </section>
+
+      <section class="card" aria-labelledby="cmp-h">
+        <h2 id="cmp-h">Same data, three gates</h2>
+        <p class="sub">Naive relay (no expiry) · classic freshness check · BLACKOUT lease with recovery. All receive the same observations.</p>
+        <div id="gates" class="gates"></div>
+      </section>
+
+      <section class="card" aria-labelledby="lend-h">
+        <h2 id="lend-h">Lending pool (test tokens)</h2>
+        <div id="wallet-row" class="row" hidden>
+          <button id="connect" class="btn" type="button">Connect wallet</button>
+          <span id="wallet" class="sub">Wallet signs operations on Base Sepolia.</span>
+        </div>
+        <div id="position" class="positions"></div>
+        <form id="op-form" class="row wrapr">
+          <label>Pool <select id="pool"><option value="blackout">BLACKOUT</option><option value="freshness">Freshness gate (control)</option><option value="naive">Naive relay (control)</option></select></label>
+          <label>Amount <input id="amount" inputmode="decimal" value="100" /></label>
+          <button class="btn primary" data-op="borrow" type="submit">Borrow</button>
+          <button class="btn" data-op="repay" type="submit">Repay</button>
+          <button class="btn" data-op="deposit" type="submit">Deposit collateral</button>
+          <button class="btn" data-op="withdraw" type="submit">Withdraw collateral</button>
+        </form>
+        <div id="op-result" class="result" aria-live="polite"></div>
+      </section>
+
+      <section class="card faults" id="faults" aria-labelledby="f-h">
+        <h2 id="f-h">Fault injection <span class="lbl" data-l="injected-fault">demo levers</span></h2>
+        <p class="sub">Each lever is recorded as an injected fault. None of them changes the contract rules.</p>
+        <div class="levers" id="levers"></div>
+      </section>
+
+      <section class="card" aria-labelledby="t-h">
+        <div class="row between"><h2 id="t-h">Evidence timeline</h2><a class="btn small" href="/api/export" download>Export report (JSON)</a></div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Events from the three chains, newest first</caption>
+            <thead><tr><th scope="col">Time</th><th scope="col">Chain</th><th scope="col">Event</th><th scope="col">Detail</th><th scope="col">Provenance</th><th scope="col">Tx</th></tr></thead>
+            <tbody id="events"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
