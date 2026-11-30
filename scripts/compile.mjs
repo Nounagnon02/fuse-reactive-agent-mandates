@@ -3,7 +3,7 @@ import solc from "solc";
 export function compile() {
   const sources = Object.fromEntries(
     fs
-      .readdirSync("contracts")
+      .readdirSync("contracts", { recursive: true })
       .filter((f) => f.endsWith(".sol"))
       .map((f) => [
         "contracts/" + f,
