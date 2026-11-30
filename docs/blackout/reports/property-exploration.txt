@@ -1,0 +1,24 @@
+seed=1 steps=60 borrowOk=0 borrowRefused=13
+✔ random sequence seed=1 (60 steps) (9728.318267ms)
+seed=2 steps=60 borrowOk=0 borrowRefused=10
+✔ random sequence seed=2 (60 steps) (6107.149783ms)
+seed=3 steps=60 borrowOk=0 borrowRefused=11
+✔ random sequence seed=3 (60 steps) (6820.674391ms)
+seed=4 steps=60 borrowOk=3 borrowRefused=6
+✔ random sequence seed=4 (60 steps) (12211.247381ms)
+seed=5 steps=60 borrowOk=0 borrowRefused=9
+✔ random sequence seed=5 (60 steps) (6396.641452ms)
+seed=6 steps=60 borrowOk=0 borrowRefused=14
+✔ random sequence seed=6 (60 steps) (9249.122838ms)
+seed=7 steps=60 borrowOk=4 borrowRefused=6
+✔ random sequence seed=7 (60 steps) (9781.226298ms)
+seed=8 steps=60 borrowOk=0 borrowRefused=8
+✔ random sequence seed=8 (60 steps) (5797.546008ms)
+seed=9 steps=60 borrowOk=3 borrowRefused=8
+✔ random sequence seed=9 (60 steps) (11749.302702ms)
+seed=10 steps=60 borrowOk=8 borrowRefused=4
+✔ random sequence seed=10 (60 steps) (11819.850181ms)
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+exit=0
