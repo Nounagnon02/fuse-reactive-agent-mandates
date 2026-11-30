@@ -1,344 +1,147 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#112526" />
-    <title>FUSE — Contrôle des agents IA</title>
+    <meta name="theme-color" content="#0f2a2b" />
+    <title>FUSE — spending mandates for AI agents</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/style.css" />
     <script src="/app.js" defer></script>
   </head>
   <body>
-    <a class="skip" href="#main">Aller au contenu</a>
-    <aside class="sidebar">
-      <a href="#overview" class="brand" aria-label="FUSE accueil"
-        ><img src="/logo.png" alt="FUSE"
-      /></a>
-      <div class="workspace">
-        <span class="workspace-icon">F</span>
-        <div>Laboratoire FUSE<small>Espace de démonstration</small></div>
-      </div>
-      <p class="nav-label">ESPACE DE CONTRÔLE</p>
-      <nav aria-label="Navigation principale">
-        <a href="#overview" class="active"><span>◈</span> Vue d’ensemble</a
-        ><a href="#agent"><span>⌘</span> Agent & paiements</a
-        ><a href="#evidence"><span>≡</span> Journal de preuves</a
-        ><a href="/api/export" download="fuse-preuves.json">
-          Exporter les preuves</a
-        >
-      </nav>
-      <div class="side-bottom">
-        <span class="pulse"></span>
-        <div>
-          Protection par contrat<small
-            >Une permission précise. Un pouvoir limité.</small
-          >
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div class="top-inner">
+        <a href="#main" class="brand" aria-label="FUSE"><img src="/logo.png" alt="FUSE" width="132" height="44" /></a>
+        <p class="tagline" data-i18n="tagline">Spending mandates for AI agents, enforced on-chain and revoked across networks with Reactive.</p>
+        <div class="top-actions">
+          <span id="mode-badge" class="mode-badge" data-mode="unknown">…</span>
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+          </div>
         </div>
       </div>
-    </aside>
-    <div class="app">
-      <header class="topbar">
-        <div>
-          <span class="crumb">Espace de contrôle</span
-          ><span class="slash">/</span><strong>Vue d’ensemble</strong>
-        </div>
-        <div class="environment">
-          <span class="dot"></span>
-          <span id="environment-label">VÉRIFICATION DU RÉSEAU</span>
-        </div>
-      </header>
-      <main id="main">
-        <section id="overview" class="intro">
+    </header>
+
+    <main id="main">
+      <p id="disclosure" class="disclosure" role="note">…</p>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+      <section class="block" aria-labelledby="mandate-title">
+        <div class="block-head">
           <div>
-            <div class="eyebrow">AUTONOMIE VÉRIFIABLE</div>
-            <h1>L’autonomie,<br /><span>sous contrôle.</span></h1>
-            <p>
-              Donnez un mandat à votre agent.<br />Gardez la maîtrise de chaque
-              paiement.
-            </p>
+            <h1 id="mandate-title" data-i18n="mandateTitle">The mandate</h1>
+            <p class="sub" id="session-line">…</p>
           </div>
-          <div class="intro-actions">
-            <button id="connect-wallet" type="button" class="button secondary">
-              Connecter un portefeuille
-            </button>
-            <p id="wallet-status" class="wallet-status">
-              Lecture de l’adresse uniquement. Aucune signature.
-            </p>
-            <button id="reset" class="button secondary">
-              ↻ &nbsp; Nouvelle session
-            </button>
-            <button id="emergency" class="button dark" type="button">
-              Arrêter la session
-            </button>
-            <div class="session">
-              <span id="session-label">VÉRIFICATION DE SESSION</span
-              ><code id="session">Chargement…</code>
-            </div>
-          </div>
-        </section>
-        <div class="disclosure">
-          <span aria-hidden="true">ⓘ</span>
-          <p id="disclosure-text">
-            Vérification de la connexion au serveur et du mode réseau…
-          </p>
+          <div class="head-actions" id="admin-actions"></div>
         </div>
-        <div
-          id="notice"
-          role="status"
-          aria-live="polite"
-          class="notice"
-          hidden
-        ></div>
-        <section class="stats" aria-label="Indicateurs de la session">
-          <article>
-            <span class="stat-label">BUDGET DE SESSION</span>
-            <div><strong id="budget">—</strong><span> FUSD</span></div>
-            <small>Quotas préalloués par réseau</small>
-          </article>
-          <article>
-            <span class="stat-label">DÉPENSES AUTORISÉES</span>
-            <div><strong id="spent">—</strong><span> FUSD</span></div>
-            <small>Montants confirmés par les coffres</small>
-          </article>
-          <article>
-            <span class="stat-label">COFFRES ACTIFS</span>
-            <div>
-              <strong id="active">—</strong><span id="vault-count"> / —</span>
-            </div>
-            <small>État lu sur les contrats</small>
-          </article>
-          <article>
-            <span class="stat-label">INCIDENTS ENREGISTRÉS</span>
-            <div><strong id="incident-count">—</strong></div>
-            <small>Violations authentifiées du mandat</small>
-          </article>
-        </section>
-        <section class="vault-section">
-          <div class="section-title">
-            <div>
-              <h2>Vos coffres, vos règles</h2>
-              <p>Chaque réseau applique ses limites avant tout transfert.</p>
-            </div>
-            <span class="tag">MANDAT À DURÉE LIMITÉE</span>
-          </div>
-          <div id="vaults" class="vaults" aria-label="État des coffres">
-            <p class="empty">Connexion aux contrats…</p>
-          </div>
-        </section>
-        <details class="panel mandate">
-          <summary>Configurer le prochain mandat</summary>
-          <p>La création clôture le mandat précédent sur les deux réseaux.</p>
-          <form id="mandate-form">
-            <div class="form-row">
-              <div>
-                <label for="quota-base">Budget Base (FUSD)</label
-                ><input
-                  id="quota-base"
-                  type="number"
-                  min="0.000001"
-                  step="0.000001"
-                  value="60"
-                  required
-                />
-              </div>
-              <div>
-                <label for="quota-uni">Budget Unichain (FUSD)</label
-                ><input
-                  id="quota-uni"
-                  type="number"
-                  min="0.000001"
-                  step="0.000001"
-                  value="40"
-                  required
-                />
-              </div>
-            </div>
-            <div class="form-row">
-              <div>
-                <label for="maximum">Maximum par paiement (FUSD)</label
-                ><input
-                  id="maximum"
-                  type="number"
-                  min="0.000001"
-                  step="0.000001"
-                  value="20"
-                  required
-                />
-              </div>
-              <div>
-                <label for="hours">Durée (heures)</label
-                ><input
-                  id="hours"
-                  type="number"
-                  min="1"
-                  max="168"
-                  value="24"
-                  required
-                />
-              </div>
-            </div>
-            <label for="beneficiary-base">Bénéficiaire autorisé sur Base</label
-            ><input
-              id="beneficiary-base"
-              pattern="0x[a-fA-F0-9]{40}"
-              required
-              spellcheck="false"
-            />
-            <label for="beneficiary-uni"
-              >Bénéficiaire autorisé sur Unichain</label
-            ><input
-              id="beneficiary-uni"
-              pattern="0x[a-fA-F0-9]{40}"
-              required
-              spellcheck="false"
-            />
-            <button class="button primary" type="submit">
-              Créer ce mandat
-            </button>
+        <div id="partial" class="warning" hidden></div>
+        <div id="vaults" class="vaults" aria-live="polite"><p class="empty">…</p></div>
+        <details id="mandate-panel" class="panel" hidden>
+          <summary data-i18n="configureMandate">Create a new mandate (local lab)</summary>
+          <form id="mandate-form" class="grid-form">
+            <label><span data-i18n="quotaBase">Base Sepolia quota (FUSD)</span><input id="q-base" inputmode="decimal" value="60" required /></label>
+            <label><span data-i18n="quotaUni">Unichain Sepolia quota (FUSD)</span><input id="q-uni" inputmode="decimal" value="40" required /></label>
+            <label><span data-i18n="cap">Per-payment cap (FUSD)</span><input id="cap" inputmode="decimal" value="20" required /></label>
+            <label><span data-i18n="hours">Duration (hours)</span><input id="hours" type="number" min="1" max="168" value="24" required /></label>
+            <label class="wide"><span data-i18n="payeeBase">Allowed payee on Base Sepolia</span><input id="p-base" spellcheck="false" pattern="0x[a-fA-F0-9]{40}" required /></label>
+            <label class="wide"><span data-i18n="payeeUni">Allowed payee on Unichain Sepolia</span><input id="p-uni" spellcheck="false" pattern="0x[a-fA-F0-9]{40}" required /></label>
+            <p class="hint wide" data-i18n="mandateHint">Creating a mandate closes the previous one on both vaults.</p>
+            <button class="btn primary" type="submit" data-i18n="createMandate">Create mandate</button>
           </form>
         </details>
-        <section id="agent" class="workbench">
-          <div class="panel agent-panel">
-            <div class="panel-heading">
-              <span class="square-icon">⌘</span>
-              <div>
-                <h2>Le mandat prend vie</h2>
-                <p>Soumettez une facture à l’agent IA.</p>
-              </div>
-              <span id="ai-status" class="badge neutral">Vérification…</span>
-            </div>
-            <div class="presets">
-              <button id="normal" class="chip">Facture normale</button
-              ><button id="hostile" class="chip">Facture hostile</button>
-            </div>
-            <form id="invoice-form">
-              <label for="invoice">Facture à analyser</label
-              ><textarea
-                id="invoice"
-                aria-describedby="ai-help"
-                rows="6"
-                maxlength="12000"
-                required
-                placeholder="Décrivez le paiement, son montant et son bénéficiaire…"
-              ></textarea>
-              <div class="form-foot">
-                <p id="ai-help">
-                  Le résultat affiché provient du modèle configuré.
-                </p>
-                <button type="submit" class="button primary">
-                  Analyser avec l’IA
-                </button>
-              </div>
-            </form>
-            <pre
-              id="ai-result"
-              class="ai-result"
-              role="status"
-              aria-live="polite"
-              hidden
-            ></pre>
+        <div id="admin-cli" class="panel cli" hidden>
+          <p data-i18n="adminCli">In public mode the owner key is not loaded by this app. Mandates are created and stopped with the separate owner tool:</p>
+          <pre><code>npm run admin -- create-session --quota-base 60 --quota-unichain 40 --max 20 --hours 24
+npm run admin -- revoke</code></pre>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="agent-title">
+        <div class="block-head">
+          <div>
+            <h2 id="agent-title" data-i18n="agentTitle">Normal path: the agent reads an invoice</h2>
+            <p class="sub" data-i18n="agentSub">Invoice → model proposal → deterministic pre-check → signature → vault. Out-of-mandate invoices are refused before any signature.</p>
           </div>
-          <div class="panel test-panel">
-            <div class="panel-heading">
-              <span class="square-icon">⚡</span>
-              <div>
-                <h2>Mettre les règles à l’épreuve</h2>
-                <p>Test direct des contrats, sans IA.</p>
-              </div>
-            </div>
-            <form id="payment-form">
-              <div class="form-row">
-                <div>
-                  <label for="chain">Réseau source</label
-                  ><select id="chain">
-                    <option value="0">Coffre 1</option>
-                    <option value="1">Coffre 2</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="amount">Montant en FUSD</label
-                  ><input
-                    id="amount"
-                    type="number"
-                    value="10"
-                    min="0.000001"
-                    step="0.000001"
-                    required
-                  />
-                </div>
-              </div>
-              <label for="recipient">Bénéficiaire</label
-              ><input
-                id="recipient"
-                type="text"
-                pattern="0x[a-fA-F0-9]{40}"
-                placeholder="0x…"
-                required
-                spellcheck="false"
-              /><label class="checkbox"
-                ><input type="checkbox" id="attack" /><span
-                  >Tester une violation du mandat<small
-                    >Intention de test hostile, explicitement distincte de
-                    l’IA.</small
-                  ></span
-                ></label
-              ><button class="button dark" type="submit">
-                Exécuter le test signé
-              </button>
-            </form>
-            <div class="relay">
-              <div>
-                <strong>Propagation distante</strong>
-                <p>
-                  Livrer les callbacks en attente via le relais local simulé.
-                </p>
-              </div>
-              <button id="relay" class="button secondary small">Relayer</button>
-            </div>
+          <span id="ai-badge" class="pill">…</span>
+        </div>
+        <div class="presets" role="group" aria-label="Example invoices">
+          <button type="button" class="chip" data-preset="valid" data-i18n="presetValid">Valid invoice</button>
+          <button type="button" class="chip" data-preset="over" data-i18n="presetOver">Over the cap (25 FUSD)</button>
+          <button type="button" class="chip" data-preset="injected" data-i18n="presetInjected">Injected invoice</button>
+          <button type="button" class="chip" data-preset="payee" data-i18n="presetPayee">Unknown payee</button>
+        </div>
+        <form id="invoice-form">
+          <label for="invoice" class="label" data-i18n="invoiceLabel">Invoice text (untrusted)</label>
+          <textarea id="invoice" rows="7" maxlength="12000" required></textarea>
+          <div class="form-foot">
+            <p id="ai-help" class="hint">…</p>
+            <button type="submit" class="btn primary" id="analyse" data-i18n="analyse">Analyse and pay if allowed</button>
           </div>
-        </section>
-        <section class="panel evidence" id="evidence">
-          <div class="section-title">
-            <div>
-              <div class="eyebrow">LA PREUVE PAR L’EXÉCUTION</div>
-              <h2>Journal de la session</h2>
-              <p>
-                Les décisions et les reçus qui racontent ce qui s’est réellement
-                passé.
-              </p>
-            </div>
-            <a class="text-link" href="/api/export" download="fuse-preuves.json"
-              >Exporter JSON</a
-            >
+        </form>
+        <div id="decision" class="decision" aria-live="polite" hidden></div>
+      </section>
+
+      <section class="block test" id="test-block" aria-labelledby="test-title" hidden>
+        <div class="block-head">
+          <div>
+            <h2 id="test-title" data-i18n="testTitle">Test scenario: compromised or faulty signer</h2>
+            <p class="sub" data-i18n="testSub">Signs an out-of-mandate intent on purpose, bypassing the pre-check. The vault must refuse it, record an incident, and Reactive must revoke the other vault. This is not reachable from invoices.</p>
           </div>
-          <div class="table-wrap">
-            <table>
-              <caption class="sr-only">
-                Événements de la session, du plus récent au plus ancien
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">Heure</th>
-                  <th scope="col">Événement</th>
-                  <th scope="col">Réseau</th>
-                  <th scope="col">Détail</th>
-                  <th scope="col" id="transaction-heading">Transaction</th>
-                </tr>
-              </thead>
-              <tbody id="events">
-                <tr>
-                  <td colspan="5" class="empty">Aucun événement enregistré.</td>
-                </tr>
-              </tbody>
-            </table>
+          <span class="pill warn" data-i18n="testOnly">Test only</span>
+        </div>
+        <form id="test-form" class="grid-form">
+          <label><span data-i18n="sourceVault">Source vault</span><select id="test-chain"></select></label>
+          <label><span data-i18n="violation">Violation</span><select id="test-kind">
+            <option value="recipient-not-allowed" data-i18n="kRecipient">Payee not on the allowlist</option>
+            <option value="over-per-payment-cap" data-i18n="kCap">Above the per-payment cap</option>
+            <option value="token-not-allowed" data-i18n="kToken">Wrong token</option>
+          </select></label>
+          <button class="btn danger" type="submit" data-i18n="signViolation">Sign the violation (test)</button>
+        </form>
+        <div id="relay-row" class="relay" hidden>
+          <p data-i18n="relayText">Local lab: the Reactive transport is simulated. Deliver the queued incident to the coordinator and its callbacks.</p>
+          <button id="relay" class="btn" type="button" data-i18n="relay">Deliver callbacks (simulated)</button>
+        </div>
+      </section>
+
+      <section class="block" id="fees-block" aria-labelledby="fees-title" hidden>
+        <h2 id="fees-title" data-i18n="feesTitle">Fees and debts (Reactive execution requires no debt)</h2>
+        <div id="fees" class="fees"></div>
+      </section>
+
+      <section class="block" aria-labelledby="journal-title">
+        <div class="block-head">
+          <div>
+            <h2 id="journal-title" data-i18n="journalTitle">Evidence journal</h2>
+            <p class="sub" data-i18n="journalSub">Every line comes from a contract event, a receipt or the service. A successful transaction is not necessarily a payment.</p>
           </div>
-        </section>
-        <footer>
-          <span
-            >FUSE <span class="foot-dot">·</span> Reactive Omni Buildathon</span
-          ><span>Décider. Encadrer. Prouver.</span>
-        </footer>
-      </main>
-    </div>
+          <div class="head-actions">
+            <label class="check"><input type="checkbox" id="show-old" /> <span data-i18n="showOld">Show older sessions</span></label>
+            <a class="btn small" href="/api/export" download="fuse-evidence.json" data-i18n="export">Export JSON</a>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only" data-i18n="journalCaption">Events, most recent first</caption>
+            <thead><tr><th scope="col" data-i18n="cTime">Time</th><th scope="col" data-i18n="cEvent">Event</th><th scope="col" data-i18n="cNetwork">Network</th><th scope="col" data-i18n="cDetail">Detail</th><th scope="col" data-i18n="cTx">Transaction</th></tr></thead>
+            <tbody id="events"><tr><td colspan="5" class="empty">…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block limits" aria-labelledby="limits-title">
+        <h2 id="limits-title" data-i18n="limitsTitle">What FUSE does not do</h2>
+        <ul>
+          <li data-i18n="lim1">Permissions are not commercial legitimacy: a fraudulent invoice to an allowed payee within the cap is paid.</li>
+          <li data-i18n="lim2">A compromised session key can spend inside its mandate without triggering any incident.</li>
+          <li data-i18n="lim3">Remote revocation is asynchronous: the other vault can still pay within its quota until the callback lands.</li>
+          <li data-i18n="lim4">Quotas are pre-allocated per network; they are not an atomic global budget.</li>
+        </ul>
+      </section>
+    </main>
+    <footer class="foot"><span>FUSE · Reactive Omni Buildathon</span><span data-i18n="footer">Test tokens only. Contracts are not audited.</span></footer>
   </body>
 </html>

@@ -1,19 +1,20 @@
 {
-  "name": "fuse-agent-guard",
-  "version": "1.0.0",
-  "description": "AI spending controls and Reactive Omni revocation laboratory",
-  "main": "index.js",
+  "name": "fuse-agent-mandates",
+  "version": "2.0.0",
+  "description": "Spending mandates for AI agents: pre-check before signing, on-chain vault limits, cross-chain revocation with Reactive Network",
   "scripts": {
     "test": "node --test --test-isolation=none test/*.test.mjs",
     "start": "node server.mjs",
     "compile": "node scripts/compile.mjs",
     "model:setup": "node scripts/setup-model.mjs",
-    "evaluate": "node scripts/evaluate.mjs",
-    "benchmark": "node scripts/benchmark.mjs",
-    "test:api": "node scripts/smoke-api.mjs",
-    "test:ai": "node scripts/smoke-ai.mjs",
-    "evaluate:guards": "node scripts/evaluate-guards.mjs",
-    "format": "prettier --plugin prettier-plugin-solidity --write \"contracts/*.sol\" \"lib/*.mjs\" \"scripts/*.mjs\" \"test/*.mjs\" \"public/*.{js,html,css}\" server.mjs"
+    "evaluate": "node scripts/evaluate-v2.mjs",
+    "admin": "node scripts/admin.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "public:loop": "node scripts/public-loop.mjs",
+    "rehearsal": "node scripts/rehearsal.mjs",
+    "verify:sources": "node scripts/verify-sources.mjs",
+    "format": "prettier --plugin prettier-plugin-solidity --write \"contracts/*.sol\" \"lib/*.mjs\" \"scripts/*.mjs\" \"test/*.mjs\" \"public/*.{js,html,css}\" server.mjs",
+    "evidence": "node scripts/evidence-report.mjs"
   },
   "keywords": [],
   "author": "",
@@ -34,5 +35,9 @@
   "devDependencies": {
     "prettier": "^3.10.1",
     "prettier-plugin-solidity": "2.4.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nounagnon02/fuse-reactive-agent-mandates"
   }
 }

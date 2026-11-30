@@ -24,7 +24,7 @@ manifest = {
     str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
     for p in files
 }
-manifest_path = project / "docs/FUSE_source_manifest.json"
+manifest_path = root / "FUSE_source_manifest.json"  # outside the git repository
 manifest_path.write_text(json.dumps({"algorithm": "SHA-256", "files": manifest}, indent=2) + "\n")
 files.append(manifest_path)
 archive = root / "FUSE_livraison.zip"
