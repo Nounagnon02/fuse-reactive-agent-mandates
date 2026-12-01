@@ -4,9 +4,7 @@ import "reactive/src/base/AbstractCallback.sol";
 import "reactive/src/interfaces/IPayable.sol";
 
 interface IDependency {
-    function value() external view returns (int256);
-    function updatedAt() external view returns (uint64);
-    function status() external view returns (uint8);
+    function latest() external view returns (int256 value, uint64 updatedAt, uint8 status);
 }
 
 /// @notice Probe on Unichain Sepolia. Reads the dependency ON-CHAIN and emits a numbered, timestamped observation.
@@ -70,6 +68,12 @@ contract ObservationSource is AbstractCallback {
             return;
         }
         seq += 1;
-        emit Observation(dependencyId, seq, uint64(block.timestamp), dependency.updatedAt(), dependency.value(), dependency.status());
+        // One consistent, gas-capped read. A failing or misbehaving dependency yields an INVALID observation, so the
+        // registry closes immediately instead of waiting for the lease to run out.
+        try dependency.latest{gas: 50000}() returns (int256 v, uint64 updatedAt, uint8 st) {
+            emit Observation(dependencyId, seq, uint64(block.timestamp), updatedAt, v, st);
+        } catch {
+            emit Observation(dependencyId, seq, uint64(block.timestamp), 0, 0, 2);
+        }
     }
 }

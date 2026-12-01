@@ -35,6 +35,11 @@ contract DemoDependency {
         emit DependencyUpdated(value, updatedAt, status);
     }
 
+    /// @notice Single consistent read used by the probe.
+    function latest() external view returns (int256, uint64, uint8) {
+        return (value, updatedAt, status);
+    }
+
     /// @notice Flags the dependency state; does NOT refresh `updatedAt`.
     function setStatus(uint8 newStatus) external onlyOperator {
         require(newStatus == OK || newStatus == INVALID, "status");

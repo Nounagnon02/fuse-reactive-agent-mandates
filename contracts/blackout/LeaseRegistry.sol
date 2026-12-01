@@ -9,6 +9,8 @@ import "./IGate.sol";
 ///      configuration (which invalidates leases and restarts recovery) and close an app, but can never open one.
 contract LeaseRegistry is AbstractCallback, IGate {
     uint8 public constant STATUS_OK = 1;
+    uint256 public constant MAX_SUBSCRIBERS = 4; // worst case (4 apps x 4 ops) is tested to fit the callback gas limit
+    uint256 public constant MAX_OPS = 4;
 
     // Rejection / event reason codes (on-chain evidence).
     uint8 public constant R_DUPLICATE_OR_OLD_SEQ = 1;
@@ -39,7 +41,8 @@ contract LeaseRegistry is AbstractCallback, IGate {
     struct Recovery {
         bool active;
         uint32 count;
-        uint64 lastCounted; // source timestamp of the last counted observation
+        uint64 lastCounted; // (effective) source timestamp of the last counted observation
+        uint32 needed; // observations required; after a config change: max(old K, new K)
     }
     struct DependencyState {
         uint64 lastSeq;
@@ -50,7 +53,9 @@ contract LeaseRegistry is AbstractCallback, IGate {
     address public immutable owner;
     mapping(address => AppConfig) public configs;
     mapping(address => bytes32[]) internal appOps;
-    mapping(address => mapping(bytes32 => Lease)) public leases;
+    mapping(address => mapping(bytes32 => bool)) public isOp;
+    // One lease per app: all registered operations of an app share the same observation, expiry and config version.
+    mapping(address => Lease) internal appLease;
     mapping(address => Recovery) public recovery;
     mapping(bytes32 => DependencyState) public dependencies;
     mapping(bytes32 => address[]) internal subscribers;
@@ -86,13 +91,14 @@ contract LeaseRegistry is AbstractCallback, IGate {
         uint32 recoveryK,
         uint64 recoverySpacing
     ) external onlyOwner {
-        require(app != address(0) && !configs[app].exists && ops.length > 0 && ops.length <= 8, "app");
-        _validate(ttl, maxFutureSkew, recoveryK);
+        require(app != address(0) && !configs[app].exists && ops.length > 0 && ops.length <= MAX_OPS, "app");
+        _validate(ttl, maxFutureSkew, recoveryK, recoverySpacing);
         configs[app] = AppConfig(dependencyId, ttl, maxFutureSkew, recoveryK, recoverySpacing, 1, true);
         appOps[app] = ops;
-        require(subscribers[dependencyId].length < 8, "subscribers");
+        for (uint256 i; i < ops.length; i++) isOp[app][ops[i]] = true;
+        require(subscribers[dependencyId].length < MAX_SUBSCRIBERS, "subscribers");
         subscribers[dependencyId].push(app);
-        recovery[app] = Recovery(true, 0, 0);
+        recovery[app] = Recovery(true, 0, 0, recoveryK);
         _refreshSkew(dependencyId);
         emit AppRegistered(app, dependencyId, ops);
         emit ConfigChanged(app, 1, ttl, maxFutureSkew, recoveryK, recoverySpacing);
@@ -104,13 +110,15 @@ contract LeaseRegistry is AbstractCallback, IGate {
     function setConfig(address app, uint64 ttl, uint64 maxFutureSkew, uint32 recoveryK, uint64 recoverySpacing) external onlyOwner {
         AppConfig storage c = configs[app];
         require(c.exists, "app");
-        _validate(ttl, maxFutureSkew, recoveryK);
+        _validate(ttl, maxFutureSkew, recoveryK, recoverySpacing);
+        // A configuration change can never weaken the recovery that follows it: max(old K, new K).
+        uint32 needed = recoveryK > c.recoveryK ? recoveryK : c.recoveryK;
         c.ttl = ttl;
         c.maxFutureSkew = maxFutureSkew;
         c.recoveryK = recoveryK;
         c.recoverySpacing = recoverySpacing;
         c.version += 1;
-        recovery[app] = Recovery(true, 0, 0);
+        recovery[app] = Recovery(true, 0, 0, needed);
         _refreshSkew(c.dependencyId);
         emit ConfigChanged(app, c.version, ttl, maxFutureSkew, recoveryK, recoverySpacing);
         emit RecoveryStarted(app, 8);
@@ -129,8 +137,9 @@ contract LeaseRegistry is AbstractCallback, IGate {
         dependencies[dependencyId].maxFutureSkew = m;
     }
 
-    function _validate(uint64 ttl, uint64 maxFutureSkew, uint32 recoveryK) internal pure {
+    function _validate(uint64 ttl, uint64 maxFutureSkew, uint32 recoveryK, uint64 recoverySpacing) internal pure {
         require(ttl > 0 && ttl <= 1 days && maxFutureSkew <= 300 && recoveryK > 0 && recoveryK <= 20, "params");
+        require(recoverySpacing <= ttl, "spacing"); // bounded: no overflow, recovery stays achievable
     }
 
     // ----------------------------------------------------------------- authenticated renewal (Reactive callback)
@@ -161,18 +170,18 @@ contract LeaseRegistry is AbstractCallback, IGate {
         // A future-dated source time must never become the reference (it would block honest observations).
         if (sourceUpdatedAt > uint64(block.timestamp) + d.maxFutureSkew) return _reject(dependencyId, seq, R_FUTURE_TIMESTAMP);
         if (sourceUpdatedAt < d.lastSourceUpdatedAt) return _reject(dependencyId, seq, R_SOURCE_TIME_BACKWARDS); // R4
-        d.lastSourceUpdatedAt = sourceUpdatedAt;
+        // Ordering reference = min(source, now): an accepted future-dated datum cannot block later honest data.
+        uint64 effective = sourceUpdatedAt < uint64(block.timestamp) ? sourceUpdatedAt : uint64(block.timestamp);
+        d.lastSourceUpdatedAt = effective;
         emit ObservationAccepted(dependencyId, seq, sourceUpdatedAt, observedAt);
-        for (uint256 i; i < subs.length; i++) _apply(subs[i], dependencyId, seq, sourceUpdatedAt, value);
+        for (uint256 i; i < subs.length; i++) _apply(subs[i], dependencyId, seq, sourceUpdatedAt, effective, value);
     }
 
-    function _apply(address app, bytes32 dependencyId, uint64 seq, uint64 sourceUpdatedAt, int256 value) internal {
+    function _apply(address app, bytes32 dependencyId, uint64 seq, uint64 sourceUpdatedAt, uint64 effective, int256 value) internal {
         AppConfig storage c = configs[app];
         Recovery storage r = recovery[app];
-        bytes32 firstOp = appOps[app][0];
-        Lease storage current = leases[app][firstOp];
+        Lease storage current = appLease[app];
         if (sourceUpdatedAt > uint64(block.timestamp) + c.maxFutureSkew) return _appReject(app, seq, R_FUTURE_TIMESTAMP);
-        uint64 effective = sourceUpdatedAt < uint64(block.timestamp) ? sourceUpdatedAt : uint64(block.timestamp);
         uint64 expiresAt = effective + c.ttl; // R3: from the SOURCE timestamp, never from arrival time
         if (expiresAt <= block.timestamp) {
             // Probe alive, data stale. A stale datum also interrupts an ongoing stabilisation (count restarts).
@@ -181,38 +190,41 @@ contract LeaseRegistry is AbstractCallback, IGate {
         }
         if (!r.active && current.expiresAt <= block.timestamp) _startRecovery(app, 3); // lapsed since last renewal
         if (r.active) {
-            bool distinct = r.count == 0 || (sourceUpdatedAt > r.lastCounted && sourceUpdatedAt >= r.lastCounted + c.recoverySpacing);
+            // Counted observations must be recent: a count older than one ttl is discarded (no reopening on
+            // observations hours apart after a silent coordinator).
+            if (r.count > 0 && r.lastCounted + c.ttl <= block.timestamp) {
+                r.count = 0;
+                emit RecoveryStarted(app, 3);
+            }
+            bool distinct = r.count == 0 || (effective > r.lastCounted && effective - r.lastCounted >= c.recoverySpacing);
             if (!distinct) return _appReject(app, seq, R_NO_NEW_DATA);
             r.count += 1;
-            r.lastCounted = sourceUpdatedAt;
-            emit RecoveryProgress(app, r.count, c.recoveryK, sourceUpdatedAt);
-            if (r.count < c.recoveryK) return;
+            r.lastCounted = effective;
+            uint32 needed = r.needed > c.recoveryK ? r.needed : c.recoveryK;
+            emit RecoveryProgress(app, r.count, needed, effective);
+            if (r.count < needed) return;
             r.active = false;
-            _write(app, dependencyId, seq, sourceUpdatedAt, expiresAt, value, c.version);
+            _write(app, dependencyId, seq, effective, expiresAt, value, c.version);
             emit Reopened(app, seq, expiresAt);
             return;
         }
-        if (sourceUpdatedAt <= current.sourceUpdatedAt && current.configVersion == c.version) return _appReject(app, seq, R_NO_NEW_DATA);
-        _write(app, dependencyId, seq, sourceUpdatedAt, expiresAt, value, c.version);
+        if (effective <= current.sourceUpdatedAt && current.configVersion == c.version) return _appReject(app, seq, R_NO_NEW_DATA);
+        _write(app, dependencyId, seq, effective, expiresAt, value, c.version);
     }
 
     function _write(address app, bytes32 dependencyId, uint64 seq, uint64 sourceUpdatedAt, uint64 expiresAt, int256 value, uint64 version) internal {
-        bytes32[] storage ops = appOps[app];
-        for (uint256 i; i < ops.length; i++) {
-            leases[app][ops[i]] = Lease(dependencyId, sourceUpdatedAt, expiresAt, seq, version, value);
-            emit LeaseRenewed(app, ops[i], seq, sourceUpdatedAt, expiresAt, version);
-        }
+        appLease[app] = Lease(dependencyId, sourceUpdatedAt, expiresAt, seq, version, value);
+        emit LeaseRenewed(app, bytes32(0), seq, sourceUpdatedAt, expiresAt, version); // op 0 = all registered ops
     }
 
     function _close(address app, uint8 cause) internal {
-        bytes32[] storage ops = appOps[app];
-        for (uint256 i; i < ops.length; i++) if (leases[app][ops[i]].expiresAt > block.timestamp) leases[app][ops[i]].expiresAt = uint64(block.timestamp);
+        if (appLease[app].expiresAt > block.timestamp) appLease[app].expiresAt = uint64(block.timestamp);
         _startRecovery(app, cause);
         emit Closed(app, cause);
     }
 
     function _startRecovery(address app, uint8 cause) internal {
-        recovery[app] = Recovery(true, 0, 0);
+        recovery[app] = Recovery(true, 0, 0, configs[app].recoveryK);
         emit RecoveryStarted(app, cause);
     }
 
@@ -234,12 +246,19 @@ contract LeaseRegistry is AbstractCallback, IGate {
     function statusOf(address app, bytes32 op) public view returns (bool ok, int256 value, uint8 reason) {
         AppConfig storage c = configs[app];
         if (!c.exists) return (false, 0, GateReasons.UNKNOWN_APP);
-        Lease storage l = leases[app][op];
+        if (!isOp[app][op]) return (false, 0, GateReasons.UNKNOWN_APP);
+        Lease storage l = appLease[app];
         if (l.expiresAt == 0) return (false, 0, GateReasons.NO_LEASE);
         if (recovery[app].active) return (false, 0, GateReasons.RECOVERING);
         if (l.configVersion != c.version) return (false, 0, GateReasons.CONFIG_MISMATCH);
         if (block.timestamp >= l.expiresAt) return (false, 0, GateReasons.EXPIRED); // R2: invalid at the exact instant
         return (true, l.value, GateReasons.OK);
+    }
+
+    /// @notice The lease that applies to (app, op); empty if the operation is not registered for that app.
+    function leases(address app, bytes32 op) external view returns (Lease memory) {
+        Lease memory empty;
+        return isOp[app][op] ? appLease[app] : empty;
     }
 
     function opsOf(address app) external view returns (bytes32[] memory) {
