@@ -1,0 +1,99 @@
+{
+  "tag": "rehearsal",
+  "environment": "LOCAL REHEARSAL (simulated relay) — NOT PUBLIC EVIDENCE",
+  "started": "2026-12-01T06:52:31.763Z",
+  "manifest": {
+    "coordinator": "0x910b88F810b6599908b1E8f10278aB86f4415249",
+    "source": "0xfC9608239CbC3730A0cA63bd1C7793c68498671c",
+    "registry": "0x69C018258462fDC0ba88BeD65E6c513B0d0281C2"
+  },
+  "params": {
+    "ttl": 30,
+    "skew": 30,
+    "k": 3,
+    "spacing": 6,
+    "maxAge": 30,
+    "probeEvery": 1,
+    "cron": "10"
+  },
+  "scenario": "stop-observations",
+  "steps": [
+    {
+      "wall": "2026-12-01T06:52:50.193Z",
+      "step": "wait-open",
+      "ms": 18132
+    },
+    {
+      "wall": "2026-12-01T06:52:50.333Z",
+      "step": "borrow-authorized",
+      "op": "borrow",
+      "pool": "blackout",
+      "amount": "10",
+      "status": "confirmed",
+      "tx": "0xaf6e92d475667b16f6aa0cf45a79e6c7d9acd999e24621240b983a28d4816cd4",
+      "block": 36961
+    },
+    {
+      "wall": "2026-12-01T06:52:50.409Z",
+      "step": "fault-injected",
+      "label": "injected-fault",
+      "lever": "stop-observations",
+      "tx": "0xb84573030b96dbf6a62edca9761a1282e71cd126c487c755e37d698789eb097c",
+      "leaseExpiresAt": 1796107997
+    },
+    {
+      "wall": "2026-12-01T06:53:20.605Z",
+      "step": "lease-closed",
+      "msAfterInjection": 30179,
+      "reason": 3
+    },
+    {
+      "wall": "2026-12-01T06:53:20.692Z",
+      "step": "borrow-refused",
+      "op": "borrow",
+      "pool": "blackout",
+      "amount": "10",
+      "status": "refused-on-chain",
+      "tx": "0x2b2bf567e5d32d3149416cded0b989c0e60ba38dd66a9031840c702893ea796c",
+      "block": 36972,
+      "receiptStatus": 0
+    },
+    {
+      "wall": "2026-12-01T06:53:20.853Z",
+      "step": "repay-during-incident",
+      "op": "repay",
+      "pool": "blackout",
+      "amount": "5",
+      "status": "confirmed",
+      "tx": "0x3987e1bc39f85eb612f6279a61074bc29f396bd089fa284267638f73ca563449",
+      "block": 36973
+    },
+    {
+      "wall": "2026-12-01T06:53:20.919Z",
+      "step": "restored",
+      "tx": "0x92bf4ff2907038f0ca9902ef9568a8267cf8f77bee11a785b9d460fea477a4b3",
+      "label": "injected-fault"
+    },
+    {
+      "wall": "2026-12-01T06:53:42.055Z",
+      "step": "reopened",
+      "msAfterRestore": 21136
+    },
+    {
+      "wall": "2026-12-01T06:53:42.180Z",
+      "step": "borrow-after-recovery",
+      "op": "borrow",
+      "pool": "blackout",
+      "amount": "10",
+      "status": "confirmed",
+      "tx": "0xf35d907639f430c7377350ac1afc314d6b0475f3c227184af6a83ece73164b8a",
+      "block": 37002
+    }
+  ],
+  "summary": {
+    "windowAfterInjectionMs": 30179,
+    "recoveryMs": 21136,
+    "incidentMs": 30510
+  },
+  "finished": "2026-12-01T06:53:42.180Z"
+}

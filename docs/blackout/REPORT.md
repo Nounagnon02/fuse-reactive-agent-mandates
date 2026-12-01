@@ -38,15 +38,16 @@ config binding, per-app scoping, strict ordering.
 
 ## 3. Public scripts run end-to-end (REHEARSAL — not evidence)
 
-Rehearsal runs predate the review fixes (2026-11-30, commit fd683c9); same `deploy.mjs`, `ops.mjs`, `campaign-public.mjs` and testnet server runtime as for the public run; TTL 30 s, K 3,
+Re-run on the contracts after the review fixes (2026-12-01, deployment `data/blackout-rehearsal-deployment-1796107949887.json`);
+same `deploy.mjs`, `ops.mjs`, `campaign-public.mjs` and testnet server runtime as for the public run; TTL 30 s, K 3,
 spacing 6 s, simulated Cron every 3 s. Reports: `reports/rehearsal/`.
 
-| Scenario | Lease closed after fault | Close reason | Borrow during incident | Repay during incident | Reopened after restore | Borrow after recovery |
+| Scenario | Lease closed after fault | Gate reason | Borrow during incident | Repay during incident | Reopened after restore | Borrow after recovery |
 |---|---|---|---|---|---|---|
-| stop-observations (probe off) | 27.3 s | expired | mined, status 0 | confirmed | 15.1 s | confirmed |
-| stale-data (feeder stopped, probe alive) | 30.3 s | expired | mined, status 0 | confirmed | 24.2 s | confirmed |
-| renewal-stopped (coordinator lever) | 30.3 s | expired | mined, status 0 | confirmed | 21.2 s | confirmed |
-| invalid (dependency flagged INVALID) | 3.0 s | recovering (closed) | mined, status 0 | confirmed | 18.9 s | confirmed |
+| stop-observations (probe off) | 30.2 s | expired | mined, status 0 | confirmed | 21.1 s | confirmed |
+| stale-data (feeder stopped, probe alive) | 30.2 s | recovering (stale datum seen) | mined, status 0 | confirmed | 21.1 s | confirmed |
+| renewal-stopped (coordinator lever) | 30.2 s | expired | mined, status 0 | confirmed | 24.2 s | confirmed |
+| invalid (dependency flagged INVALID) | 3.0 s | recovering (closed) | mined, status 0 | confirmed | 24.2 s | confirmed |
 
 Two harness defects were found by these runs and fixed: ethers' `NonceManager` left a nonce gap after a refused gas
 estimate (blocked all later transactions), and the campaign's feeder and levers shared one nonce manager (the dependency
