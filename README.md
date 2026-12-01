@@ -64,6 +64,13 @@ npm run public:loop -- --loops 10          # evidence + exposure measurement, bo
 4. *Test scenario* (opt-in) → signed violation → vault refuses, `SecurityIncident`, other vault shows *Revocation pending* with a timer.
 5. Reactive delivers the callback → both vaults *Mandate closed*; any new payment is refused before signature and on-chain.
 
+## BLACKOUT (branch `feature/blackout`)
+
+Freshness leases for multichain applications, built on the same Reactive tooling: a lending pool on Base Sepolia refuses
+new borrowing when observations of a dependency on Unichain Sepolia, renewed through a Reactive Cron loop on Lasna, are no
+longer fresh — including when the renewal service stops. See [docs/blackout/README.md](docs/blackout/README.md),
+[SPEC](docs/blackout/SPEC.md) and [REPORT](docs/blackout/REPORT.md). Public validation is pending (no test funds yet).
+
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md) · [Threat model](docs/THREAT_MODEL.md) · [Extraction policy](docs/EXTRACTION.md)
