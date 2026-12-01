@@ -23,13 +23,29 @@ const balances = async () => ({
   freshness: formatEther(await p.base.getBalance(m.base.freshness)),
   naive: formatEther(await p.base.getBalance(m.base.naive)),
 });
+// All owner transactions (feeder + levers) go through one queue; a failure re-syncs the nonce manager.
+let ownerQueue = Promise.resolve();
+const ownerTx = (f) => {
+  const run = ownerQueue.then(async () => {
+    try {
+      return await (await f()).wait();
+    } catch (e) {
+      ctx.s.unichain?.reset?.();
+      ctx.s.base?.reset?.();
+      ctx.s.lasna?.reset?.();
+      throw e;
+    }
+  });
+  ownerQueue = run.catch(() => {});
+  return run;
+};
 let feeding = true;
 const feeder = (async () => {
   let price = 2000;
   while (feeding) {
     price += Math.random() - 0.5;
     try {
-      await (await c.dependency.publish(BigInt(Math.round(price * 1e8)))).wait();
+      await ownerTx(() => c.dependency.publish(BigInt(Math.round(price * 1e8))));
     } catch (e) {
       console.error("feeder", e.shortMessage || e.message);
     }
@@ -115,8 +131,7 @@ try {
     }[name];
     if (!lever) throw Error("unknown scenario");
     const l0 = await c.registry.leases(app, OP_BORROW);
-    const inj = await lever[0]();
-    const injR = inj ? await inj.wait() : null;
+    const injR = name === "stale-data" ? ((feeding = false), null) : await ownerTx(lever[0]);
     const tInject = Date.now();
     stepRec({ step: "fault-injected", label: "injected-fault", lever: name, tx: injR?.hash, leaseExpiresAt: Number(l0.expiresAt) });
     const closeMs = await waitFor(async () => !(await status()).ok, "lease closed");
@@ -129,13 +144,12 @@ try {
         let price = 2000;
         while (feeding) {
           price += 0.1;
-          await (await c.dependency.publish(BigInt(Math.round(price * 1e8)))).wait().catch(() => {});
+          await ownerTx(() => c.dependency.publish(BigInt(Math.round(price * 1e8)))).catch(() => {});
           for (let t = 0; t < feedEvery && feeding; t += 1000) await sleep(1000);
         }
       })();
     }
-    const rest = await lever[1]();
-    const restR = rest ? await rest.wait() : null;
+    const restR = name === "stale-data" ? null : await ownerTx(lever[1]);
     const tRestore = Date.now();
     stepRec({ step: "restored", tx: restR?.hash, label: "injected-fault" });
     const reopenMs = await waitFor(async () => (await status()).ok, "lease reopened");
