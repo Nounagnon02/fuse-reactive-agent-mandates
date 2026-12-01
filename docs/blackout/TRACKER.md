@@ -9,7 +9,7 @@
 | E — Lending | deposit, gated borrow, repay always, solvency-checked withdraw | 8 tests | lending panel, readable refusals | blocked | done locally |
 | F — Recovery | K distinct spaced fresh observations; reset on outage; config change | in loop suite + property tests | RECOVERING k/K | blocked | done locally |
 | G — UI & evidence | labels, timeline, countdown, refusal reasons, export, levers | — | Chrome: scenario, 500 px, keyboard, outage | wallet flows unverified | done locally |
-| H — Comparison & delivery | measurements, report, docs, repo, video | 9-scenario simulation | — | blocked | partial: simulation + report; no public measures, no video |
+| H — Comparison & delivery | measurements, report, docs, repo, video | 9-scenario simulation | — | blocked | partial: simulation + report + labelled local backup video; no public measures, no public video |
 
 Public prerequisite: fund `0x274c9605409A52a474CD29D5c608E067208B559b` (owner) with test ETH on Base Sepolia and Unichain
 Sepolia, then `npm run admin -- fund-lreact 0.05` for lREACT; the borrower `0x4590D6B61190B7A9ca5E82893520C3ea63F5Ad71`

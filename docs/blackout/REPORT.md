@@ -71,5 +71,5 @@ are implemented but **not verified** (no wallet extension in the test browser, n
 | Public fault scenarios and recovery timeline | blocked | no test funds |
 | Insufficient funding / debt on Reactive | not testable locally | local doubles do not charge; needs a public run |
 | Reorgs on origin chains | not addressed | sequence numbers do not solve reorgs; Lasna claims instant finality (docs) |
-| Video | not produced | Chrome here does not support screencast; a public run is needed for the submission cut |
+| Video | backup only | `media/blackout-local-backup.mp4` (72 s): screenshots of the local-lab scenario assembled with captions, permanently labelled LOCAL SIMULATION / not a live run / not public evidence. The submission video needs the public run |
 | Reproduction by another person | not done | requires a second person |
