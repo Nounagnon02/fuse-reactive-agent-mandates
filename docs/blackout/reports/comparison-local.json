@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30T22:53:34.034Z",
+  "date": "2026-12-01T06:16:35.747Z",
   "environment": "LOCAL SIMULATION (Ganache, simulated Reactive transport, simulated time)",
   "params": {
     "STEP": 5,
@@ -59,7 +59,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -69,7 +69,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -99,7 +99,7 @@
         {
           "step": 6,
           "t": 30,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -109,7 +109,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -119,7 +119,7 @@
         {
           "step": 8,
           "t": 40,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -129,7 +129,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -139,7 +139,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -149,7 +149,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -179,7 +179,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -189,7 +189,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -199,7 +199,7 @@
         {
           "step": 16,
           "t": 80,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -219,7 +219,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -229,7 +229,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -249,7 +249,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -259,7 +259,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -269,7 +269,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -289,7 +289,7 @@
         {
           "step": 25,
           "t": 125,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -299,7 +299,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -309,7 +309,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -319,7 +319,7 @@
         {
           "step": 28,
           "t": 140,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -329,7 +329,7 @@
         {
           "step": 29,
           "t": 145,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -339,7 +339,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -349,7 +349,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 15,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -369,7 +369,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -379,7 +379,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -389,7 +389,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -409,7 +409,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -419,7 +419,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -429,7 +429,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -449,7 +449,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -459,7 +459,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -469,7 +469,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -489,7 +489,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -499,7 +499,7 @@
         {
           "step": 46,
           "t": 230,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -509,7 +509,7 @@
         {
           "step": 47,
           "t": 235,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -529,7 +529,7 @@
         {
           "step": 49,
           "t": 245,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -539,7 +539,7 @@
         {
           "step": 50,
           "t": 250,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -549,7 +549,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -569,7 +569,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -579,7 +579,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -589,7 +589,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -619,7 +619,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -629,7 +629,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -659,7 +659,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -669,7 +669,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -679,7 +679,7 @@
         {
           "step": 64,
           "t": 320,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -699,7 +699,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -709,7 +709,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -719,7 +719,7 @@
         {
           "step": 68,
           "t": 340,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -739,7 +739,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -749,7 +749,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -769,7 +769,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -779,7 +779,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -789,7 +789,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -799,7 +799,7 @@
         {
           "step": 76,
           "t": 380,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -809,7 +809,7 @@
         {
           "step": 77,
           "t": 385,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -819,7 +819,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -829,7 +829,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 15,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -849,7 +849,7 @@
         {
           "step": 81,
           "t": 405,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -859,7 +859,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -869,7 +869,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -889,7 +889,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -899,7 +899,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -909,7 +909,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -919,7 +919,7 @@
         {
           "step": 88,
           "t": 440,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -929,7 +929,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -939,7 +939,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -949,7 +949,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -959,7 +959,7 @@
         {
           "step": 92,
           "t": 460,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -969,7 +969,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -979,7 +979,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -989,7 +989,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1009,7 +1009,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1019,7 +1019,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1029,7 +1029,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1039,7 +1039,7 @@
         {
           "step": 100,
           "t": 500,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1049,7 +1049,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1059,7 +1059,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1069,7 +1069,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1079,7 +1079,7 @@
         {
           "step": 104,
           "t": 520,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1089,7 +1089,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1099,7 +1099,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1109,7 +1109,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1139,7 +1139,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1149,7 +1149,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1159,7 +1159,7 @@
         {
           "step": 112,
           "t": 560,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1179,7 +1179,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1189,7 +1189,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1199,7 +1199,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1209,7 +1209,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1219,7 +1219,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1229,7 +1229,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1252,14 +1252,14 @@
         },
         "freshness": {
           "unsafeAllowed": 0,
-          "safeBlocked": 32,
-          "windowAfterLossS": 40,
+          "safeBlocked": 34,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
-          "safeBlocked": 48,
-          "windowAfterLossS": 40,
+          "safeBlocked": 49,
+          "windowAfterLossS": 35,
           "recoveryDelayS": 40
         }
       },
@@ -1277,7 +1277,7 @@
         {
           "step": 1,
           "t": 5,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1297,7 +1297,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1317,7 +1317,7 @@
         {
           "step": 5,
           "t": 25,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1327,7 +1327,7 @@
         {
           "step": 6,
           "t": 30,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1337,7 +1337,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1357,7 +1357,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1367,7 +1367,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1377,7 +1377,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1397,7 +1397,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1407,7 +1407,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1417,7 +1417,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1437,7 +1437,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1447,7 +1447,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1457,7 +1457,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1467,7 +1467,7 @@
         {
           "step": 20,
           "t": 100,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1477,7 +1477,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1487,7 +1487,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1497,7 +1497,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1507,7 +1507,7 @@
         {
           "step": 24,
           "t": 120,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1517,7 +1517,7 @@
         {
           "step": 25,
           "t": 125,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1527,7 +1527,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1537,7 +1537,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1557,7 +1557,7 @@
         {
           "step": 29,
           "t": 145,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1567,7 +1567,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1577,7 +1577,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1607,7 +1607,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1617,7 +1617,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1647,7 +1647,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1657,7 +1657,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1697,7 +1697,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1717,7 +1717,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -1727,21 +1727,21 @@
         {
           "step": 46,
           "t": 230,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
-          "freshness": true,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 47,
           "t": 235,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
@@ -1757,7 +1757,7 @@
         {
           "step": 49,
           "t": 245,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1767,7 +1767,7 @@
         {
           "step": 50,
           "t": 250,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1777,7 +1777,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1817,7 +1817,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1847,7 +1847,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1857,7 +1857,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1897,7 +1897,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 16,
+          "age": 15,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1927,7 +1927,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1937,7 +1937,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1957,7 +1957,7 @@
         {
           "step": 69,
           "t": 345,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1967,7 +1967,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1977,7 +1977,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -1997,7 +1997,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 6,
+          "age": 5,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2047,7 +2047,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2057,7 +2057,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2067,7 +2067,7 @@
         {
           "step": 80,
           "t": 400,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2077,7 +2077,7 @@
         {
           "step": 81,
           "t": 405,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2087,7 +2087,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2097,7 +2097,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2117,7 +2117,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2127,7 +2127,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2137,7 +2137,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2157,7 +2157,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2167,7 +2167,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2177,7 +2177,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2197,7 +2197,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2207,7 +2207,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2217,7 +2217,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2227,7 +2227,7 @@
         {
           "step": 96,
           "t": 480,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2237,7 +2237,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2247,7 +2247,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2257,7 +2257,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2287,7 +2287,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2297,7 +2297,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2317,7 +2317,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2327,7 +2327,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2337,7 +2337,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2347,7 +2347,7 @@
         {
           "step": 108,
           "t": 540,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2367,7 +2367,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2377,7 +2377,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2397,7 +2397,7 @@
         {
           "step": 113,
           "t": 565,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2407,7 +2407,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2417,7 +2417,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2427,7 +2427,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2437,7 +2437,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2447,7 +2447,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2457,7 +2457,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2470,10 +2470,10 @@
       "scenario": "data-stale-probe-alive",
       "steps": 120,
       "stepSeconds": 5,
-      "unsafeSteps": 32,
+      "unsafeSteps": 34,
       "gates": {
         "naive": {
-          "unsafeAllowed": 32,
+          "unsafeAllowed": 34,
           "safeBlocked": 0,
           "windowAfterLossS": "never refused",
           "recoveryDelayS": 0
@@ -2481,13 +2481,13 @@
         "freshness": {
           "unsafeAllowed": 0,
           "safeBlocked": 0,
-          "windowAfterLossS": 40,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
           "safeBlocked": 16,
-          "windowAfterLossS": 40,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 40
         }
       },
@@ -2495,7 +2495,7 @@
         {
           "step": 0,
           "t": 0,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2515,7 +2515,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2525,7 +2525,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2545,7 +2545,7 @@
         {
           "step": 5,
           "t": 25,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2565,7 +2565,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -2575,7 +2575,7 @@
         {
           "step": 8,
           "t": 40,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2585,7 +2585,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2595,7 +2595,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2605,7 +2605,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2625,7 +2625,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2635,7 +2635,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2645,7 +2645,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2675,7 +2675,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2685,7 +2685,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2695,7 +2695,7 @@
         {
           "step": 20,
           "t": 100,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2705,7 +2705,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2715,7 +2715,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2725,7 +2725,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2735,7 +2735,7 @@
         {
           "step": 24,
           "t": 120,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2755,7 +2755,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2765,7 +2765,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 17,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2775,7 +2775,7 @@
         {
           "step": 28,
           "t": 140,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2785,7 +2785,7 @@
         {
           "step": 29,
           "t": 145,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2795,7 +2795,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2805,7 +2805,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2825,7 +2825,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2835,7 +2835,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2845,7 +2845,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2865,7 +2865,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2875,7 +2875,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2885,7 +2885,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2895,7 +2895,7 @@
         {
           "step": 40,
           "t": 200,
-          "age": 21,
+          "age": 25,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2905,7 +2905,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 26,
+          "age": 31,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2915,7 +2915,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 32,
+          "age": 37,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2925,7 +2925,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 37,
+          "age": 43,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2935,7 +2935,7 @@
         {
           "step": 44,
           "t": 220,
-          "age": 42,
+          "age": 49,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2945,7 +2945,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 48,
+          "age": 56,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -2955,27 +2955,27 @@
         {
           "step": 46,
           "t": 230,
-          "age": 53,
+          "age": 62,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 47,
           "t": 235,
-          "age": 58,
+          "age": 67,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 48,
           "t": 240,
-          "age": 64,
+          "age": 73,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -2985,7 +2985,7 @@
         {
           "step": 49,
           "t": 245,
-          "age": 69,
+          "age": 78,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -2995,7 +2995,7 @@
         {
           "step": 50,
           "t": 250,
-          "age": 74,
+          "age": 84,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3005,7 +3005,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 79,
+          "age": 89,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3015,7 +3015,7 @@
         {
           "step": 52,
           "t": 260,
-          "age": 84,
+          "age": 95,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3025,7 +3025,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 89,
+          "age": 100,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3035,7 +3035,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 94,
+          "age": 106,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3045,7 +3045,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 100,
+          "age": 111,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3055,7 +3055,7 @@
         {
           "step": 56,
           "t": 280,
-          "age": 105,
+          "age": 117,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3065,7 +3065,7 @@
         {
           "step": 57,
           "t": 285,
-          "age": 110,
+          "age": 122,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3075,7 +3075,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 115,
+          "age": 128,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3085,7 +3085,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 120,
+          "age": 133,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3095,7 +3095,7 @@
         {
           "step": 60,
           "t": 300,
-          "age": 125,
+          "age": 139,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3105,7 +3105,7 @@
         {
           "step": 61,
           "t": 305,
-          "age": 130,
+          "age": 144,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3115,7 +3115,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 136,
+          "age": 150,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3125,7 +3125,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 141,
+          "age": 155,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3135,7 +3135,7 @@
         {
           "step": 64,
           "t": 320,
-          "age": 146,
+          "age": 161,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3145,7 +3145,7 @@
         {
           "step": 65,
           "t": 325,
-          "age": 151,
+          "age": 166,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3155,7 +3155,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 156,
+          "age": 172,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3165,7 +3165,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 161,
+          "age": 177,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3175,7 +3175,7 @@
         {
           "step": 68,
           "t": 340,
-          "age": 166,
+          "age": 182,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3185,7 +3185,7 @@
         {
           "step": 69,
           "t": 345,
-          "age": 171,
+          "age": 188,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3195,7 +3195,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 177,
+          "age": 193,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3205,7 +3205,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 182,
+          "age": 199,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3215,7 +3215,7 @@
         {
           "step": 72,
           "t": 360,
-          "age": 187,
+          "age": 204,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3225,7 +3225,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 192,
+          "age": 210,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3235,7 +3235,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 197,
+          "age": 216,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3245,7 +3245,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 202,
+          "age": 221,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3255,7 +3255,7 @@
         {
           "step": 76,
           "t": 380,
-          "age": 207,
+          "age": 226,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3265,7 +3265,7 @@
         {
           "step": 77,
           "t": 385,
-          "age": 212,
+          "age": 232,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3275,7 +3275,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 218,
+          "age": 237,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3285,7 +3285,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 223,
+          "age": 243,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -3295,7 +3295,7 @@
         {
           "step": 80,
           "t": 400,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3305,7 +3305,7 @@
         {
           "step": 81,
           "t": 405,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3315,7 +3315,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3325,7 +3325,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3345,7 +3345,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3355,7 +3355,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3365,7 +3365,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3395,7 +3395,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3405,7 +3405,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3415,7 +3415,7 @@
         {
           "step": 92,
           "t": 460,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3425,7 +3425,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3435,7 +3435,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3445,7 +3445,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3465,7 +3465,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3475,7 +3475,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3485,7 +3485,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3505,7 +3505,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3515,7 +3515,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3525,7 +3525,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3535,7 +3535,7 @@
         {
           "step": 104,
           "t": 520,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3545,7 +3545,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3555,7 +3555,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3565,7 +3565,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3575,7 +3575,7 @@
         {
           "step": 108,
           "t": 540,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3585,7 +3585,7 @@
         {
           "step": 109,
           "t": 545,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3595,7 +3595,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3605,7 +3605,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3615,7 +3615,7 @@
         {
           "step": 112,
           "t": 560,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3625,7 +3625,7 @@
         {
           "step": 113,
           "t": 565,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3635,7 +3635,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3645,7 +3645,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3655,7 +3655,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3665,7 +3665,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3675,7 +3675,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3685,7 +3685,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3708,14 +3708,14 @@
         },
         "freshness": {
           "unsafeAllowed": 0,
-          "safeBlocked": 32,
-          "windowAfterLossS": 40,
+          "safeBlocked": 34,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
-          "safeBlocked": 48,
-          "windowAfterLossS": 40,
+          "safeBlocked": 50,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 40
         }
       },
@@ -3733,7 +3733,7 @@
         {
           "step": 1,
           "t": 5,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3743,7 +3743,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3753,7 +3753,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3793,7 +3793,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -3803,7 +3803,7 @@
         {
           "step": 8,
           "t": 40,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3813,7 +3813,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3823,7 +3823,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3833,7 +3833,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3853,7 +3853,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3863,7 +3863,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3873,7 +3873,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3893,7 +3893,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3903,7 +3903,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3913,7 +3913,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3943,7 +3943,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3953,7 +3953,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3983,7 +3983,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -3993,7 +3993,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4023,7 +4023,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4033,7 +4033,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4043,7 +4043,7 @@
         {
           "step": 32,
           "t": 160,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4063,7 +4063,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4073,7 +4073,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4093,7 +4093,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4103,7 +4103,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4113,7 +4113,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4133,7 +4133,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4143,7 +4143,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4153,7 +4153,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4183,21 +4183,21 @@
         {
           "step": 46,
           "t": 230,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 47,
           "t": 235,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
@@ -4233,7 +4233,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4263,7 +4263,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4273,7 +4273,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4293,7 +4293,7 @@
         {
           "step": 57,
           "t": 285,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4303,7 +4303,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4343,7 +4343,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4353,7 +4353,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4373,7 +4373,7 @@
         {
           "step": 65,
           "t": 325,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4383,7 +4383,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4393,7 +4393,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4433,7 +4433,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4453,7 +4453,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4463,7 +4463,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4473,7 +4473,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4493,7 +4493,7 @@
         {
           "step": 77,
           "t": 385,
-          "age": 6,
+          "age": 5,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4523,7 +4523,7 @@
         {
           "step": 80,
           "t": 400,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4533,7 +4533,7 @@
         {
           "step": 81,
           "t": 405,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4543,7 +4543,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4553,7 +4553,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4573,7 +4573,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4583,7 +4583,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4593,7 +4593,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4603,7 +4603,7 @@
         {
           "step": 88,
           "t": 440,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4623,7 +4623,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4633,7 +4633,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4643,7 +4643,7 @@
         {
           "step": 92,
           "t": 460,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4663,7 +4663,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4673,7 +4673,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4693,7 +4693,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4703,7 +4703,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4713,7 +4713,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4733,7 +4733,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4743,7 +4743,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4753,7 +4753,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 15,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4763,7 +4763,7 @@
         {
           "step": 104,
           "t": 520,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4773,7 +4773,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4783,7 +4783,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4793,7 +4793,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 15,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4813,7 +4813,7 @@
         {
           "step": 109,
           "t": 545,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4823,7 +4823,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4833,7 +4833,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4853,7 +4853,7 @@
         {
           "step": 113,
           "t": 565,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4863,7 +4863,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4873,7 +4873,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4883,7 +4883,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4893,7 +4893,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4903,7 +4903,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4913,7 +4913,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -4936,14 +4936,14 @@
         },
         "freshness": {
           "unsafeAllowed": 0,
-          "safeBlocked": 32,
-          "windowAfterLossS": 40,
+          "safeBlocked": 34,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
-          "safeBlocked": 48,
-          "windowAfterLossS": 40,
+          "safeBlocked": 50,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 40
         }
       },
@@ -4951,7 +4951,7 @@
         {
           "step": 0,
           "t": 0,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4961,7 +4961,7 @@
         {
           "step": 1,
           "t": 5,
-          "age": 6,
+          "age": 5,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4981,7 +4981,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -4991,7 +4991,7 @@
         {
           "step": 4,
           "t": 20,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5001,7 +5001,7 @@
         {
           "step": 5,
           "t": 25,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5011,7 +5011,7 @@
         {
           "step": 6,
           "t": 30,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5021,7 +5021,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5041,7 +5041,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5051,7 +5051,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5061,7 +5061,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5071,7 +5071,7 @@
         {
           "step": 12,
           "t": 60,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5081,7 +5081,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5091,7 +5091,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5101,7 +5101,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5121,7 +5121,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5131,7 +5131,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5141,7 +5141,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5151,7 +5151,7 @@
         {
           "step": 20,
           "t": 100,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5161,7 +5161,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5171,7 +5171,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5181,7 +5181,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5201,7 +5201,7 @@
         {
           "step": 25,
           "t": 125,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5211,7 +5211,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5221,7 +5221,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5241,7 +5241,7 @@
         {
           "step": 29,
           "t": 145,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5251,7 +5251,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5261,7 +5261,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5281,7 +5281,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5291,7 +5291,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5301,7 +5301,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5311,7 +5311,7 @@
         {
           "step": 36,
           "t": 180,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5321,7 +5321,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5331,7 +5331,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5341,7 +5341,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5361,7 +5361,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5371,7 +5371,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5381,7 +5381,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5401,7 +5401,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5411,21 +5411,21 @@
         {
           "step": 46,
           "t": 230,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 47,
           "t": 235,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
@@ -5461,7 +5461,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5481,7 +5481,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5541,7 +5541,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5561,7 +5561,7 @@
         {
           "step": 61,
           "t": 305,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5571,7 +5571,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5581,7 +5581,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5611,7 +5611,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5621,7 +5621,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5641,7 +5641,7 @@
         {
           "step": 69,
           "t": 345,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5651,7 +5651,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5661,7 +5661,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5681,7 +5681,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5691,7 +5691,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5701,7 +5701,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5731,7 +5731,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5741,7 +5741,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5781,7 +5781,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5801,7 +5801,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5821,7 +5821,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -5831,7 +5831,7 @@
         {
           "step": 88,
           "t": 440,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5841,7 +5841,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5851,7 +5851,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5861,7 +5861,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5881,7 +5881,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5891,7 +5891,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5901,7 +5901,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5911,7 +5911,7 @@
         {
           "step": 96,
           "t": 480,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5921,7 +5921,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5931,7 +5931,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5941,7 +5941,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5961,7 +5961,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5971,7 +5971,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -5981,7 +5981,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6001,7 +6001,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6011,7 +6011,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6021,7 +6021,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6041,7 +6041,7 @@
         {
           "step": 109,
           "t": 545,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6051,7 +6051,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6061,7 +6061,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6081,7 +6081,7 @@
         {
           "step": 113,
           "t": 565,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6091,7 +6091,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6101,7 +6101,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6111,7 +6111,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6121,7 +6121,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6131,7 +6131,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6141,7 +6141,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6164,14 +6164,14 @@
         },
         "freshness": {
           "unsafeAllowed": 0,
-          "safeBlocked": 32,
-          "windowAfterLossS": 40,
+          "safeBlocked": 34,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
-          "safeBlocked": 48,
-          "windowAfterLossS": 40,
+          "safeBlocked": 50,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 40
         }
       },
@@ -6199,7 +6199,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6209,7 +6209,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6239,7 +6239,7 @@
         {
           "step": 6,
           "t": 30,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6249,7 +6249,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6259,7 +6259,7 @@
         {
           "step": 8,
           "t": 40,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6269,7 +6269,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6279,7 +6279,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6289,7 +6289,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6309,7 +6309,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6319,7 +6319,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6329,7 +6329,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6339,7 +6339,7 @@
         {
           "step": 16,
           "t": 80,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6349,7 +6349,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6359,7 +6359,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6369,7 +6369,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6389,7 +6389,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6399,7 +6399,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6409,7 +6409,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6439,7 +6439,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6449,7 +6449,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6459,7 +6459,7 @@
         {
           "step": 28,
           "t": 140,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6479,7 +6479,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6489,7 +6489,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6509,7 +6509,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6519,7 +6519,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6529,7 +6529,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6539,7 +6539,7 @@
         {
           "step": 36,
           "t": 180,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6549,7 +6549,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6559,7 +6559,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6569,7 +6569,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6589,7 +6589,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6599,7 +6599,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6609,7 +6609,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6629,7 +6629,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -6639,21 +6639,21 @@
         {
           "step": 46,
           "t": 230,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 47,
           "t": 235,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
@@ -6689,7 +6689,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6709,7 +6709,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6719,7 +6719,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6729,7 +6729,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6749,7 +6749,7 @@
         {
           "step": 57,
           "t": 285,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6759,7 +6759,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6769,7 +6769,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6779,7 +6779,7 @@
         {
           "step": 60,
           "t": 300,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6809,7 +6809,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6829,7 +6829,7 @@
         {
           "step": 65,
           "t": 325,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6839,7 +6839,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6849,7 +6849,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6879,7 +6879,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6889,7 +6889,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6899,7 +6899,7 @@
         {
           "step": 72,
           "t": 360,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6909,7 +6909,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6919,7 +6919,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6929,7 +6929,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6959,7 +6959,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6969,7 +6969,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 15,
+          "age": 16,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -6999,7 +6999,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7009,7 +7009,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7029,7 +7029,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7039,7 +7039,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7049,7 +7049,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7069,7 +7069,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7079,7 +7079,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7089,7 +7089,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7119,7 +7119,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7129,7 +7129,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7139,7 +7139,7 @@
         {
           "step": 96,
           "t": 480,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7149,7 +7149,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 6,
+          "age": 5,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7169,7 +7169,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7189,7 +7189,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7199,7 +7199,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7209,7 +7209,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7229,7 +7229,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7239,7 +7239,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7249,7 +7249,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7259,7 +7259,7 @@
         {
           "step": 108,
           "t": 540,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7269,7 +7269,7 @@
         {
           "step": 109,
           "t": 545,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7279,7 +7279,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7289,7 +7289,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7309,7 +7309,7 @@
         {
           "step": 113,
           "t": 565,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7319,7 +7319,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7329,7 +7329,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7349,7 +7349,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7359,7 +7359,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7369,7 +7369,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7391,9 +7391,9 @@
           "recoveryDelayS": 0
         },
         "freshness": {
-          "unsafeAllowed": 8,
+          "unsafeAllowed": 7,
           "safeBlocked": 0,
-          "windowAfterLossS": 40,
+          "windowAfterLossS": 35,
           "recoveryDelayS": 0
         },
         "blackout": {
@@ -7407,7 +7407,7 @@
         {
           "step": 0,
           "t": 0,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7417,7 +7417,7 @@
         {
           "step": 1,
           "t": 5,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7427,7 +7427,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7437,7 +7437,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7447,7 +7447,7 @@
         {
           "step": 4,
           "t": 20,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7457,7 +7457,7 @@
         {
           "step": 5,
           "t": 25,
-          "age": 6,
+          "age": 5,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7477,7 +7477,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -7497,7 +7497,7 @@
         {
           "step": 9,
           "t": 45,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7507,7 +7507,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7517,7 +7517,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7547,7 +7547,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7557,7 +7557,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7567,7 +7567,7 @@
         {
           "step": 16,
           "t": 80,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7577,7 +7577,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7587,7 +7587,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7597,7 +7597,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7627,7 +7627,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7637,7 +7637,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7667,7 +7667,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7677,7 +7677,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7687,7 +7687,7 @@
         {
           "step": 28,
           "t": 140,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7707,7 +7707,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7717,7 +7717,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7737,7 +7737,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7747,7 +7747,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7757,7 +7757,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7777,7 +7777,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7787,7 +7787,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7797,7 +7797,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -7807,7 +7807,7 @@
         {
           "step": 40,
           "t": 200,
-          "age": 21,
+          "age": 24,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7817,7 +7817,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 26,
+          "age": 30,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7827,7 +7827,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 31,
+          "age": 35,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7837,7 +7837,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 36,
+          "age": 41,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7847,7 +7847,7 @@
         {
           "step": 44,
           "t": 220,
-          "age": 41,
+          "age": 47,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7857,7 +7857,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 47,
+          "age": 53,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7867,7 +7867,7 @@
         {
           "step": 46,
           "t": 230,
-          "age": 52,
+          "age": 58,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7877,17 +7877,17 @@
         {
           "step": 47,
           "t": 235,
-          "age": 57,
+          "age": 64,
           "status": 2,
           "unsafe": true,
           "blackout": false,
-          "freshness": true,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 48,
           "t": 240,
-          "age": 62,
+          "age": 70,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7897,7 +7897,7 @@
         {
           "step": 49,
           "t": 245,
-          "age": 67,
+          "age": 75,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7907,7 +7907,7 @@
         {
           "step": 50,
           "t": 250,
-          "age": 72,
+          "age": 81,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7917,7 +7917,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 78,
+          "age": 86,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7927,7 +7927,7 @@
         {
           "step": 52,
           "t": 260,
-          "age": 83,
+          "age": 92,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7937,7 +7937,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 88,
+          "age": 97,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7947,7 +7947,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 93,
+          "age": 103,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7957,7 +7957,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 98,
+          "age": 108,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7967,7 +7967,7 @@
         {
           "step": 56,
           "t": 280,
-          "age": 103,
+          "age": 113,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7977,7 +7977,7 @@
         {
           "step": 57,
           "t": 285,
-          "age": 108,
+          "age": 118,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7987,7 +7987,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 114,
+          "age": 124,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -7997,7 +7997,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 119,
+          "age": 129,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8007,7 +8007,7 @@
         {
           "step": 60,
           "t": 300,
-          "age": 124,
+          "age": 135,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8017,7 +8017,7 @@
         {
           "step": 61,
           "t": 305,
-          "age": 129,
+          "age": 140,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8027,7 +8027,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 134,
+          "age": 146,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8037,7 +8037,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 139,
+          "age": 151,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8047,7 +8047,7 @@
         {
           "step": 64,
           "t": 320,
-          "age": 144,
+          "age": 157,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8057,7 +8057,7 @@
         {
           "step": 65,
           "t": 325,
-          "age": 149,
+          "age": 162,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8067,7 +8067,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 155,
+          "age": 168,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8077,7 +8077,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 160,
+          "age": 173,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8087,7 +8087,7 @@
         {
           "step": 68,
           "t": 340,
-          "age": 165,
+          "age": 178,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8097,7 +8097,7 @@
         {
           "step": 69,
           "t": 345,
-          "age": 170,
+          "age": 184,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8107,7 +8107,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 175,
+          "age": 189,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8117,7 +8117,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 180,
+          "age": 195,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8127,7 +8127,7 @@
         {
           "step": 72,
           "t": 360,
-          "age": 185,
+          "age": 200,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8137,7 +8137,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 190,
+          "age": 206,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8147,7 +8147,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 196,
+          "age": 211,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8157,7 +8157,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 201,
+          "age": 217,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8167,7 +8167,7 @@
         {
           "step": 76,
           "t": 380,
-          "age": 206,
+          "age": 222,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8177,7 +8177,7 @@
         {
           "step": 77,
           "t": 385,
-          "age": 211,
+          "age": 227,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8187,7 +8187,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 216,
+          "age": 233,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8197,7 +8197,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 221,
+          "age": 239,
           "status": 2,
           "unsafe": true,
           "blackout": false,
@@ -8227,7 +8227,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8237,7 +8237,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8257,7 +8257,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8267,7 +8267,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8277,7 +8277,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8287,7 +8287,7 @@
         {
           "step": 88,
           "t": 440,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8297,7 +8297,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 5,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8307,7 +8307,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 10,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8317,7 +8317,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8337,7 +8337,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8347,7 +8347,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8357,7 +8357,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8377,7 +8377,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8387,7 +8387,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8397,7 +8397,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8407,7 +8407,7 @@
         {
           "step": 100,
           "t": 500,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8417,7 +8417,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8427,7 +8427,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8437,7 +8437,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8457,7 +8457,7 @@
         {
           "step": 105,
           "t": 525,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8467,7 +8467,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8477,7 +8477,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8497,7 +8497,7 @@
         {
           "step": 109,
           "t": 545,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8507,7 +8507,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8517,7 +8517,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8537,7 +8537,7 @@
         {
           "step": 113,
           "t": 565,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8547,7 +8547,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8557,7 +8557,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8567,7 +8567,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8577,7 +8577,7 @@
         {
           "step": 117,
           "t": 585,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8587,7 +8587,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8597,7 +8597,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8610,24 +8610,24 @@
       "scenario": "flapping",
       "steps": 120,
       "stepSeconds": 5,
-      "unsafeSteps": 16,
+      "unsafeSteps": 22,
       "gates": {
         "naive": {
-          "unsafeAllowed": 16,
+          "unsafeAllowed": 22,
           "safeBlocked": 0,
           "windowAfterLossS": "never refused",
           "recoveryDelayS": 0
         },
         "freshness": {
           "unsafeAllowed": 0,
-          "safeBlocked": 0,
-          "windowAfterLossS": 40,
+          "safeBlocked": 2,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
-          "safeBlocked": 40,
-          "windowAfterLossS": 40,
+          "safeBlocked": 41,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 20
         }
       },
@@ -8645,7 +8645,7 @@
         {
           "step": 1,
           "t": 5,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8655,7 +8655,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8665,7 +8665,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8695,7 +8695,7 @@
         {
           "step": 6,
           "t": 30,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8705,7 +8705,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8715,7 +8715,7 @@
         {
           "step": 8,
           "t": 40,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8735,7 +8735,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8745,7 +8745,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8755,7 +8755,7 @@
         {
           "step": 12,
           "t": 60,
-          "age": 22,
+          "age": 25,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8765,7 +8765,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 27,
+          "age": 31,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8775,7 +8775,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 32,
+          "age": 37,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8785,7 +8785,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 37,
+          "age": 43,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8795,7 +8795,7 @@
         {
           "step": 16,
           "t": 80,
-          "age": 43,
+          "age": 49,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8805,7 +8805,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 48,
+          "age": 55,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8815,27 +8815,27 @@
         {
           "step": 18,
           "t": 90,
-          "age": 53,
+          "age": 61,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 19,
           "t": 95,
-          "age": 58,
+          "age": 66,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 20,
           "t": 100,
-          "age": 64,
+          "age": 72,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -8845,7 +8845,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 69,
+          "age": 77,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -8855,7 +8855,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 74,
+          "age": 83,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -8865,7 +8865,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 79,
+          "age": 88,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -8885,7 +8885,7 @@
         {
           "step": 25,
           "t": 125,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8895,7 +8895,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8905,7 +8905,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8935,7 +8935,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8945,7 +8945,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -8965,7 +8965,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8975,7 +8975,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8985,7 +8985,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -8995,7 +8995,7 @@
         {
           "step": 36,
           "t": 180,
-          "age": 21,
+          "age": 24,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9005,7 +9005,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 26,
+          "age": 30,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9015,7 +9015,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 31,
+          "age": 36,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9025,7 +9025,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 37,
+          "age": 41,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9035,7 +9035,7 @@
         {
           "step": 40,
           "t": 200,
-          "age": 42,
+          "age": 47,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9045,7 +9045,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 47,
+          "age": 53,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9055,27 +9055,27 @@
         {
           "step": 42,
           "t": 210,
-          "age": 52,
+          "age": 59,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 43,
           "t": 215,
-          "age": 58,
+          "age": 65,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 44,
           "t": 220,
-          "age": 63,
+          "age": 70,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9085,7 +9085,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 68,
+          "age": 76,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9095,7 +9095,7 @@
         {
           "step": 46,
           "t": 230,
-          "age": 73,
+          "age": 81,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9105,7 +9105,7 @@
         {
           "step": 47,
           "t": 235,
-          "age": 78,
+          "age": 87,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9135,7 +9135,7 @@
         {
           "step": 50,
           "t": 250,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9145,7 +9145,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9165,7 +9165,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9175,7 +9175,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9185,7 +9185,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9205,7 +9205,7 @@
         {
           "step": 57,
           "t": 285,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9215,7 +9215,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9225,7 +9225,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9235,7 +9235,7 @@
         {
           "step": 60,
           "t": 300,
-          "age": 21,
+          "age": 24,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9245,7 +9245,7 @@
         {
           "step": 61,
           "t": 305,
-          "age": 26,
+          "age": 30,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9255,7 +9255,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 32,
+          "age": 36,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9265,7 +9265,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 37,
+          "age": 42,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9275,7 +9275,7 @@
         {
           "step": 64,
           "t": 320,
-          "age": 42,
+          "age": 48,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9285,7 +9285,7 @@
         {
           "step": 65,
           "t": 325,
-          "age": 47,
+          "age": 54,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9295,27 +9295,27 @@
         {
           "step": 66,
           "t": 330,
-          "age": 53,
+          "age": 60,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 67,
           "t": 335,
-          "age": 58,
+          "age": 65,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 68,
           "t": 340,
-          "age": 63,
+          "age": 71,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9325,7 +9325,7 @@
         {
           "step": 69,
           "t": 345,
-          "age": 68,
+          "age": 76,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9335,7 +9335,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 73,
+          "age": 81,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9345,7 +9345,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 78,
+          "age": 87,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9355,7 +9355,7 @@
         {
           "step": 72,
           "t": 360,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9375,7 +9375,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9385,7 +9385,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9405,7 +9405,7 @@
         {
           "step": 77,
           "t": 385,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9415,7 +9415,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9425,7 +9425,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9445,7 +9445,7 @@
         {
           "step": 81,
           "t": 405,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9455,7 +9455,7 @@
         {
           "step": 82,
           "t": 410,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9465,7 +9465,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9475,7 +9475,7 @@
         {
           "step": 84,
           "t": 420,
-          "age": 21,
+          "age": 24,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9485,7 +9485,7 @@
         {
           "step": 85,
           "t": 425,
-          "age": 26,
+          "age": 30,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9495,7 +9495,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 32,
+          "age": 36,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9505,7 +9505,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 37,
+          "age": 41,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9515,7 +9515,7 @@
         {
           "step": 88,
           "t": 440,
-          "age": 42,
+          "age": 47,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9525,7 +9525,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 47,
+          "age": 53,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9535,27 +9535,27 @@
         {
           "step": 90,
           "t": 450,
-          "age": 53,
+          "age": 59,
           "status": 1,
           "unsafe": false,
           "blackout": true,
-          "freshness": true,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 91,
           "t": 455,
-          "age": 58,
+          "age": 65,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 92,
           "t": 460,
-          "age": 63,
+          "age": 71,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9565,7 +9565,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 68,
+          "age": 76,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9575,7 +9575,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 74,
+          "age": 82,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9585,7 +9585,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 79,
+          "age": 87,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -9605,7 +9605,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9615,7 +9615,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9625,7 +9625,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 15,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9715,7 +9715,7 @@
         {
           "step": 108,
           "t": 540,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9735,7 +9735,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9755,7 +9755,7 @@
         {
           "step": 112,
           "t": 560,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9775,7 +9775,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9838,24 +9838,24 @@
       "scenario": "old-message-replayed",
       "steps": 120,
       "stepSeconds": 5,
-      "unsafeSteps": 32,
+      "unsafeSteps": 33,
       "gates": {
         "naive": {
-          "unsafeAllowed": 32,
+          "unsafeAllowed": 33,
           "safeBlocked": 0,
           "windowAfterLossS": "never refused",
           "recoveryDelayS": 0
         },
         "freshness": {
           "unsafeAllowed": 0,
-          "safeBlocked": 0,
-          "windowAfterLossS": 40,
+          "safeBlocked": 1,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 0
         },
         "blackout": {
           "unsafeAllowed": 0,
-          "safeBlocked": 16,
-          "windowAfterLossS": 40,
+          "safeBlocked": 17,
+          "windowAfterLossS": 30,
           "recoveryDelayS": 40
         }
       },
@@ -9863,7 +9863,7 @@
         {
           "step": 0,
           "t": 0,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9873,7 +9873,7 @@
         {
           "step": 1,
           "t": 5,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9883,7 +9883,7 @@
         {
           "step": 2,
           "t": 10,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9893,7 +9893,7 @@
         {
           "step": 3,
           "t": 15,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9903,7 +9903,7 @@
         {
           "step": 4,
           "t": 20,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9913,7 +9913,7 @@
         {
           "step": 5,
           "t": 25,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9923,7 +9923,7 @@
         {
           "step": 6,
           "t": 30,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9933,7 +9933,7 @@
         {
           "step": 7,
           "t": 35,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -9963,7 +9963,7 @@
         {
           "step": 10,
           "t": 50,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9973,7 +9973,7 @@
         {
           "step": 11,
           "t": 55,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -9993,7 +9993,7 @@
         {
           "step": 13,
           "t": 65,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10003,7 +10003,7 @@
         {
           "step": 14,
           "t": 70,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10013,7 +10013,7 @@
         {
           "step": 15,
           "t": 75,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10033,7 +10033,7 @@
         {
           "step": 17,
           "t": 85,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10043,7 +10043,7 @@
         {
           "step": 18,
           "t": 90,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10053,7 +10053,7 @@
         {
           "step": 19,
           "t": 95,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10073,7 +10073,7 @@
         {
           "step": 21,
           "t": 105,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10083,7 +10083,7 @@
         {
           "step": 22,
           "t": 110,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10093,7 +10093,7 @@
         {
           "step": 23,
           "t": 115,
-          "age": 15,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10113,7 +10113,7 @@
         {
           "step": 25,
           "t": 125,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10123,7 +10123,7 @@
         {
           "step": 26,
           "t": 130,
-          "age": 10,
+          "age": 11,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10133,7 +10133,7 @@
         {
           "step": 27,
           "t": 135,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10153,7 +10153,7 @@
         {
           "step": 29,
           "t": 145,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10163,7 +10163,7 @@
         {
           "step": 30,
           "t": 150,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10173,7 +10173,7 @@
         {
           "step": 31,
           "t": 155,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10193,7 +10193,7 @@
         {
           "step": 33,
           "t": 165,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10203,7 +10203,7 @@
         {
           "step": 34,
           "t": 170,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10213,7 +10213,7 @@
         {
           "step": 35,
           "t": 175,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10233,7 +10233,7 @@
         {
           "step": 37,
           "t": 185,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10243,7 +10243,7 @@
         {
           "step": 38,
           "t": 190,
-          "age": 10,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10253,7 +10253,7 @@
         {
           "step": 39,
           "t": 195,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10263,7 +10263,7 @@
         {
           "step": 40,
           "t": 200,
-          "age": 21,
+          "age": 23,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10273,7 +10273,7 @@
         {
           "step": 41,
           "t": 205,
-          "age": 26,
+          "age": 29,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10283,7 +10283,7 @@
         {
           "step": 42,
           "t": 210,
-          "age": 32,
+          "age": 35,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10293,7 +10293,7 @@
         {
           "step": 43,
           "t": 215,
-          "age": 37,
+          "age": 41,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10303,7 +10303,7 @@
         {
           "step": 44,
           "t": 220,
-          "age": 42,
+          "age": 47,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10313,7 +10313,7 @@
         {
           "step": 45,
           "t": 225,
-          "age": 47,
+          "age": 53,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10323,27 +10323,27 @@
         {
           "step": 46,
           "t": 230,
-          "age": 53,
+          "age": 59,
           "status": 1,
           "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 47,
           "t": 235,
-          "age": 58,
+          "age": 65,
           "status": 1,
-          "unsafe": false,
-          "blackout": true,
-          "freshness": true,
+          "unsafe": true,
+          "blackout": false,
+          "freshness": false,
           "naive": true
         },
         {
           "step": 48,
           "t": 240,
-          "age": 63,
+          "age": 71,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10353,7 +10353,7 @@
         {
           "step": 49,
           "t": 245,
-          "age": 68,
+          "age": 76,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10363,7 +10363,7 @@
         {
           "step": 50,
           "t": 250,
-          "age": 73,
+          "age": 82,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10373,7 +10373,7 @@
         {
           "step": 51,
           "t": 255,
-          "age": 79,
+          "age": 87,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10383,7 +10383,7 @@
         {
           "step": 52,
           "t": 260,
-          "age": 84,
+          "age": 92,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10393,7 +10393,7 @@
         {
           "step": 53,
           "t": 265,
-          "age": 89,
+          "age": 98,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10403,7 +10403,7 @@
         {
           "step": 54,
           "t": 270,
-          "age": 94,
+          "age": 104,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10413,7 +10413,7 @@
         {
           "step": 55,
           "t": 275,
-          "age": 99,
+          "age": 109,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10423,7 +10423,7 @@
         {
           "step": 56,
           "t": 280,
-          "age": 104,
+          "age": 114,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10433,7 +10433,7 @@
         {
           "step": 57,
           "t": 285,
-          "age": 109,
+          "age": 120,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10443,7 +10443,7 @@
         {
           "step": 58,
           "t": 290,
-          "age": 114,
+          "age": 126,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10453,7 +10453,7 @@
         {
           "step": 59,
           "t": 295,
-          "age": 120,
+          "age": 131,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10463,7 +10463,7 @@
         {
           "step": 60,
           "t": 300,
-          "age": 125,
+          "age": 137,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10473,7 +10473,7 @@
         {
           "step": 61,
           "t": 305,
-          "age": 130,
+          "age": 142,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10483,7 +10483,7 @@
         {
           "step": 62,
           "t": 310,
-          "age": 135,
+          "age": 148,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10493,7 +10493,7 @@
         {
           "step": 63,
           "t": 315,
-          "age": 140,
+          "age": 153,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10503,7 +10503,7 @@
         {
           "step": 64,
           "t": 320,
-          "age": 145,
+          "age": 159,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10513,7 +10513,7 @@
         {
           "step": 65,
           "t": 325,
-          "age": 150,
+          "age": 164,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10523,7 +10523,7 @@
         {
           "step": 66,
           "t": 330,
-          "age": 156,
+          "age": 170,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10533,7 +10533,7 @@
         {
           "step": 67,
           "t": 335,
-          "age": 161,
+          "age": 175,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10543,7 +10543,7 @@
         {
           "step": 68,
           "t": 340,
-          "age": 166,
+          "age": 180,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10553,7 +10553,7 @@
         {
           "step": 69,
           "t": 345,
-          "age": 171,
+          "age": 186,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10563,7 +10563,7 @@
         {
           "step": 70,
           "t": 350,
-          "age": 176,
+          "age": 191,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10573,7 +10573,7 @@
         {
           "step": 71,
           "t": 355,
-          "age": 181,
+          "age": 197,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10583,7 +10583,7 @@
         {
           "step": 72,
           "t": 360,
-          "age": 186,
+          "age": 202,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10593,7 +10593,7 @@
         {
           "step": 73,
           "t": 365,
-          "age": 192,
+          "age": 208,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10603,7 +10603,7 @@
         {
           "step": 74,
           "t": 370,
-          "age": 197,
+          "age": 213,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10613,7 +10613,7 @@
         {
           "step": 75,
           "t": 375,
-          "age": 202,
+          "age": 219,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10623,7 +10623,7 @@
         {
           "step": 76,
           "t": 380,
-          "age": 207,
+          "age": 224,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10633,7 +10633,7 @@
         {
           "step": 77,
           "t": 385,
-          "age": 212,
+          "age": 230,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10643,7 +10643,7 @@
         {
           "step": 78,
           "t": 390,
-          "age": 217,
+          "age": 235,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10653,7 +10653,7 @@
         {
           "step": 79,
           "t": 395,
-          "age": 222,
+          "age": 240,
           "status": 1,
           "unsafe": true,
           "blackout": false,
@@ -10663,7 +10663,7 @@
         {
           "step": 80,
           "t": 400,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -10693,7 +10693,7 @@
         {
           "step": 83,
           "t": 415,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -10723,7 +10723,7 @@
         {
           "step": 86,
           "t": 430,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -10733,7 +10733,7 @@
         {
           "step": 87,
           "t": 435,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": false,
@@ -10743,7 +10743,7 @@
         {
           "step": 88,
           "t": 440,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10753,7 +10753,7 @@
         {
           "step": 89,
           "t": 445,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10763,7 +10763,7 @@
         {
           "step": 90,
           "t": 450,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10773,7 +10773,7 @@
         {
           "step": 91,
           "t": 455,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10793,7 +10793,7 @@
         {
           "step": 93,
           "t": 465,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10803,7 +10803,7 @@
         {
           "step": 94,
           "t": 470,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10813,7 +10813,7 @@
         {
           "step": 95,
           "t": 475,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10833,7 +10833,7 @@
         {
           "step": 97,
           "t": 485,
-          "age": 5,
+          "age": 6,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10843,7 +10843,7 @@
         {
           "step": 98,
           "t": 490,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10853,7 +10853,7 @@
         {
           "step": 99,
           "t": 495,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10863,7 +10863,7 @@
         {
           "step": 100,
           "t": 500,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10873,7 +10873,7 @@
         {
           "step": 101,
           "t": 505,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10883,7 +10883,7 @@
         {
           "step": 102,
           "t": 510,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10893,7 +10893,7 @@
         {
           "step": 103,
           "t": 515,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10923,7 +10923,7 @@
         {
           "step": 106,
           "t": 530,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10933,7 +10933,7 @@
         {
           "step": 107,
           "t": 535,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10943,7 +10943,7 @@
         {
           "step": 108,
           "t": 540,
-          "age": 0,
+          "age": 1,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10953,7 +10953,7 @@
         {
           "step": 109,
           "t": 545,
-          "age": 6,
+          "age": 7,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10963,7 +10963,7 @@
         {
           "step": 110,
           "t": 550,
-          "age": 11,
+          "age": 13,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10973,7 +10973,7 @@
         {
           "step": 111,
           "t": 555,
-          "age": 16,
+          "age": 19,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -10983,7 +10983,7 @@
         {
           "step": 112,
           "t": 560,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -11003,7 +11003,7 @@
         {
           "step": 114,
           "t": 570,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -11013,7 +11013,7 @@
         {
           "step": 115,
           "t": 575,
-          "age": 16,
+          "age": 18,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -11023,7 +11023,7 @@
         {
           "step": 116,
           "t": 580,
-          "age": 1,
+          "age": 0,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -11043,7 +11043,7 @@
         {
           "step": 118,
           "t": 590,
-          "age": 11,
+          "age": 12,
           "status": 1,
           "unsafe": false,
           "blackout": true,
@@ -11053,7 +11053,7 @@
         {
           "step": 119,
           "t": 595,
-          "age": 16,
+          "age": 17,
           "status": 1,
           "unsafe": false,
           "blackout": true,

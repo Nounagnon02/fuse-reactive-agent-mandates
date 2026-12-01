@@ -13,7 +13,7 @@ Every result below is labelled with its environment. **No public transaction exi
 
 ## 1. Automated tests (LOCAL TEST) — `npm test`
 
-77 tests pass (35 FUSE + 42 BLACKOUT) on Node 24.16 (2026-11-30). BLACKOUT suites:
+84 tests pass (35 FUSE + 49 BLACKOUT) on Node 24.16 (2026-12-01), including 6 regression tests for the independent review ([REVIEW.md](REVIEW.md)). BLACKOUT suites:
 
 | Suite | What it checks |
 |---|---|
@@ -28,17 +28,17 @@ Several fault-heavy seeds produced no accepted borrow, so invariant 1 was exerci
 
 ## 2. Three-gate comparison (SIMULATION) — `npm run blackout:compare`
 
-Full table: [reports/comparison-local.md](reports/comparison-local.md). Summary: the naive relay allows up to 40 unsafe borrows
-per scenario; the freshness check allows 8 when the dependency is flagged INVALID (it ignores status) and none otherwise;
+Full table: [reports/comparison-local.md](reports/comparison-local.md). Summary (re-run after the review fixes): the naive relay allows up to 40 unsafe borrows
+per scenario; the freshness check allows 7 when the dependency is flagged INVALID (it ignores status) and none otherwise;
 BLACKOUT allows none in all 9 scenarios. On silence (probe stopped, renewal stopped, callbacks lost/delayed, stale data)
-BLACKOUT and the freshness check react **identically** (40 s window). BLACKOUT's cost: recovery hysteresis blocks safe
-borrows (8 at start-up, ~40 s to reopen after each incident, 40 steps during flapping) **without a measured safety
+BLACKOUT and the freshness check react essentially **identically** (~30 s window). BLACKOUT's cost: recovery hysteresis blocks safe
+borrows (8 at start-up, ~40 s to reopen after each incident, ~41 steps during flapping) **without a measured safety
 benefit** under the age+status ground truth. Its measured advantages: immediate close on authenticated INVALID data,
 config binding, per-app scoping, strict ordering.
 
 ## 3. Public scripts run end-to-end (REHEARSAL — not evidence)
 
-Same `deploy.mjs`, `ops.mjs`, `campaign-public.mjs` and testnet server runtime as for the public run; TTL 30 s, K 3,
+Rehearsal runs predate the review fixes (2026-11-30, commit fd683c9); same `deploy.mjs`, `ops.mjs`, `campaign-public.mjs` and testnet server runtime as for the public run; TTL 30 s, K 3,
 spacing 6 s, simulated Cron every 3 s. Reports: `reports/rehearsal/`.
 
 | Scenario | Lease closed after fault | Close reason | Borrow during incident | Repay during incident | Reopened after restore | Borrow after recovery |
