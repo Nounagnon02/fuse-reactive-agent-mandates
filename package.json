@@ -1,10 +1,10 @@
 {
   "name": "fuse-agent-mandates",
   "version": "2.0.0",
-  "description": "Spending mandates for AI agents: pre-check before signing, on-chain vault limits, cross-chain revocation with Reactive Network",
+  "description": "BLACKOUT \u2014 expiring cross-chain authorizations with verified recovery",
   "scripts": {
     "test": "node --test --test-isolation=none test/*.test.mjs",
-    "start": "node server.mjs",
+    "start": "node blackout-server.mjs",
     "compile": "node scripts/compile.mjs",
     "model:setup": "node scripts/setup-model.mjs",
     "evaluate": "node scripts/evaluate-v2.mjs",
@@ -20,7 +20,8 @@
     "blackout:ops": "node scripts/blackout/ops.mjs",
     "blackout:campaign": "node scripts/blackout/campaign-public.mjs",
     "blackout:compare": "node scripts/blackout/campaign-local.mjs",
-    "blackout:rehearsal": "node scripts/blackout/rehearsal.mjs"
+    "blackout:rehearsal": "node scripts/blackout/rehearsal.mjs",
+    "fuse:start": "node server.mjs"
   },
   "keywords": [],
   "author": "",

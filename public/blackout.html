@@ -3,88 +3,371 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BLACKOUT — freshness leases for multichain apps</title>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta
+      name="description"
+      content="BLACKOUT makes cross-chain permissions expire safely when the data stops. Explore the protocol, manage a test position and verify every event."
+    />
+    <meta name="theme-color" content="#14261e" />
+    <title>BLACKOUT · Safety that stays on</title>
+    <link rel="icon" href="/blackout-mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/blackout.css" />
     <script src="/blackout.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="top">
-      <div class="wrap row">
-        <strong class="logo">BLACKOUT</strong>
-        <span class="tag">New risk is refused when security data is not fresh enough — even if the renewal service dies.</span>
-        <span id="env" class="env" data-env="unknown">State not verified</span>
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview" aria-label="BLACKOUT home"
+        ><img src="/blackout-mark.svg" alt="" width="34" height="34" /><span
+          >BLACKOUT<span class="brand-sub">CROSS-CHAIN SAFETY</span></span
+        ></a
+      >
+      <div class="workspace-label">WORKSPACE</div>
+      <nav>
+        <a class="nav-link active" href="#overview"
+          ><span aria-hidden="true">◈</span> Overview</a
+        ><a class="nav-link" href="#lending"
+          ><span aria-hidden="true">▤</span> Your position</a
+        ><a class="nav-link" href="#faults"
+          ><span aria-hidden="true">⌁</span> Resilience lab</a
+        ><a class="nav-link" href="#evidence"
+          ><span aria-hidden="true">≡</span> Evidence</a
+        >
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note">
+          <span class="mini-mark" aria-hidden="true">B</span
+          ><strong>Built to fail closed.</strong>
+          <p>When the signal stops,<br />new risk stops with it.</p>
+        </div>
+        <a href="#how-it-works" class="text-link">How BLACKOUT works</a
+        ><span class="sidebar-version">REACTIVE OMNI · TESTNET PROTOTYPE</span>
       </div>
-    </header>
-    <main id="main" class="wrap">
-      <p id="env-note" class="note" role="note">…</p>
-      <ul class="legend" aria-label="Provenance labels">
-        <li><span class="lbl" data-l="public-confirmed">Public transaction confirmed</span></li>
-        <li><span class="lbl" data-l="local-simulation">Local simulation</span></li>
-        <li><span class="lbl" data-l="injected-fault">Fault injected by our demo</span></li>
-        <li><span class="lbl" data-l="replayed">Historical data replayed</span></li>
-        <li><span class="lbl" data-l="unverified">Currently not verifiable</span></li>
-      </ul>
-      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
-
-      <section class="grid3" aria-label="System state">
-        <article class="card" aria-labelledby="dep-h">
-          <h2 id="dep-h">Dependency <small>Unichain Sepolia</small></h2>
-          <dl id="dep"></dl>
-        </article>
-        <article class="card" aria-labelledby="co-h">
-          <h2 id="co-h">Reactive coordinator <small>Lasna</small></h2>
-          <dl id="coord"></dl>
-        </article>
-        <article class="card lease" aria-labelledby="le-h">
-          <h2 id="le-h">Lease for borrowing <small>Base Sepolia</small></h2>
-          <p id="lease-big" class="big" data-s="unknown">—</p>
-          <p id="countdown" class="countdown" aria-live="off">—</p>
-          <dl id="lease"></dl>
-        </article>
-      </section>
-
-      <section class="card" aria-labelledby="cmp-h">
-        <h2 id="cmp-h">Same data, three gates</h2>
-        <p class="sub">Naive relay (no expiry) · classic freshness check · BLACKOUT lease with recovery. All receive the same observations.</p>
-        <div id="gates" class="gates"></div>
-      </section>
-
-      <section class="card" aria-labelledby="lend-h">
-        <h2 id="lend-h">Lending pool (test tokens)</h2>
-        <div id="wallet-row" class="row" hidden>
-          <button id="connect" class="btn" type="button">Connect wallet</button>
-          <span id="wallet" class="sub">Wallet signs operations on Base Sepolia.</span>
+    </aside>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="breadcrumb">
+          Workspace <span>/</span> <strong>Overview</strong>
         </div>
-        <div id="position" class="positions"></div>
-        <form id="op-form" class="row wrapr">
-          <label>Pool <select id="pool"><option value="blackout">BLACKOUT</option><option value="freshness">Freshness gate (control)</option><option value="naive">Naive relay (control)</option></select></label>
-          <label>Amount <input id="amount" inputmode="decimal" value="100" /></label>
-          <button class="btn primary" data-op="borrow" type="submit">Borrow</button>
-          <button class="btn" data-op="repay" type="submit">Repay</button>
-          <button class="btn" data-op="deposit" type="submit">Deposit collateral</button>
-          <button class="btn" data-op="withdraw" type="submit">Withdraw collateral</button>
-        </form>
-        <div id="op-result" class="result" aria-live="polite"></div>
-      </section>
-
-      <section class="card faults" id="faults" aria-labelledby="f-h">
-        <h2 id="f-h">Fault injection <span class="lbl" data-l="injected-fault">demo levers</span></h2>
-        <p class="sub">Each lever is recorded as an injected fault. None of them changes the contract rules.</p>
-        <div class="levers" id="levers"></div>
-      </section>
-
-      <section class="card" aria-labelledby="t-h">
-        <div class="row between"><h2 id="t-h">Evidence timeline</h2><a class="btn small" href="/api/export" download>Export report (JSON)</a></div>
-        <div class="table-wrap">
-          <table>
-            <caption class="sr-only">Events from the three chains, newest first</caption>
-            <thead><tr><th scope="col">Time</th><th scope="col">Chain</th><th scope="col">Event</th><th scope="col">Detail</th><th scope="col">Provenance</th><th scope="col">Tx</th></tr></thead>
-            <tbody id="events"></tbody>
-          </table>
+        <div class="topbar-right">
+          <span id="env" class="env" data-env="unknown">Connecting</span
+          ><a class="btn small" href="/api/export" download>Export evidence</a>
         </div>
-      </section>
-    </main>
+      </header>
+      <main id="main">
+        <section id="overview" class="overview">
+          <div class="page-heading">
+            <div>
+              <p class="eyebrow">THE BLACKOUT PROTOCOL</p>
+              <h1>Safety that stays on.</h1>
+              <p class="page-sub">
+                An automatic stop for new risk. Even when the network goes
+                quiet.
+              </p>
+            </div>
+            <span class="network-chip">Unichain · Reactive · Base</span>
+          </div>
+          <p id="env-note" class="env-note" role="note">
+            Connecting to the control server. Contract state is not yet
+            verified.
+          </p>
+          <div
+            id="notice"
+            class="notice"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></div>
+          <div class="overview-grid">
+            <article
+              class="protection-card"
+              aria-labelledby="protection-heading"
+            >
+              <div class="panel-heading">
+                <h2 id="protection-heading">Borrowing protection</h2>
+                <span class="live-label" id="verification-label"
+                  >VERIFYING</span
+                >
+              </div>
+              <div class="protection-center">
+                <div class="status-orbit" aria-hidden="true">
+                  <svg viewBox="0 0 120 120">
+                    <circle class="orbit-track" cx="60" cy="60" r="51" />
+                    <circle
+                      id="lease-ring"
+                      class="orbit-value"
+                      cx="60"
+                      cy="60"
+                      r="51"
+                    />
+                    <path
+                      d="M60 34 80 42v18c0 15-20 27-20 27S40 75 40 60V42z"
+                    />
+                    <path d="m50 60 7 7 15-16" />
+                  </svg>
+                </div>
+                <div>
+                  <p id="lease-big" class="big" data-s="unknown">Verifying</p>
+                  <p id="status-description">
+                    Waiting for a verified contract read.
+                  </p>
+                </div>
+              </div>
+              <div class="lease-footer">
+                <span id="countdown">—</span
+                ><span id="recovery-summary">Recovery policy —</span>
+              </div>
+            </article>
+            <article class="card signal-card" aria-labelledby="signal-heading">
+              <div class="panel-heading">
+                <h2 id="signal-heading">One continuous safety signal</h2>
+                <span class="sub">3 networks</span>
+              </div>
+              <div class="signal-path">
+                <div class="signal-node">
+                  <span class="chain-icon unichain">U</span
+                  ><strong>Observe</strong><span>Unichain</span
+                  ><small id="source-signal">Waiting</small>
+                </div>
+                <div class="signal-line" aria-hidden="true"></div>
+                <div class="signal-node">
+                  <span class="chain-icon reactive">R</span
+                  ><strong>Renew</strong><span>Reactive</span
+                  ><small id="renewal-signal">Waiting</small>
+                </div>
+                <div class="signal-line" aria-hidden="true"></div>
+                <div class="signal-node">
+                  <span class="chain-icon base">B</span><strong>Protect</strong
+                  ><span>Base</span
+                  ><small id="destination-signal">Waiting</small>
+                </div>
+              </div>
+              <p class="signal-caption">
+                Permission has an expiry. No emergency transaction is needed to
+                stop new borrowing.
+              </p>
+            </article>
+          </div>
+          <div class="metrics">
+            <article>
+              <span>Source price <small>test collateral</small></span
+              ><strong id="metric-price">—</strong>
+              <p id="metric-age">Waiting for source data</p>
+            </article>
+            <article>
+              <span>Authorization lifetime</span
+              ><strong id="metric-ttl">—</strong>
+              <p>Measured from source data time</p>
+            </article>
+            <article>
+              <span>Recovery threshold</span
+              ><strong id="metric-recovery">—</strong>
+              <p id="metric-spacing">Distinct, fresh observations</p>
+            </article>
+          </div>
+          <details class="card diagnostics">
+            <summary>
+              Inspect the live protocol state
+              <span>Contract reads across all three networks</span>
+            </summary>
+            <div class="diagnostic-grid">
+              <div>
+                <h3>Source · Unichain</h3>
+                <dl id="dep"></dl>
+              </div>
+              <div>
+                <h3>Coordinator · Reactive</h3>
+                <dl id="coord"></dl>
+              </div>
+              <div>
+                <h3>Authorization · Base</h3>
+                <dl id="lease"></dl>
+              </div>
+            </div>
+          </details>
+        </section>
+        <section id="lending" class="section-block" aria-labelledby="lend-h">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR POSITION</p>
+              <h2 id="lend-h">Borrow with a safety boundary.</h2>
+            </div>
+            <span class="section-note">Test tokens only · No real yield</span>
+          </div>
+          <div class="card lending-card">
+            <div class="lending-header">
+              <div>
+                <h3>Manage your position</h3>
+                <p class="sub">
+                  Deposit collateral, borrow test dollars, and repay at any
+                  time.
+                </p>
+              </div>
+              <div id="wallet-row" class="wallet-row" hidden>
+                <button id="connect" class="btn primary" type="button">
+                  Connect wallet</button
+                ><span id="wallet" class="sub">Base Sepolia required</span>
+              </div>
+            </div>
+            <p id="account-note" class="sub">
+              Local demo account · positions reflect actual local contract
+              transactions.
+            </p>
+            <div id="position" class="positions"></div>
+            <form id="op-form">
+              <div class="form-fields">
+                <label for="pool"
+                  >Protection model<select id="pool">
+                    <option value="blackout">
+                      BLACKOUT · expiry + recovery
+                    </option>
+                    <option value="freshness">Freshness + valid status</option>
+                    <option value="naive">Naive relay · no expiry</option>
+                  </select></label
+                ><label for="amount"
+                  >Amount<input
+                    id="amount"
+                    inputmode="decimal"
+                    autocomplete="off"
+                    value="100"
+                    aria-describedby="amount-help"
+                /></label>
+              </div>
+              <p id="amount-help" class="sub">
+                Borrow / repay in tUSD. Deposit / withdraw in tCOL. Maximum 18
+                decimal places.
+              </p>
+              <div class="op-buttons">
+                <button class="btn primary" data-op="borrow" type="submit">
+                  Borrow</button
+                ><button class="btn" data-op="repay" type="submit">Repay</button
+                ><button class="btn" data-op="deposit" type="submit">
+                  Deposit collateral</button
+                ><button class="btn" data-op="withdraw" type="submit">
+                  Withdraw collateral
+                </button>
+              </div>
+            </form>
+            <div id="op-result" class="result" aria-live="polite"></div>
+            <p class="safety-note">
+              Repayment stays available during an outage. Withdrawals without
+              debt do too.
+            </p>
+          </div>
+        </section>
+        <section id="faults" class="section-block" aria-labelledby="f-h">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">RESILIENCE LAB</p>
+              <h2 id="f-h">Break the signal. Watch the boundary.</h2>
+            </div>
+            <span class="pill amber">Controlled fault injection</span>
+          </div>
+          <p class="section-intro">
+            Stop a component below, wait for the authorization to expire, then
+            try borrowing. Restore it to watch recovery. Every action is
+            recorded.
+          </p>
+          <div class="card fault-card">
+            <div class="levers" id="levers"></div>
+          </div>
+          <div class="card comparison">
+            <div class="panel-heading">
+              <div>
+                <h3>Same observation. Different decisions.</h3>
+                <p class="sub">
+                  The stronger control checks both freshness and status.
+                  BLACKOUT adds recovery and configuration binding.
+                </p>
+              </div>
+            </div>
+            <div id="gates" class="gates"></div>
+            <p class="comparison-note">
+              A longer recovery can block otherwise safe operations. This is a
+              deliberate availability trade-off, not a claim of universal
+              superiority.
+            </p>
+          </div>
+        </section>
+        <section id="evidence" class="section-block" aria-labelledby="t-h">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">DON’T TRUST THE DASHBOARD. VERIFY IT.</p>
+              <h2 id="t-h">Every event leaves a trail.</h2>
+            </div>
+            <a class="btn" href="/api/export" download>Download JSON</a>
+          </div>
+          <div class="card evidence-card">
+            <div class="evidence-tools">
+              <label for="event-filter"
+                >Show events<select id="event-filter">
+                  <option value="all">All activity</option>
+                  <option value="financial">Financial operations</option>
+                  <option value="safety">Protection & recovery</option>
+                  <option value="faults">Injected faults & replays</option>
+                </select></label
+              ><span id="event-count" class="sub">No events yet</span>
+            </div>
+            <div
+              class="table-wrap"
+              tabindex="0"
+              aria-label="Scrollable evidence timeline"
+            >
+              <table>
+                <caption class="sr-only">
+                  Events across three networks, newest first
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Time</th>
+                    <th scope="col">Network</th>
+                    <th scope="col">Event</th>
+                    <th scope="col">Details</th>
+                    <th scope="col">Evidence type</th>
+                    <th scope="col">Transaction</th>
+                  </tr>
+                </thead>
+                <tbody id="events"></tbody>
+              </table>
+            </div>
+            <div class="evidence-footer">
+              Local simulation and injected faults are labelled. Public
+              transactions link to their block explorer.
+            </div>
+          </div>
+        </section>
+        <section id="how-it-works" class="how-section">
+          <div>
+            <p class="eyebrow">THE PRINCIPLE</p>
+            <h2>Permission should never outlive its evidence.</h2>
+          </div>
+          <div>
+            <p>
+              BLACKOUT grants a short authorization based on fresh source data.
+              When updates stop, that permission expires on Base without waiting
+              for another cross-chain message.
+            </p>
+            <p>
+              Recovery requires several distinct, fresh observations. Repayment
+              remains available so people can reduce their exposure.
+            </p>
+            <p class="sub">
+              This is a test-token prototype, not a production lending market.
+              Local transport is simulated; public execution requires funded
+              testnet deployments.
+            </p>
+          </div>
+        </section>
+        <footer>
+          <a class="footer-brand" href="#overview">BLACKOUT</a
+          ><span>Built with Reactive Network · Evidence over promises.</span
+          ><a
+            href="https://github.com/Nounagnon02/fuse-reactive-agent-mandates/tree/feature/blackout"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Source on GitHub</a
+          >
+        </footer>
+      </main>
+    </div>
   </body>
 </html>
