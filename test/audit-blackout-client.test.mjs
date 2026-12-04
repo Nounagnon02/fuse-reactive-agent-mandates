@@ -379,3 +379,15 @@ test("account change while a transaction is pending reports its hash and never i
   );
   assert.equal(sent, 1);
 });
+
+test("dashboard distinguishes a pending stronger threshold from the next recovery policy", () => {
+  const c = client(async () => {});
+  c.run(
+    'state={mode:"local",now:{base:1},lease:{ok:true,config:{ttl:120,recoveryK:1,recoverySpacing:0},recovery:{active:false,count:3,needed:3}}};verified=true;fetchedAt=Date.now();renderSummary()',
+  );
+  assert.equal(c.text("#metric-recovery"), "1 observation");
+  c.run(
+    "state.lease.recovery.active=true;state.lease.ok=false;renderSummary()",
+  );
+  assert.equal(c.text("#metric-recovery"), "3 observations");
+});

@@ -36,7 +36,7 @@ Desktop (1440 × 1000) and mobile (390 × 844) layouts were inspected with no ho
 ## Automated verification
 
 - Full suite after the contract, runtime and operator changes: **119 tests reported, 119 passed**, no skipped or cancelled tests. [Output](reports/completion/tests.txt).
-- The final client suite, including two additional wallet cases and the last presentation changes: **18 reported tests, 18 passed**. It overlaps with the full suite above; these numbers must not be added together. [Output](reports/completion/client-final.txt).
+- The final client suite, including two additional wallet cases and recovery-policy display: **19 reported tests, 19 passed**. It overlaps with the full suite above; these numbers must not be added together. [Output](reports/completion/client-final.txt).
 - Independent regressions cover the three original contract defects, threshold persistence through closure/reset, honest recovery after clock skew, valid-status controls, fresh-wallet ERC20 flows, rejected/failed approvals, account changes, amount validation and both fault toggle directions.
 - HTTP tests cover actual local contract updates, expiration/recovery, invalid input, Host/Origin checks, JSON/body limits and export provenance.
 - JavaScript syntax and Git whitespace checks passed. Source formatting is applied with the repository's installed formatter.

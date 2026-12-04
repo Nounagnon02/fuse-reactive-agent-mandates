@@ -862,7 +862,9 @@ async function walletOp(op, pool, amount) {
 function renderSummary() {
   const l = state?.lease,
     good = verified && !state?.stale && l;
-  const needed = l?.recovery?.needed || l?.config?.recoveryK;
+  const needed = l?.recovery?.active
+    ? l.recovery.needed || l.config.recoveryK
+    : l?.config?.recoveryK;
   $("#verification-label").textContent = good
     ? "VERIFIED READ"
     : "NOT VERIFIED";
@@ -883,7 +885,9 @@ function renderSummary() {
       ? `${Math.max(0, baseNow() - state.dependency.updatedAt)} s since source update`
       : "Source state not verified";
   $("#metric-ttl").textContent = good ? `${l.config.ttl} s` : "—";
-  $("#metric-recovery").textContent = good ? `${needed} observations` : "—";
+  $("#metric-recovery").textContent = good
+    ? `${needed} observation${needed === 1 ? "" : "s"}`
+    : "—";
   $("#metric-spacing").textContent = good
     ? `At least ${l.config.recoverySpacing} s apart`
     : "Recovery policy not verified";

@@ -8,48 +8,49 @@ Falling back to a NodeJS implementation; performance may be degraded.
 
 
 ▶ AUDIT client wallet paths (provider simulated, no browser extension)
-  ✔ no connected wallet refuses before sending (6.424452ms)
-  ✔ wrong network and refused switch give an actionable error (1.017524ms)
-  ✔ wallet connection refusal is displayed (1.022234ms)
-  ✔ signature refusal is not claimed as a confirmed transaction (1.015984ms)
-  ✔ receipt failure is not claimed as success (2.047724ms)
-✔ AUDIT client wallet paths (provider simulated, no browser extension) (13.385115ms)
+  ✔ no connected wallet refuses before sending (5.770241ms)
+  ✔ wrong network and refused switch give an actionable error (1.995988ms)
+  ✔ wallet connection refusal is displayed (2.219591ms)
+  ✔ signature refusal is not claimed as a confirmed transaction (2.01045ms)
+  ✔ receipt failure is not claimed as success (4.301897ms)
+✔ AUDIT client wallet paths (provider simulated, no browser extension) (18.338408ms)
 AUDIT wallet deposit {
   allowance: '0',
   collateral: '1000000000000000000',
   sent: [
     {
-      to: '0xaBe826Bd5C12f07fc486ADE82aa2eD83492A2614',
+      to: '0xeF34D1629Df8f8145A9De818267605be9aC9eA1e',
       selector: '0x095ea7b3'
     },
     {
-      to: '0x4C58c2b7BfB06fC1B9CBEcF21C1aaECc985b08fE',
+      to: '0x754f5b5C165D0EDa1753ffCFe7a235AE397A4617',
       selector: '0xb6b55f25'
     }
   ],
   error: undefined
 }
 ▶ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet
-  ✔ new wallet deposits from UI without manual pre-approval (685.225837ms)
+  ✔ new wallet deposits from UI without manual pre-approval (592.070972ms)
 AUDIT wallet repay { allowance: '0', debt: '9000000000000000000', error: undefined }
-  ✔ new wallet repays from UI without manual debt-token pre-approval (626.715204ms)
+  ✔ new wallet repays from UI without manual debt-token pre-approval (655.025354ms)
 AUDIT unverified gates: Naive relay (no expiry) unverified  Freshness + valid status unverified  BLACKOUT lease unverified
-✔ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet (8200.611426ms)
-✔ AUDIT: unverified state must not keep saying borrowing is authorized (3.477234ms)
-✔ client amount validation rejects malformed, nonpositive and uint256-overflow input (2.60553ms)
-✔ drop and delay buttons enable and disable the actual requested flag (3.818438ms)
+✔ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet (7565.443156ms)
+✔ AUDIT: unverified state must not keep saying borrowing is authorized (3.594058ms)
+✔ client amount validation rejects malformed, nonpositive and uint256-overflow input (2.668455ms)
+✔ drop and delay buttons enable and disable the actual requested flag (4.009896ms)
 ▶ failed approval prevents the pool call; account change after approval also stops the operation
-  ✔ approval-reverted (3.450102ms)
-  ✔ account-changed (2.886069ms)
-  ✔ approval-rejected (1.565673ms)
-✔ failed approval prevents the pool call; account change after approval also stops the operation (8.875231ms)
-✔ sufficient allowance skips approval and sends only the requested deposit (3.052124ms)
-✔ account change while a transaction is pending reports its hash and never invites a blind retry (3.484298ms)
-ℹ tests 18
+  ✔ approval-reverted (2.341771ms)
+  ✔ account-changed (2.946334ms)
+  ✔ approval-rejected (1.5638ms)
+✔ failed approval prevents the pool call; account change after approval also stops the operation (7.817577ms)
+✔ sufficient allowance skips approval and sends only the requested deposit (2.989484ms)
+✔ account change while a transaction is pending reports its hash and never invites a blind retry (3.468448ms)
+✔ dashboard distinguishes a pending stronger threshold from the next recovery policy (1.460963ms)
+ℹ tests 19
 ℹ suites 0
-ℹ pass 18
+ℹ pass 19
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 9102.60941
+ℹ duration_ms 8308.977856
