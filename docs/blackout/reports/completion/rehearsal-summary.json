@@ -1,0 +1,38 @@
+{
+  "environment": "LOCAL REHEARSAL \u2014 simulated Reactive transport, not public evidence",
+  "checks": [
+    {
+      "scenario": "observe",
+      "passed": true,
+      "confirmedLeaseRenewals": 31
+    },
+    {
+      "scenario": "invalid",
+      "passed": true,
+      "windowAfterInjectionMs": 3056,
+      "recoveryMs": 12120,
+      "incidentMs": 3768
+    },
+    {
+      "scenario": "renewal-stopped",
+      "passed": true,
+      "windowAfterInjectionMs": 30295,
+      "recoveryMs": 9103,
+      "incidentMs": 30986
+    },
+    {
+      "scenario": "stale-data",
+      "passed": true,
+      "windowAfterInjectionMs": 30314,
+      "recoveryMs": 12124,
+      "incidentMs": 30865
+    },
+    {
+      "scenario": "stop-observations",
+      "passed": true,
+      "windowAfterInjectionMs": 30294,
+      "recoveryMs": 12118,
+      "incidentMs": 30975
+    }
+  ]
+}

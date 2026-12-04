@@ -81,3 +81,11 @@ for: naive relay without expiry, freshness gate, BLACKOUT — on identical messa
 
 BLACKOUT does not prove a dependency is safe; it enforces minimum freshness of precisely defined observations. It relies
 on Reactive Network and the official callback proxies. A compromised dependency publishing fresh wrong values passes.
+
+
+## December 4 implementation clarifications
+
+- Recovery never counts source timestamps that are still in the future on Base. Clock skew within the configured bound may refresh an already open authorization, but cannot establish recovery by repeatedly advancing arrival time. Honest non-future data can still make progress after a tolerated future observation.
+- Pending recovery preserves the greatest required K through repeated configuration changes, INVALID, emergency close and stale-data resets. A new configuration is validated against that pending threshold as well as its requested K.
+- When more than one observation is required, recovery spacing must be strictly less than TTL. Delivery latency requires additional operational headroom.
+- The current freshness control checks valid status, monotonic sequence, bounded future time and expiry. Comparisons made before this change are historical and should not be used as current results.

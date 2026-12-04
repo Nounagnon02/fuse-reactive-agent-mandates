@@ -1,3 +1,5 @@
+> Historical report. The December 4 corrections, current comparison and acceptance status are documented in [COMPLETION.md](COMPLETION.md). Older comparison numbers used a weaker freshness-only control.
+
 # BLACKOUT — test report
 
 Every result below is labelled with its environment. **No public transaction exists yet**: the dedicated test owner

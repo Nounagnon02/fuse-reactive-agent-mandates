@@ -1,98 +1,46 @@
-# FUSE — spending mandates for AI agents, revoked across chains with Reactive
+# BLACKOUT — safety that stays on
 
-**FUSE refuses out-of-mandate payment requests before signing, and limits the consequences of a signed violation
-across networks, with measured exposure and verifiable evidence.**
+Expiring cross-chain authorizations for applications that must stop taking new risk when their security data goes silent.
 
-An AI agent that pays invoices gets a *mandate*: allowed payees, a per-payment cap, a quota per network and an expiry.
+Unichain observations → Reactive Cron and callbacks on Lasna → an expiring authorization on Base. A test-token lending pool refuses new borrowing after expiry, while repayment and debt-free withdrawal remain available.
 
-1. **Before signing**, a deterministic pre-check compares the model's proposal with the on-chain mandate. An honest
-   invoice that is too large, or addressed to an unknown payee, is refused: no signature, no transaction, the agent keeps working.
-2. **On-chain**, each vault (Base Sepolia, Unichain Sepolia) enforces the same rules again. If the session key ever signs
-   an out-of-mandate intent (compromised key or faulty software), the vault refuses the transfer, closes the session and
-   emits a persistent `SecurityIncident`.
-3. **Across chains**, a Reactive contract on Lasna picks up that incident and sends authenticated callbacks that close the
-   same session on the other vault. The remaining window (when the other vault could still pay) is measured.
+## Run the application
 
-Built for the [Reactive Omni Buildathon](https://dorahacks.io/hackathon/reactive-omni-buildathon/detail) — track *Reactive Meets AI*.
-
-## Status (kept honest — see [EXECUTION.md](EXECUTION.md))
-
-| Item | Status |
-|---|---|
-| Pre-check before signature, compromise-test path separated, `/api/pay` removed | done, tested |
-| Extraction fixes + blind evaluation (rules / first-candidate / 0.5B / 1.5B / agreement) | done — [docs/EVALUATION.md](docs/EVALUATION.md) |
-| Testnet adapter, owner admin tool, resumable deploy, public loop harness | done, rehearsed locally |
-| Public deployment and Reactive loops on Base Sepolia / Unichain Sepolia / Lasna | **pending: test wallet not funded yet** — [docs/PUBLIC_EVIDENCE.md](docs/PUBLIC_EVIDENCE.md) |
-| UI (EN/FR) verified in Chrome, desktop and narrow screen | done |
-
-## Quick start (local lab, no API key)
-
-Requirements: Node.js ≥ 24, git, ~2 GB disk for the model.
+Node.js 24 or later is required. No model, API key or test funds are needed for the local lab.
 
 ```sh
-git clone --recurse-submodules https://github.com/Nounagnon02/fuse-reactive-agent-mandates.git
+git clone --recurse-submodules -b feature/blackout https://github.com/Nounagnon02/fuse-reactive-agent-mandates.git
 cd fuse-reactive-agent-mandates
 ONNXRUNTIME_NODE_INSTALL=skip npm ci
-cp .env.example .env
-npm run model:setup        # downloads Qwen2.5-1.5B-Instruct (pinned revision, SHA-256 verified)
 npm test
-npm start                  # http://127.0.0.1:4173
+npm start
 ```
 
-Without the model: set `EXTRACTOR=rules` in `.env` (deterministic extraction only).
+Open **http://127.0.0.1:4180**. Override the port with `BLACKOUT_PORT=4186 npm start`.
+The interface contains Overview, Your position, Resilience lab and Evidence. Local contracts execute on Ganache; **Reactive transport is simulated**. Local hashes are not public evidence.
 
-The local lab runs the real contracts on three in-memory EVMs; **the Reactive transport is simulated** there (button
-"Deliver callbacks (simulated)"). Lab hashes are not public evidence.
+## What is implemented
 
-## Public testnets
+- Authenticated renewals, source-data expiry, replay resistance, configuration binding and recovery from distinct observations.
+- Deposit, borrow, repay and withdraw on test-token pools, with ERC20 approvals and account-change protection in the wallet flow.
+- Responsive dashboard, explicit unverified states, controlled fault injection and filterable/exportable evidence.
+- A naive control and a stronger freshness + valid-status control. The latter intentionally has no recovery hysteresis.
+- Resumable deployment, read-only public runtime, operator tools and campaign scripts that fail on incomplete evidence.
 
-See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). Summary:
+## Verification and limits
+
+See [completion report](docs/blackout/COMPLETION.md), [current comparison](docs/blackout/reports/completion/comparison-local.md), [specification](docs/blackout/SPEC.md) and [deployment guide](docs/blackout/README.md).
+
+**Public deployment and public end-to-end evidence are pending test funding.** An actual browser-wallet extension on public networks remains an external acceptance check. The local rehearsal does not substitute for it. This is a test-token prototype, not a production lending market.
 
 ```sh
-npm run admin -- fund-lreact 0.05          # official Reactive faucet contract on Base Sepolia
-npm run deploy -- --broadcast              # coordinator on Lasna, vaults + test tokens on Base/Unichain
-npm run admin -- create-session            # owner tool: the invoice service never loads the owner key
-FUSE_MODE=testnet npm start
-npm run public:loop -- --loops 10          # evidence + exposure measurement, both directions
+npm run blackout:compare
+npm run blackout:deploy                 # public checks only; no broadcast
+BLACKOUT_MODE=testnet npm start         # requires a completed public manifest
 ```
 
-## Demo scenarios (UI)
+## Repository history
 
-1. *Valid invoice* → proposal → pre-check passes → `PaymentExecuted`.
-2. *Over the cap (25 FUSD)* / *Unknown payee* → refused before signature; mandate stays active.
-3. *Injected invoice* → injected payee and amount ignored; legitimate amount paid.
-4. *Test scenario* (opt-in) → signed violation → vault refuses, `SecurityIncident`, other vault shows *Revocation pending* with a timer.
-5. Reactive delivers the callback → both vaults *Mandate closed*; any new payment is refused before signature and on-chain.
+The earlier FUSE invoice-agent project remains available with `npm run fuse:start` and its original tests. [FUSE documentation](docs/legacy-2026-11-21/FUSE-README.md). BLACKOUT is the default application on this branch; no language model is required.
 
-## BLACKOUT (branch `feature/blackout`)
-
-Freshness leases for multichain applications, built on the same Reactive tooling: a lending pool on Base Sepolia refuses
-new borrowing when observations of a dependency on Unichain Sepolia, renewed through a Reactive Cron loop on Lasna, are no
-longer fresh — including when the renewal service stops. See [docs/blackout/README.md](docs/blackout/README.md),
-[SPEC](docs/blackout/SPEC.md) and [REPORT](docs/blackout/REPORT.md). Public validation is pending (no test funds yet).
-
-## Documentation
-
-- [Architecture](docs/ARCHITECTURE.md) · [Threat model](docs/THREAT_MODEL.md) · [Extraction policy](docs/EXTRACTION.md)
-- [Evaluation](docs/EVALUATION.md) · [Public evidence](docs/PUBLIC_EVIDENCE.md) · [Deployment](docs/DEPLOYMENT.md)
-- [Licences and provenance](docs/LICENSES.md) · [Submission text](docs/SUBMISSION.md) · [Execution tracker](EXECUTION.md)
-- Résumé en français : [README.fr.md](README.fr.md)
-
-## Limits
-
-- Permissions are not commercial legitimacy: a fraudulent invoice to an allowed payee within the cap is paid.
-- A compromised session key can spend inside its mandate without triggering any incident.
-- Remote revocation is asynchronous: the other vault can still pay within its quota until the callback lands.
-- Quotas are pre-allocated per network; they are not an atomic global budget. Dynamic reallocation is deliberately deferred.
-- Test tokens only; contracts are not audited. `npm audit` reports advisories in `ganache` and `solc`, which are used by
-  the local lab and compilation, not by the public-mode request path.
-
-## Commands
-
-```sh
-npm test                 # contracts, pre-check, compromise path, extraction, HTTP surface
-npm run evaluate -- --set test   # blind evaluation (needs: npm run model:setup -- --all)
-npm run rehearsal        # local dress rehearsal of the public scripts (simulated relay, never evidence)
-```
-
-Licence: MIT (FUSE code). The Reactive SDK is referenced as a submodule; see [docs/LICENSES.md](docs/LICENSES.md).
+[Résumé en français](README.fr.md) · [Reactive Omni Buildathon](https://dorahacks.io/hackathon/reactive-omni-buildathon/detail)

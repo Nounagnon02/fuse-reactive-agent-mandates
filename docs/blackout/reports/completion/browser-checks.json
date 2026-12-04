@@ -1,0 +1,51 @@
+{
+  "environment": "LOCAL LAB / real Ganache contracts / simulated Reactive transport",
+  "date": "2026-12-04",
+  "browser": "Codex in-app browser",
+  "desktop": {
+    "width": 1440,
+    "documentWidth": 1425,
+    "horizontalOverflow": false
+  },
+  "mobile": {
+    "width": 390,
+    "documentWidth": 375,
+    "horizontalOverflow": false
+  },
+  "operations": [
+    "borrow 100 confirmed",
+    "repay 25 confirmed",
+    "deposit 2 confirmed",
+    "withdraw 1 confirmed",
+    "expired borrow refused",
+    "expired repay confirmed",
+    "expired withdraw with debt refused",
+    "full repayment confirmed",
+    "expired debt-free withdrawal confirmed"
+  ],
+  "controls": [
+    "drop enabled and disabled; actual expiry and refusal",
+    "delay enabled and disabled; stale deliveries do not reopen",
+    "probe disabled and enabled",
+    "renewal stopped and resumed",
+    "feeder stopped and resumed",
+    "INVALID closed both BLACKOUT and strengthened freshness control",
+    "valid status restored",
+    "old observation replay did not reopen",
+    "configuration invalidated prior authorization"
+  ],
+  "interface": [
+    "invalid amount zero gives accurate validation",
+    "notification dismissal",
+    "financial and fault filters",
+    "navigation anchors",
+    "actual JSON download and parse",
+    "no initial browser console errors"
+  ],
+  "outage": "Own preview server suspended with SIGSTOP. Borrow authorization, positions and metrics became unverified. SIGCONT restored reads and OPEN state.",
+  "limits": [
+    "No funded public deployments",
+    "No real extension wallet transaction; wallet provider tests use simulated EIP-1193 and actual local EVM contracts",
+    "No comprehensive accessibility certification"
+  ]
+}

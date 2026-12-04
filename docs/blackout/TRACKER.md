@@ -1,3 +1,5 @@
+> Historical report. The December 4 corrections, current comparison and acceptance status are documented in [COMPLETION.md](COMPLETION.md). Older comparison numbers used a weaker freshness-only control.
+
 # BLACKOUT — stage tracker
 
 | Stage | Scope | Local tests | Browser | Public validation | Status |

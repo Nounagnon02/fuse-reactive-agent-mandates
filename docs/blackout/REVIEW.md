@@ -1,3 +1,5 @@
+> Historical report. The December 4 corrections, current comparison and acceptance status are documented in [COMPLETION.md](COMPLETION.md). Older comparison numbers used a weaker freshness-only control.
+
 # Independent security review of the BLACKOUT contracts (2026-12-01)
 
 Reviewer: a separate review agent that did not write the code (read-only, no execution). Verdict: no directly exploitable

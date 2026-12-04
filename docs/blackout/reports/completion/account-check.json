@@ -1,0 +1,28 @@
+{
+  "environment": "LOCAL REHEARSAL ONLY",
+  "checkedAt": "2026-12-04T14:12:03.526Z",
+  "walletAccountEndpoint": true,
+  "tokenAddresses": true,
+  "invalidAddressRejected": true,
+  "account": {
+    "address": "0xEC84A64eb529f5ea282e0e93626424C442F682a9",
+    "position": {
+      "blackout": {
+        "collateral": "0",
+        "debt": "0"
+      },
+      "freshness": {
+        "collateral": "0",
+        "debt": "0"
+      },
+      "naive": {
+        "collateral": "0",
+        "debt": "0"
+      }
+    },
+    "balances": {
+      "collateral": "1000000000000000000000",
+      "debt": "1000000000000000000000"
+    }
+  }
+}

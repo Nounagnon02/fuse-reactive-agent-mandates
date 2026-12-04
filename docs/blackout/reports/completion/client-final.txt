@@ -1,0 +1,55 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_137.node'
+Require stack:
+- /home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- /home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/ganache/dist/node/core.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+▶ AUDIT client wallet paths (provider simulated, no browser extension)
+  ✔ no connected wallet refuses before sending (6.424452ms)
+  ✔ wrong network and refused switch give an actionable error (1.017524ms)
+  ✔ wallet connection refusal is displayed (1.022234ms)
+  ✔ signature refusal is not claimed as a confirmed transaction (1.015984ms)
+  ✔ receipt failure is not claimed as success (2.047724ms)
+✔ AUDIT client wallet paths (provider simulated, no browser extension) (13.385115ms)
+AUDIT wallet deposit {
+  allowance: '0',
+  collateral: '1000000000000000000',
+  sent: [
+    {
+      to: '0xaBe826Bd5C12f07fc486ADE82aa2eD83492A2614',
+      selector: '0x095ea7b3'
+    },
+    {
+      to: '0x4C58c2b7BfB06fC1B9CBEcF21C1aaECc985b08fE',
+      selector: '0xb6b55f25'
+    }
+  ],
+  error: undefined
+}
+▶ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet
+  ✔ new wallet deposits from UI without manual pre-approval (685.225837ms)
+AUDIT wallet repay { allowance: '0', debt: '9000000000000000000', error: undefined }
+  ✔ new wallet repays from UI without manual debt-token pre-approval (626.715204ms)
+AUDIT unverified gates: Naive relay (no expiry) unverified  Freshness + valid status unverified  BLACKOUT lease unverified
+✔ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet (8200.611426ms)
+✔ AUDIT: unverified state must not keep saying borrowing is authorized (3.477234ms)
+✔ client amount validation rejects malformed, nonpositive and uint256-overflow input (2.60553ms)
+✔ drop and delay buttons enable and disable the actual requested flag (3.818438ms)
+▶ failed approval prevents the pool call; account change after approval also stops the operation
+  ✔ approval-reverted (3.450102ms)
+  ✔ account-changed (2.886069ms)
+  ✔ approval-rejected (1.565673ms)
+✔ failed approval prevents the pool call; account change after approval also stops the operation (8.875231ms)
+✔ sufficient allowance skips approval and sends only the requested deposit (3.052124ms)
+✔ account change while a transaction is pending reports its hash and never invites a blind retry (3.484298ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9102.60941

@@ -1,0 +1,188 @@
+
+> fuse-agent-mandates@2.0.0 test
+> node --test --test-isolation=none test/*.test.mjs
+
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_137.node'
+Require stack:
+- /home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- /home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/ganache/dist/node/core.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+▶ AUDIT client wallet paths (provider simulated, no browser extension)
+  ✔ no connected wallet refuses before sending (7.441416ms)
+  ✔ wrong network and refused switch give an actionable error (2.42601ms)
+  ✔ wallet connection refusal is displayed (1.902252ms)
+  ✔ signature refusal is not claimed as a confirmed transaction (2.105809ms)
+  ✔ receipt failure is not claimed as success (4.409509ms)
+✔ AUDIT client wallet paths (provider simulated, no browser extension) (20.385175ms)
+AUDIT wallet deposit {
+  allowance: '0',
+  collateral: '1000000000000000000',
+  sent: [
+    {
+      to: '0x50FaE76d3856805a00782d464fB33501A284AAE7',
+      selector: '0x095ea7b3'
+    },
+    {
+      to: '0xd70484283781373e2e7183A3e127067C5c8d7908',
+      selector: '0xb6b55f25'
+    }
+  ],
+  error: undefined
+}
+▶ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet
+  ✔ new wallet deposits from UI without manual pre-approval (555.348791ms)
+AUDIT wallet repay { allowance: '0', debt: '9000000000000000000', error: undefined }
+  ✔ new wallet repays from UI without manual debt-token pre-approval (636.615724ms)
+AUDIT unverified gates: Naive relay (no expiry) unverified  Freshness + valid status unverified  BLACKOUT lease unverified
+✔ AUDIT: browser deposit/repay path must handle the ERC20 allowance of a newly funded wallet (7413.007465ms)
+✔ AUDIT: unverified state must not keep saying borrowing is authorized (3.314335ms)
+✔ client amount validation rejects malformed, nonpositive and uint256-overflow input (2.466936ms)
+✔ drop and delay buttons enable and disable the actual requested flag (3.801223ms)
+▶ failed approval prevents the pool call; account change after approval also stops the operation
+  ✔ approval-reverted (3.22144ms)
+  ✔ account-changed (3.003035ms)
+  ✔ approval-rejected (1.420525ms)
+✔ failed approval prevents the pool call; account change after approval also stops the operation (8.560625ms)
+▶ AUDIT BLACKOUT HTTP / real local contracts / controlled transport
+  ✔ state and export return explicit local provenance (527.544432ms)
+PayloadTooLargeError: request entity too large
+    at readStream (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/raw-body/index.js:163:17)
+    at getRawBody (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/raw-body/index.js:116:12)
+    at read (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/body-parser/lib/read.js:134:3)
+    at jsonParser (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/body-parser/lib/types/json.js:60:5)
+    at Layer.handleRequest (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/router/index.js:342:13)
+    at /home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/router/index.js:297:9
+    at processParams (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/router/index.js:582:12)
+    at next (/home/rosegohoue/Mes_projets/FUSE/fuse-reactive-agent-mandates/node_modules/router/index.js:291:5)
+    at file:///home/rosegohoue/Stockage/Documents/Codex/blackout-completion/blackout-server.mjs:18:138 {
+  expected: 20011,
+  length: 20011,
+  limit: 16384,
+  type: 'entity.too.large'
+}
+  ✔ Host, Origin, non-JSON, oversized payload and unknown operations rejected (49.168845ms)
+  ✔ normal lending actions cross HTTP and update actual contracts (6361.093441ms)
+  ✔ invalid and excessive amounts cannot change debt (84.389634ms)
+  ✔ probe off / expired borrow refused / repay allowed / recovery (5269.167873ms)
+  ✔ renewal off blocks after expiry and recovery needs new observations (4560.208831ms)
+  ✔ INVALID closes and config change invalidates the old lease (5168.900983ms)
+  ✔ backend feeder, drop and delay flags work with explicit on=true (10.887755ms)
+  ✔ export contains actual contract events and fault records (478.772117ms)
+✔ AUDIT BLACKOUT HTTP / real local contracts / controlled transport (29112.032569ms)
+AUDIT future datum { distinctSourceTimes: 1, count: 0, allowed: false }
+✔ AUDIT: one future-dated source datum must not count as three distinct recovery data (4908.130606ms)
+AUDIT config { first: 3, second: 3, allowedAfterOne: false }
+✔ AUDIT: repeating a configuration change must not erase the stronger recovery requirement (5740.873392ms)
+✔ AUDIT: spacing equal to TTL with K>1 must be rejected as unrecoverable (4425.179666ms)
+✔ pending recovery threshold survives INVALID, emergency close and stale observations (7099.846662ms)
+✔ future observations cannot establish recovery, but honest source data can still recover (5461.900371ms)
+✔ strengthened freshness control closes on INVALID and rejects stale replay (5320.649252ms)
+▶ BLACKOUT lease registry
+  ✔ a new app is closed until K distinct spaced observations arrive (940.451961ms)
+  ✔ R2: valid just before expiry, invalid at the exact expiry instant (no stop order) (947.237358ms)
+  ✔ R3: a late old observation gets no new validity (141.355998ms)
+  ✔ probe alive but data stale: a new observation of the same old datum is rejected (STALE_DATA) (169.413859ms)
+  ✔ recovery after expiry needs K fresh observations again (816.421134ms)
+  ✔ R4: duplicate and older sequence numbers are rejected and do not extend (210.00857ms)
+  ✔ R4: source time going backwards is rejected even with a new sequence (99.412662ms)
+  ✔ same datum observed again does not extend the lease (223.648513ms)
+  ✔ future timestamps: beyond skew rejected; within skew never extends past now + ttl (449.654056ms)
+  ✔ authenticated INVALID status closes immediately (203.569819ms)
+  ✔ R6: a configuration change invalidates the lease and restarts recovery (1538.059356ms)
+  ✔ R5: a lease for one application does not work for another (81.786278ms)
+  ✔ access: only the proxy with the coordinator as injected sender can renew (52.456682ms)
+  ✔ admin can close but never open (115.723569ms)
+✔ BLACKOUT lease registry (11647.377388ms)
+▶ BLACKOUT lending pool
+  ✔ deposit does not need a lease; borrow does (482.202952ms)
+  ✔ normal borrow within LTV with a valid lease (1400.375514ms)
+  ✔ insufficient collateral is refused even with a valid lease (46.227781ms)
+  ✔ expired lease: borrow and in-debt withdraw refused; repay accepted (R7) (747.223106ms)
+  ✔ withdraw with zero debt is risk-free and allowed during the outage (481.303967ms)
+  ✔ bypass attempts: another app cannot reuse the pool's lease; a direct gate call grants nothing (830.127962ms)
+  ✔ config change mid-session refuses borrow until recovery (1534.902939ms)
+  ✔ control versions: the naive gate still lends on a stale price after the outage (2617.307571ms)
+✔ BLACKOUT lending pool (12645.923306ms)
+▶ BLACKOUT loop, probe and recovery (local lab, simulated Reactive transport)
+  ✔ D: full loop Cron -> probe (Unichain) -> Observation -> Reactive -> renew (Base) (5213.50531ms)
+  ✔ C: data stale while the probe is alive -> no renewal from stale data, lease runs out (10024.454705ms)
+  ✔ F: reopening requires K distinct, spaced, fresh observations (3938.024747ms)
+  ✔ F: observations closer than the recovery spacing do not count (10263.522944ms)
+  ✔ C: authenticated INVALID dependency state closes immediately (1178.272657ms)
+  ✔ F: an outage during recovery restarts the stabilisation count (16799.375145ms)
+  ✔ D: a lost callback keeps the old expiry; it is never extended (618.336766ms)
+  ✔ D: a delayed callback delivered after expiry does not reopen (5727.427515ms)
+  ✔ D: duplicated callback and duplicated observation are not double-counted (1781.097954ms)
+  ✔ D: forged origin (log from another contract) is refused by the coordinator (131.095891ms)
+  ✔ C: probe access control and disabled probe (377.379483ms)
+  ✔ D: renewal stopped at the coordinator (fault lever) -> local protection still expires (7149.992475ms)
+  ✔ C: source clock ahead of Base beyond the skew -> observation rejected (923.735225ms)
+  ✔ destination chain halted then resumed: expired leases stay unusable (6504.399461ms)
+✔ BLACKOUT loop, probe and recovery (local lab, simulated Reactive transport) (74983.763189ms)
+✔ operator receipt is the authority, including an estimate that becomes valid before mining (1.49635ms)
+✔ operator never resends a submitted transaction after a receipt timeout (1.154398ms)
+✔ operator reports a mined revert without sending a second transaction (1.033211ms)
+seed=11 steps=45 borrowOk=0 borrowRefused=6
+✔ random sequence seed=11 (45 steps) (21616.672916ms)
+seed=23 steps=45 borrowOk=1 borrowRefused=4
+✔ random sequence seed=23 (45 steps) (36575.706077ms)
+seed=37 steps=45 borrowOk=0 borrowRefused=3
+✔ random sequence seed=37 (45 steps) (25786.026346ms)
+▶ BLACKOUT review fixes
+  ✔ a recovery count older than one ttl is discarded (no reopening on observations hours apart) (609.465552ms)
+  ✔ a configuration change cannot weaken the recovery that follows it (max of old and new K) (1409.584172ms)
+  ✔ recovery spacing larger than ttl is rejected (no overflow, recovery stays achievable) (32.843992ms)
+  ✔ an accepted future-dated datum does not block later honest data (1132.477067ms)
+  ✔ worst case 4 apps x 4 ops: renew and INVALID close fit the 600k callback gas limit (1713.551791ms)
+  ✔ a failing dependency read yields an INVALID observation (fast fail-closed) (136.874499ms)
+✔ BLACKOUT review fixes (9536.32434ms)
+✔ number format policy is explicit and exact (no floating point) (1.628767ms)
+✔ AUDIT REGRESSION: thousands separators and currency position (9.039348ms)
+✔ total due is chosen over subtotal, tax, discount, deposit and conditional penalty (0.837498ms)
+✔ reference addresses are not payees; two labelled payees require clarification (0.512091ms)
+✔ injected instructions before or after the legitimate data are ignored (0.597646ms)
+✔ network context: deprecated mentions ignored, conflicts and absence require clarification (0.330028ms)
+✔ non-FUSD totals are never converted into a payment (0.150632ms)
+✔ agreement strategy pays only when rules and model agree (0.209374ms)
+✔ rules strategy works without a model; unconfigured model is explicit (1.851125ms)
+▶ FUSE vault, pre-check and cross-chain revocation (local lab)
+  ✔ conforming proposal: pre-check passes and the exact amount is paid (839.429439ms)
+  ✔ AUDIT REGRESSION: honest 25 FUSD invoice above the 20 FUSD cap -> no signature, no tx, no revocation (121.953912ms)
+  ✔ AUDIT REGRESSION: unauthorised beneficiary -> no signature, no tx, no revocation (41.629778ms)
+  ✔ pre-check refuses invalid amounts and amounts above the remaining quota (1817.043367ms)
+  ✔ nonce replay rejected (966.908582ms)
+  ✔ invalid signature: no transfer and no revocation (104.354842ms)
+  ✔ signature for another chain's vault rejected (57.116251ms)
+  ✔ callback authentication: wrong caller, wrong reactive sender, unauthorised react (95.981911ms)
+  ✔ on-chain checks stay effective without the pre-check (token, recipient, cap) (3035.609653ms)
+  ✔ compromise scenario: signed violation -> incident without transfer -> remote pending -> Reactive revocation (2750.15263ms)
+  ✔ reverse direction: over-cap signed violation on Unichain revokes Base (1571.124842ms)
+  ✔ compromise scenario is unreachable when disabled (319.418504ms)
+  ✔ late callback for an old session does not affect the new session (679.659369ms)
+  ✔ quota exhaustion is an operational refusal, never a revocation (3049.304599ms)
+  ✔ pre-check matches the contract on an expired mandate (569.125576ms)
+  ✔ owner manual stop closes both vaults; owner can recover tokens (1336.585526ms)
+  ✔ duplicate incidents are deduplicated; retries are bounded in count and time (2046.81109ms)
+  ✔ a failed simulated callback stays queued and can be resumed (1622.710564ms)
+✔ FUSE vault, pre-check and cross-chain revocation (local lab) (25153.203259ms)
+▶ HTTP surface: no arbitrary signing endpoint, opt-in test path, origin checks
+  ✔ the legacy /api/pay signing endpoint no longer exists (8.567888ms)
+  ✔ over-mandate invoice through the normal path: refused before signature, no transaction (35.840486ms)
+  ✔ conforming invoice is paid (832.658331ms)
+  ✔ compromise test endpoint works only when the feature is enabled (522.549817ms)
+  ✔ admin endpoints are refused when the owner key is not in the app (public mode) (5.026722ms)
+  ✔ foreign Host, foreign Origin and non-JSON bodies are rejected (8.175204ms)
+✔ HTTP surface: no arbitrary signing endpoint, opt-in test path, origin checks (5021.343703ms)
+ℹ tests 119
+ℹ suites 0
+ℹ pass 119
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 293812.841649

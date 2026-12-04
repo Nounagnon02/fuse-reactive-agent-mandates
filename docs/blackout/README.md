@@ -7,7 +7,7 @@ enough — including when the service that renews its permissions stops working.
 on-chain) → `Observation` event → `react()` (Lasna) → callback `renew()` (Base Sepolia lease registry). The lending pool
 on Base asks the registry before `borrow` (and `withdraw` while in debt). Leases expire on their own: no stop order.
 
-Specification and rules: [SPEC.md](SPEC.md). Results: [REPORT.md](REPORT.md). Demo guide: [DEMO.md](DEMO.md).
+Specification and rules: [SPEC.md](SPEC.md). Current results: [COMPLETION.md](COMPLETION.md). Historical results: [REPORT.md](REPORT.md). Demo guide: [DEMO.md](DEMO.md).
 
 ## Reproduce (local, no funds)
 
@@ -40,3 +40,5 @@ the TTL (420 s), recovery K (3) and spacing (90 s) must be re-tuned from the mea
 `FUSE_STATE_TAG=rehearsal FUSE_SECRETS_DIR=<throwaway> npm run blackout:rehearsal` starts three local nodes with the real
 chain IDs, test doubles at the official proxy/system addresses and a simulated Cron/callback relay; run the deploy/ops/
 campaign commands with the printed RPC URLs and `FUSE_STATE_TAG=rehearsal`. Reports go to `data/blackout-rehearsal-*`.
+
+The rehearsal dashboard is read-only. Use the local lab for interactive UI tests and the operator scripts for rehearsal transactions.
