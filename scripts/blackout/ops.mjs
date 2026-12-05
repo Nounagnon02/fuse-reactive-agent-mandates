@@ -99,6 +99,15 @@ export async function userOp(ctx, op, pool, amount) {
 
 async function main() {
   const [cmd, ...a] = process.argv.slice(2);
+  // Levers send a transaction: refuse to run without an explicit value instead of silently using a default.
+  const LEVER_VALUES = {
+    probe: ["on", "off"],
+    renewal: ["pause", "resume"],
+    "probe-requests": ["pause", "resume"],
+    "dep-status": ["valid", "invalid"],
+  };
+  if (LEVER_VALUES[cmd] && !LEVER_VALUES[cmd].includes(a[0]))
+    throw Error(`usage: ${cmd} ${LEVER_VALUES[cmd].join("|")} (sends a transaction)`);
   const ctx = await context();
   const { c } = ctx;
   const send = async (label, f) => {

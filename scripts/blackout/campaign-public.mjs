@@ -11,6 +11,17 @@ const args = process.argv.slice(2);
 const opt = (k, d) =>
   args.includes("--" + k) ? args[args.indexOf("--" + k) + 1] : d;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// Network failures can be AggregateErrors with an empty message: keep the code so reports never say "undefined".
+const errText = (e) =>
+  e?.shortMessage ||
+  e?.message ||
+  e?.code ||
+  (e?.errors || []).map((x) => x.code || x.message).join(", ") ||
+  String(e);
+// A stray rejection inside ethers (e.g. a stalled RPC request) must not kill a long campaign silently.
+process.on("unhandledRejection", (e) => {
+  console.error("unhandled rejection (continuing):", e?.shortMessage || e?.message || e?.code || e);
+});
 const ctx = await context();
 const { c, p, m } = ctx;
 const app = m.base.pools.blackout;
@@ -85,7 +96,7 @@ const out = {
   },
   params: m.params,
 };
-const file = `${reportDir()}/${args[0]}-${args[1] && !args[1].startsWith("--") ? args[1] + "-" : ""}${out.started.replace(/[:.]/g, "-")}.json`;
+let file = `${reportDir()}/${args[0]}-${args[1] && !args[1].startsWith("--") ? args[1] + "-" : ""}${out.started.replace(/[:.]/g, "-")}.json`;
 const save = () => {
   fs.mkdirSync(reportDir(), { recursive: true });
   fs.writeFileSync(
@@ -109,28 +120,48 @@ async function waitFor(pred, label) {
 
 try {
   if (args[0] === "observe") {
+    // --resume <report.json> continues a public campaign that was interrupted (cursors and renewals are kept).
     const N = Number(opt("renewals", "30"));
-    out.balancesBefore = await balances();
-    const fromU = await p.unichain.getBlockNumber(),
-      fromB = await p.base.getBlockNumber(),
-      fromL = await p.lasna.getBlockNumber();
-    out.renewals = [];
+    const resumeFrom = opt("resume", null);
     const seen = new Map();
-    const t0 = Date.now();
-    while (
-      out.renewals.filter((r) => r.base).length < N &&
-      Date.now() - t0 < TIMEOUT
-    ) {
-      await sleep(5000);
-      for (const l of await c.source.queryFilter(
-        c.source.filters.Observation(),
-        fromU,
-        "latest",
-      )) {
-        const seq = Number(l.args.seq);
-        if (!seen.has(seq))
-          seen.set(seq, {
-            seq,
+    let cur;
+    if (resumeFrom) {
+      const prev = JSON.parse(fs.readFileSync(resumeFrom, "utf8"));
+      if (!prev.cursors) throw Error("report has no cursors; cannot resume it");
+      Object.assign(out, prev, { resumedAt: [...(prev.resumedAt || []), new Date().toISOString()] });
+      delete out.error;
+      delete out.finished;
+      file = resumeFrom;
+      for (const r of prev.renewals || []) seen.set(r.seq, r);
+      cur = prev.cursors;
+    } else {
+      out.balancesBefore = await balances();
+      cur = {
+        unichain: await p.unichain.getBlockNumber(),
+        base: await p.base.getBlockNumber(),
+        lasna: await p.lasna.getBlockNumber(),
+      };
+      out.renewals = [];
+    }
+    const entry = (seq) => {
+      if (!seen.has(seq)) seen.set(seq, { seq });
+      return seen.get(seq);
+    };
+    const delivered = () => [...seen.values()].filter((r) => r.base).length;
+    // Incremental log scans: each poll reads only the blocks since the previous one.
+    async function poll() {
+      const heads = {
+        unichain: await p.unichain.getBlockNumber(),
+        lasna: await p.lasna.getBlockNumber(),
+        base: await p.base.getBlockNumber(),
+      };
+      const obs = await c.source.queryFilter(c.source.filters.Observation(), cur.unichain, heads.unichain);
+      const ren = await c.coordinator.queryFilter(c.coordinator.filters.RenewalRequested(), cur.lasna, heads.lasna);
+      const lea = await c.registry.queryFilter(c.registry.filters.LeaseRenewed(), cur.base, heads.base);
+      for (const l of obs) {
+        const r = entry(Number(l.args.seq));
+        if (!r.unichainTx)
+          Object.assign(r, {
             unichainTx: l.transactionHash,
             unichainBlock: l.blockNumber,
             observedAt: Number(l.args.observedAt),
@@ -138,45 +169,39 @@ try {
             seenWall: Date.now(),
           });
       }
-      for (const l of await c.coordinator.queryFilter(
-        c.coordinator.filters.RenewalRequested(),
-        fromL,
-        "latest",
-      )) {
-        const r = seen.get(Number(l.args.seq));
-        if (r && !r.lasna)
-          r.lasna = {
-            tx: l.transactionHash,
-            block: l.blockNumber,
-            time: await blockTime(p.lasna, l.blockNumber),
-          };
+      for (const l of ren) {
+        const r = entry(Number(l.args.seq));
+        if (!r.lasna) r.lasna = { tx: l.transactionHash, block: l.blockNumber, time: await blockTime(p.lasna, l.blockNumber) };
       }
-      for (const l of await c.registry.queryFilter(
-        c.registry.filters.LeaseRenewed(),
-        fromB,
-        "latest",
-      )) {
-        const r = seen.get(Number(l.args.seq));
-        if (r && !r.base)
-          r.base = {
-            tx: l.transactionHash,
-            block: l.blockNumber,
-            time: await blockTime(p.base, l.blockNumber),
-            seenWall: Date.now(),
-          };
+      for (const l of lea) {
+        const r = entry(Number(l.args.seq));
+        if (!r.base)
+          r.base = { tx: l.transactionHash, block: l.blockNumber, time: await blockTime(p.base, l.blockNumber), seenWall: Date.now() };
       }
-      out.renewals = [...seen.values()];
+      // Advance only after the whole poll succeeded, so a failed poll is simply repeated.
+      cur = { unichain: heads.unichain + 1, lasna: heads.lasna + 1, base: heads.base + 1 };
+      out.cursors = cur;
+    }
+    const t0 = Date.now();
+    while (delivered() < N && Date.now() - t0 < TIMEOUT) {
+      await sleep(5000);
+      try {
+        await poll();
+      } catch (e) {
+        // A transient RPC failure must not end a long public campaign; it is counted in the report.
+        out.pollErrors = { count: (out.pollErrors?.count || 0) + 1, last: errText(e) };
+        console.error("poll error (retrying):", errText(e));
+        continue;
+      }
+      out.renewals = [...seen.values()].sort((a, b) => a.seq - b.seq);
       save();
-      console.log(
-        `observations ${seen.size}, delivered to Base ${out.renewals.filter((r) => r.base).length}/${N}`,
-      );
+      console.log(`observations ${seen.size}, delivered to Base ${delivered()}/${N}`);
     }
     const lat = out.renewals
-      .filter((r) => r.base)
+      .filter((r) => r.base && r.observedAt)
       .map((r) => r.base.time - r.observedAt)
       .sort((a, b) => a - b);
-    const q = (x) =>
-      lat[Math.min(lat.length - 1, Math.ceil(x * lat.length) - 1)];
+    const q = (x) => lat[Math.min(lat.length - 1, Math.ceil(x * lat.length) - 1)];
     out.latencyBlockTimeS = {
       n: lat.length,
       median: lat.length
@@ -187,8 +212,7 @@ try {
       p95: lat.length ? q(0.95) : null,
       max: lat.at(-1) ?? null,
     };
-    if (lat.length < N)
-      throw Error(`Only ${lat.length}/${N} renewals confirmed before timeout`);
+    if (delivered() < N) throw Error(`Only ${delivered()}/${N} renewals confirmed before timeout`);
     out.notDelivered = out.renewals.filter((r) => !r.base).map((r) => r.seq);
     out.balancesAfter = await balances();
   } else if (args[0] === "scenario") {
@@ -297,7 +321,7 @@ try {
   } else throw Error("usage: observe | scenario <name>");
 } catch (e) {
   process.exitCode = 1;
-  out.error = e.shortMessage || e.message;
+  out.error = errText(e);
   console.error(out.error);
 } finally {
   feeding = false;

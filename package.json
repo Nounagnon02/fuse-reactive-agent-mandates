@@ -21,6 +21,7 @@
     "blackout:campaign": "node scripts/blackout/campaign-public.mjs",
     "blackout:compare": "node scripts/blackout/campaign-local.mjs",
     "blackout:rehearsal": "node scripts/blackout/rehearsal.mjs",
+    "blackout:evidence": "node scripts/blackout/public-evidence.mjs",
     "fuse:start": "node server.mjs"
   },
   "keywords": [],
