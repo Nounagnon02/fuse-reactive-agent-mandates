@@ -18,7 +18,7 @@ export async function renew(lab, { seq, sourceUpdatedAt, observedAt, value = 200
   const to = target ?? (await lab.registry.getAddress());
   const coord = sender ?? (await lab.coordinator.getAddress());
   const payload = lab.registry.interface.encodeFunctionData("renew", [coord, L.DEP_ID, seq, observedAt ?? sourceUpdatedAt, sourceUpdatedAt, value, status]);
-  const r = await (await B.proxy.forward(to, payload)).wait();
+  const r = await (await B.proxy.forward(to, payload, { gasLimit: L.PROXY_GAS.renew })).wait();
   return L.registryEvents(lab, r);
 }
 
