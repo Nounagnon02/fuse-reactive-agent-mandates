@@ -1,0 +1,100 @@
+{
+  "tag": "testnet",
+  "environment": "PUBLIC TESTNETS",
+  "started": "2026-12-04T20:55:20.289Z",
+  "manifest": {
+    "coordinator": "0xC49418A7A3eCDddc73EBd72c34899f0EcDDf0076",
+    "source": "0x402944B795C93ef90E2b351C21DED0B34977D9Fd",
+    "registry": "0x91d38b17FD8F92149c222361935CE7390022DE15"
+  },
+  "params": {
+    "ttl": 420,
+    "skew": 30,
+    "k": 3,
+    "spacing": 90,
+    "maxAge": 420,
+    "probeEvery": 1,
+    "cron": "100"
+  },
+  "balancesBefore": {
+    "coordinator": "2.500256",
+    "source": "0.00049950716315",
+    "registry": "0.0004978913594",
+    "freshness": "0.0004977554786",
+    "naive": "0.0004979449316"
+  },
+  "renewals": [
+    {
+      "seq": 4,
+      "unichainTx": "0xfa0c0a77e402dab8d4976af5632b1857ec3050b9de7aab77cfbd6c349247d7e1",
+      "unichainBlock": 69565398,
+      "observedAt": 1796417826,
+      "sourceUpdatedAt": 1796417789,
+      "seenWall": 1796417828188,
+      "lasna": {
+        "tx": "0xddd0e93b2e941eb98f1b14618597eda8c24b5146ab301bec2636f7a266f948dc",
+        "block": 9961403,
+        "time": 1796417825
+      }
+    },
+    {
+      "seq": 5,
+      "unichainTx": "0x6a4724934bfddbaf49fb107d9f5cf6f7f8ff06044c0ac79872ab76b47b2a1520",
+      "unichainBlock": 69565507,
+      "observedAt": 1796417935,
+      "sourceUpdatedAt": 1796417921,
+      "seenWall": 1796417940460,
+      "lasna": {
+        "tx": "0xe0fded82f5b76ae9385654a9e5b5ea8ecd449a6257c1bfd55662578b3e1db828",
+        "block": 9961503,
+        "time": 1796417934
+      },
+      "base": {
+        "tx": "0x8df8f2d95023751a8cb2bebd06b3a0039b3980209bb85565e103558cff0fca90",
+        "block": 67480339,
+        "time": 1796417936,
+        "seenWall": 1796417942225
+      }
+    },
+    {
+      "seq": 6,
+      "unichainTx": "0xe1c017f22feab9330ee47fbabdd795a020a1b1249dbaafd7f5b524eec8577ab0",
+      "unichainBlock": 69565617,
+      "observedAt": 1796418045,
+      "sourceUpdatedAt": 1796417983,
+      "seenWall": 1796418049432,
+      "lasna": {
+        "tx": "0x52d4a251af3a242a3584420e030aac62f75ec7499a29db2ac0de4c8701e9043d",
+        "block": 9961603,
+        "time": 1796418044
+      },
+      "base": {
+        "tx": "0x54e65bc4674c44768bf1e8a8581aa73766acb9249ce40ef13c8b39de063ee0d2",
+        "block": 67480888,
+        "time": 1796418046,
+        "seenWall": 1796418051312
+      }
+    },
+    {
+      "seq": 7,
+      "unichainTx": "0x1222158be4cf98656df79eb34cf1fe1e79f0a5e76a810f629417e2d9c7c416f5",
+      "unichainBlock": 69565725,
+      "observedAt": 1796418153,
+      "sourceUpdatedAt": 1796418115,
+      "seenWall": 1796418153252,
+      "base": {
+        "tx": "0xcf9085e2810b9a882145dc666867722b5062a9307e72b4f7a8cdee5d0c63215d",
+        "block": 67481427,
+        "time": 1796418154,
+        "seenWall": 1796418154617
+      },
+      "lasna": {
+        "tx": "0x48493fedf621be17022efd2df222401d908b25a563eff26d91c2d5a96d6aba91",
+        "block": 9961703,
+        "time": 1796418152
+      }
+    }
+  ],
+  "error": "interrupted by a network error after 3 renewals (Node AggregateError with an empty message; the script printed no text). Annotation added afterwards; the polling loop now retries transient RPC errors.",
+  "finished": "2026-12-04T21:03:14.628Z"
+}

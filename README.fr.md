@@ -19,6 +19,8 @@ Les contrats s’exécutent réellement sur des réseaux locaux. Le transport Re
 
 [Rapport de finalisation](docs/blackout/COMPLETION.md) · [Comparaison actuelle](docs/blackout/reports/completion/comparison-local.md) · [Guide de déploiement](docs/blackout/README.md).
 
-La validation publique attend un portefeuille de test alimenté. Une vraie extension de portefeuille doit encore être vérifiée sur les réseaux publics. Le projet est un prototype utilisant des jetons de test.
+**Déployé sur les réseaux de test publics le 4 décembre 2026** (Reactive Lasna, Unichain Sepolia, Base Sepolia ; 11 contrats vérifiés `exact_match` sur Sourcify). La boucle complète sans keeper — `react()` Cron sur Lasna → callback sur Unichain → `react()` sur Lasna → callback sur Base — est documentée avec les hachages de transactions, la latence et les coûts dans [PUBLIC_EVIDENCE.md](docs/blackout/PUBLIC_EVIDENCE.md). Texte de soumission : [SUBMISSION.md](docs/blackout/SUBMISSION.md) · script de démo : [DEMO_SCRIPT.md](docs/blackout/DEMO_SCRIPT.md).
+
+Non démontré en public : une vraie extension de portefeuille (les opérations utilisateur des scénarios ont été signées en ligne de commande par une clé de test). Le projet est un prototype utilisant des jetons de test.
 
 L’ancien projet FUSE est conservé : `npm run fuse:start`. [Documentation historique](docs/legacy-2026-11-21/FUSE-README.md).

@@ -1,0 +1,147 @@
+{
+  "tag": "testnet",
+  "environment": "PUBLIC TESTNETS",
+  "started": "2026-12-04T21:04:20.275Z",
+  "manifest": {
+    "coordinator": "0xC49418A7A3eCDddc73EBd72c34899f0EcDDf0076",
+    "source": "0x402944B795C93ef90E2b351C21DED0B34977D9Fd",
+    "registry": "0x91d38b17FD8F92149c222361935CE7390022DE15"
+  },
+  "params": {
+    "ttl": 420,
+    "skew": 30,
+    "k": 3,
+    "spacing": 90,
+    "maxAge": 420,
+    "probeEvery": 1,
+    "cron": "100"
+  },
+  "balancesBefore": {
+    "coordinator": "2.339716",
+    "source": "0.0004986857684",
+    "registry": "0.0004935427646",
+    "freshness": "0.0004944557096",
+    "naive": "0.0004948344176"
+  },
+  "renewals": [
+    {
+      "seq": 9,
+      "unichainTx": "0x8ae1358ba819ca9ac975836f8cb3e96b83d4485ad88740d4fec4da8a9806b235",
+      "unichainBlock": 69565942,
+      "observedAt": 1796418370,
+      "sourceUpdatedAt": 1796418328,
+      "seenWall": 1796418374207,
+      "lasna": {
+        "tx": "0xf855b707218b00b1c5fe4453be669484a12ee2c15aa9597b0b38f30d92925c66",
+        "block": 9961903,
+        "time": 1796418370
+      },
+      "base": {
+        "tx": "0xdd061cdfa8443674c379589cdb67e5f2cbe306e370a16372d4fe08f5daac2df5",
+        "block": 67482515,
+        "time": 1796418371,
+        "seenWall": 1796418376064
+      }
+    },
+    {
+      "seq": 10,
+      "unichainTx": "0x3f22a35f31348704522db235d12bd4180f61ca3f38356faf92efdc6ae6077bfb",
+      "unichainBlock": 69566050,
+      "observedAt": 1796418478,
+      "sourceUpdatedAt": 1796418456,
+      "seenWall": 1796418480999,
+      "lasna": {
+        "tx": "0xedf122355031151f6c82338fc748cf27c7684826f03998045ae93aac6118d967",
+        "block": 9962003,
+        "time": 1796418477
+      },
+      "base": {
+        "tx": "0x8f55aac0172893765c3867dcc1b34ada1d7b95912f6d369f531880bc26366df2",
+        "block": 67483075,
+        "time": 1796418483,
+        "seenWall": 1796418489831
+      }
+    },
+    {
+      "seq": 11,
+      "unichainTx": "0x29d89646e7195c0227b6c3a86957194a2bb596a2281e03ac6622e9929ec96727",
+      "unichainBlock": 69566160,
+      "observedAt": 1796418588,
+      "sourceUpdatedAt": 1796418522,
+      "seenWall": 1796418592024,
+      "lasna": {
+        "tx": "0xb8c4b6782b3e015605fcfa9e05fbecfe1295049e34af0bb6b1a3cb0bf90bf6e3",
+        "block": 9962103,
+        "time": 1796418587
+      },
+      "base": {
+        "tx": "0x07031ba9cc33904f606a4faf09f9b0a070a7564bb0f7af478ee156f5fb5e87f2",
+        "block": 67483602,
+        "time": 1796418589,
+        "seenWall": 1796418597884
+      }
+    },
+    {
+      "seq": 12,
+      "unichainTx": "0xa0c386f6ca65a1cdabaa306b1354db2ed79ec48484d365496724d56553df5c10",
+      "unichainBlock": 69566271,
+      "observedAt": 1796418699,
+      "sourceUpdatedAt": 1796418650,
+      "seenWall": 1796418704391,
+      "lasna": {
+        "tx": "0x4414f1405ab6818356a834de3d81a4eb305e9eff9fe723ee15c4af7e6def1a21",
+        "block": 9962203,
+        "time": 1796418698
+      },
+      "base": {
+        "tx": "0x86d4800e27a8e3b00bd9642c048b37304240bae4ae17df90cf24117fad7926de",
+        "block": 67484158,
+        "time": 1796418700,
+        "seenWall": 1796418706246
+      }
+    },
+    {
+      "seq": 13,
+      "unichainTx": "0xcf3123bf2645809a6b265c33754c435c8508ad490fcd20b09b515f1a9cabc83a",
+      "unichainBlock": 69566378,
+      "observedAt": 1796418806,
+      "sourceUpdatedAt": 1796418782,
+      "seenWall": 1796418807638,
+      "lasna": {
+        "tx": "0x4e70c43ded890dcd224906a36453e82579b0abd725c74e70bcc82e5dbe30583c",
+        "block": 9962303,
+        "time": 1796418805
+      },
+      "base": {
+        "tx": "0xa0dd8f7ac9d123849bb89ad3c91307b9d58464a8193489bf116390928542c118",
+        "block": 67484694,
+        "time": 1796418807,
+        "seenWall": 1796418809391
+      }
+    },
+    {
+      "seq": 14,
+      "unichainTx": "0xe80a26cda5a52ee4055a09b732ff3b4e809c4b69c1a44806f10687326dde8c28",
+      "unichainBlock": 69566489,
+      "observedAt": 1796418917,
+      "sourceUpdatedAt": 1796418910,
+      "seenWall": 1796418922974,
+      "lasna": {
+        "tx": "0x5f9379dd7e66df03ecfd2cfaa78e8e0a8e3564a04d8ad21edd7866ac2b7e5aae",
+        "block": 9962403,
+        "time": 1796418916
+      },
+      "base": {
+        "tx": "0x45bf0d7c230bfe749be9a4ea067e0a105f914530d514657a5678a8ace6e50e4b",
+        "block": 67485250,
+        "time": 1796418918,
+        "seenWall": 1796418924517
+      }
+    }
+  ],
+  "pollErrors": {
+    "count": 1,
+    "last": "request timeout"
+  },
+  "error": "process killed by an uncaught ethers \"request timeout\" (a stalled RPC request, default 300 s) after 6 renewals. Annotation added afterwards; RPC requests now time out after 30 s and stray rejections are logged instead of ending the campaign."
+}

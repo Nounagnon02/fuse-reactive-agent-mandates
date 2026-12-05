@@ -31,13 +31,18 @@ The interface contains Overview, Your position, Resilience lab and Evidence. Loc
 
 See [completion report](docs/blackout/COMPLETION.md), [current comparison](docs/blackout/reports/completion/comparison-local.md), [specification](docs/blackout/SPEC.md) and [deployment guide](docs/blackout/README.md).
 
-**Public deployment and public end-to-end evidence are pending test funding.** An actual browser-wallet extension on public networks remains an external acceptance check. The local rehearsal does not substitute for it. This is a test-token prototype, not a production lending market.
+**Deployed on public testnets on 4 December 2026** (Reactive Lasna, Unichain Sepolia, Base Sepolia; 11 contracts, all `exact_match` on Sourcify). The full keeper-free loop — Cron `react()` on Lasna → callback on Unichain → `react()` on Lasna → callback on Base — is traced with transaction hashes, renewal latency and costs in **[PUBLIC_EVIDENCE.md](docs/blackout/PUBLIC_EVIDENCE.md)**. Submission text: [SUBMISSION.md](docs/blackout/SUBMISSION.md) · demo script: [DEMO_SCRIPT.md](docs/blackout/DEMO_SCRIPT.md).
+
+Not shown publicly: a browser-wallet extension on public networks (scenario user operations were signed by a test key from the command line). This is a test-token prototype, not a production lending market.
 
 ```sh
-npm run blackout:compare
+npm run blackout:compare                # local three-gate comparison (simulation)
 npm run blackout:deploy                 # public checks only; no broadcast
-BLACKOUT_MODE=testnet npm start         # requires a completed public manifest
+BLACKOUT_MODE=testnet npm start         # dashboard reading the public deployment (read-only)
+npm run blackout:evidence               # rebuild PUBLIC_EVIDENCE.md from public reports and RPC reads
 ```
+
+Public RPCs that worked best from our side: `BASE_RPC=https://base-sepolia-rpc.publicnode.com` (the default `sepolia.base.org` rejects wide `eth_getLogs` ranges with HTTP 413) and `UNICHAIN_RPC=https://unichain-sepolia-rpc.publicnode.com`.
 
 ## Repository history
 
