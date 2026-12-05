@@ -42,7 +42,8 @@ L.push(
     "Reactive Lasna, Base Sepolia). Test tokens only. Local rehearsal results are reported separately in " +
     "[COMPLETION.md](COMPLETION.md) and are not repeated here.",
   "",
-  "Demo video: [media/blackout-public-demo-narrated.mp4](media/blackout-public-demo-narrated.mp4) (2 min 38 s with " +
+  "Demo video: [YouTube](https://youtu.be/CA-m6bz2P9o) · file [media/blackout-public-demo-narrated.mp4](media/blackout-public-demo-narrated.mp4) " +
+    "(2 min 38 s with " +
     "text-to-speech voice-over; silent 2 min 18 s cut: [media/blackout-public-demo.mp4](media/blackout-public-demo.mp4)). " +
     "It shows explanatory cards, explorer screenshots of the loop below, and a captioned time-lapse of the public " +
     "renewal-stopped scenario captured from the read-only dashboard.",

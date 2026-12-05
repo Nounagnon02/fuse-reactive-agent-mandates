@@ -2,7 +2,7 @@
 
 | File | Use |
 |---|---|
-| [blackout-public-demo-narrated.mp4](blackout-public-demo-narrated.mp4) | **Submission video** (2 min 38 s, under the buildathon's 3-minute limit): the captioned time-lapse with English voice-over and a quiet music bed. |
+| [blackout-public-demo-narrated.mp4](blackout-public-demo-narrated.mp4) · [YouTube](https://youtu.be/CA-m6bz2P9o) | **Submission video** (2 min 38 s, under the buildathon's 3-minute limit): the captioned time-lapse with English voice-over and a quiet music bed. |
 | [blackout-public-demo.mp4](blackout-public-demo.mp4) | Same pictures, no sound (2 min 18 s), for presenting while speaking live. |
 | [blackout-demo-music.m4a](blackout-demo-music.m4a) | Music bed alone (5 min, fades in and out), to play quietly under a live presentation. |
 
