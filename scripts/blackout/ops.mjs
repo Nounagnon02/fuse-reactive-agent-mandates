@@ -2,13 +2,15 @@
 //   status
 //   publish <price>              dependency operator publishes a fresh datum
 //   feeder <everySec> <minutes>  publish periodically (the dependency's own operator, not our keeper)
-//   dep-status ok|invalid        flag the dependency (does not refresh updatedAt)
+//   dep-status valid|invalid     flag the dependency (does not refresh updatedAt)
 //   probe on|off                 fault lever: probe emits or skips observations
 //   renewal pause|resume         fault lever: coordinator stops forwarding observations
 //   probe-requests pause|resume  fault lever: coordinator stops requesting probes on Cron
 //   config <ttl>                 configuration change (invalidates leases, restarts recovery)
 //   observe                      owner-triggered probe (labelled manual)
 //   fund-user <baseEth>          gas for the test borrower
+//   fund-coordinator <lREACT>    refill the coordinator on Lasna (pays Cron ticks and callbacks)
+//   cover-debt                   settle the coordinator's Reactive debt after a refill
 //   user <deposit|borrow|repay|withdraw> <pool> <amount>   test borrower; refusals are MINED (fixed gas) for evidence
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
@@ -141,6 +143,23 @@ async function main() {
       res.balances = {};
       for (const k of ["unichain", "base", "lasna"])
         res.balances[k] = formatEther(await ctx.p[k].getBalance(ctx.m.owner));
+      // Cron ticks are paid from this balance; when it runs out, renewals stop and the lease expires.
+      res.balances.coordinatorLasna = formatEther(
+        await ctx.p.lasna.getBalance(ctx.m.lasna.coordinator),
+      );
+      break;
+    case "fund-coordinator":
+      if (!(Number(a[0]) > 0))
+        throw Error("usage: fund-coordinator <lREACT> (sends a transaction)");
+      res = await send("fund-coordinator " + a[0], () =>
+        ctx.s.lasna.sendTransaction({
+          to: ctx.m.lasna.coordinator,
+          value: parseEther(a[0]),
+        }),
+      );
+      break;
+    case "cover-debt":
+      res = await send("coverDebt", () => c.coordinator.coverDebt());
       break;
     case "publish":
       res = await send("publish", () =>
