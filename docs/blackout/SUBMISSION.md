@@ -11,7 +11,8 @@ measured across the full loop. (Alternative: Set It and Forget It. Not "Reactive
 **Repository / branch:** https://github.com/Nounagnon02/fuse-reactive-agent-mandates/tree/feature/blackout
 (the repository's default branch still holds the earlier FUSE project; BLACKOUT is on `feature/blackout`).
 
-**Video (< 3 min):** `docs/blackout/media/blackout-public-demo.mp4` in the repository — upload it (YouTube/Drive) and paste the link.
+**Video (2 min 18 s):** `docs/blackout/media/blackout-public-demo.mp4` in the repository — upload it (YouTube/Drive) and paste
+the link. It is a captioned time-lapse of a real public run, not a live screen recording; this is stated in the video.
 
 ## One-liner
 
@@ -51,15 +52,32 @@ A keeper-free loop on three public networks:
 If Reactive, the Cron, the probe, the data source or the callback path stops, renewals stop and the lease expires by
 itself. That is the point of the design: the reactive contract is the liveness signal, not an add-on.
 
-## Public evidence (testnets, 2026-12-04)
+## Public evidence (testnets, 4–5 December 2026)
 
 - 11 contracts deployed on Lasna, Unichain Sepolia and Base Sepolia — all **exact_match** on Sourcify. Addresses and
   creation transactions: [PUBLIC_EVIDENCE.md § Deployment](PUBLIC_EVIDENCE.md#deployment).
-- Full loop traced with hashes: Cron `react()` on Lasna → callback on Unichain → `react()` on Lasna → callback on Base:
-  [PUBLIC_EVIDENCE.md § One complete loop](PUBLIC_EVIDENCE.md).
-- Renewal campaign: **⟨N⟩ renewals confirmed on Base**; latency from the Unichain observation to the Base renewal:
-  median **⟨m⟩ s**, p95 **⟨p⟩ s**, max **⟨x⟩ s** (block timestamps). Cost ≈ **⟨c⟩ lREACT per renewal**, Cron included.
-- Incident scenarios on public networks (faults injected by our own key, labelled): ⟨scenario results⟩.
+- Full loop traced with hashes: Cron `react()` on Lasna (21:35:23 UTC) → callback `observe()` on Unichain → `react()` on
+  Lasna → callback `renew()` on Base (21:35:27 UTC), about 4 s end to end:
+  [PUBLIC_EVIDENCE.md § One complete loop](PUBLIC_EVIDENCE.md#one-complete-loop-reactive--callback--origin-event--reactive--callback).
+- Renewal campaign: **30 renewals confirmed on Base** (counted from `LeaseRenewed` events); latency from the Unichain
+  observation block to the Base renewal block: median **1 s**, p95 **4 s**, max **4 s** (block timestamps of different
+  chains, ±1–2 s). Cost ≈ **0.045 lREACT per renewal**, Cron ticks included. Every observation that did not renew is
+  explained by the registry's own events (no new source data, recovery steps).
+- **3 public incident scenarios passed** (faults injected by our own key and labelled; user operations signed by a
+  borrower test key). Each one: borrow confirmed → fault → lease closes with no stop transaction → a borrow is mined and
+  refused on chain → repayment confirmed during the incident → restore → reopen after K = 3 fresh observations →
+  borrow confirmed again.
+
+  | Scenario | Lease closed after the fault | Reopened after the restore |
+  |---|---|---|
+  | Stop observations (probe disabled on Unichain) | 366 s | 370 s |
+  | Dependency status INVALID (Unichain) | 60 s (recovery triggered at once) | 317 s |
+  | Reactive renewal stopped (Lasna) | 377 s | 341 s |
+
+- Unscripted, also on chain: after the campaign the demo feed stopped; the lease expired by itself and the registry
+  refused 18 consecutive observations as `STALE_DATA`. Later the coordinator ran out of test lREACT, Cron callbacks
+  stopped, and the lease stayed closed until we refunded it. The scripted stale-data scenario was not run publicly
+  (test budget exhausted).
 
 Key addresses: coordinator (Lasna) `0xC49418A7A3eCDddc73EBd72c34899f0EcDDf0076`; probe (Unichain)
 `0x402944B795C93ef90E2b351C21DED0B34977D9Fd`; lease registry (Base) `0x91d38b17FD8F92149c222361935CE7390022DE15`;
@@ -81,5 +99,7 @@ BLACKOUT lending pool (Base) `0xcCFd94F1Cd1E2Bbe7717Fc6533D42FA8BE5e457F`.
 Test tokens and unaudited contracts; the dependency is a demo feed controlled by our key; parameters (TTL 420 s, K = 3,
 spacing 90 s) are chosen for a short demo, not tuned for a market. User operations in the public scenarios were signed
 from the command line; a browser-wallet extension on public networks was not exercised. Cron is billed every tick: when
-the coordinator's test balance runs out, the lease expires by design until it is refunded. Origin-chain reorgs are not
-handled beyond the networks' own guarantees.
+the coordinator's test balance runs out, the lease expires by design until it is refunded (this happened during our
+run). Origin-chain reorgs are not handled beyond the networks' own guarantees. Four operator commands were sent
+without an argument by mistake on 4 December; they changed nothing on chain, are annotated in the ops log, and the tool
+now refuses them.

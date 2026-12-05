@@ -2,9 +2,27 @@
 
 Date: 4 December 2026. Starting revision: `0804baefd68ed3c659655c582588c8b4120a904a`.
 
-## Delivery status
+## Update, 4–5 December 2026: public testnet validation
 
-The local application has been redesigned and the independently reproduced defects have been corrected. The deployment and campaign scripts have also been exercised against three local HTTP networks with a simulated Reactive relay. **Public deployment and a real browser-wallet extension on public networks remain pending test funding.** No public transaction is claimed here.
+The revision above (`7203af2`) was deployed on public test networks after test funds became available. Full details, hashes and explorer links: [PUBLIC_EVIDENCE.md](PUBLIC_EVIDENCE.md).
+
+- 11 contracts on Reactive Lasna, Unichain Sepolia and Base Sepolia, all `exact_match` on Sourcify.
+- The keeper-free loop runs on public networks: Cron `react()` on Lasna → callback `observe()` on Unichain (official proxy) → `react()` on the `Observation` log → callback `renew()` on Base (official proxy). One traced loop takes about 4 s from Cron tick to Base renewal.
+- **30 renewals confirmed on Base** in one campaign; latency from the Unichain observation block to the Base renewal block: median 1 s, p95 4 s, max 4 s. About 0.045 lREACT per renewal, Cron ticks included.
+- Observations that did not renew were refused for the documented reasons (no new source data, recovery steps), read from the registry's own events.
+- Two campaign attempts were interrupted by our unstable network; their reports are kept and annotated, and the tooling was hardened (RPC timeouts, retries, resumable reports).
+
+- **3 of the 4 incident scenarios passed on public networks** (5 December; faults injected by our key and labelled, user operations signed by a borrower test key from the CLI): stop observations (closed 366 s after the fault, reopened 370 s after the restore), dependency INVALID (60 s / 317 s) and Reactive renewal stopped (377 s / 341 s). Each one confirmed a borrow before the fault, a borrow mined and refused during it, a repayment during the incident and a borrow after recovery.
+- The scripted stale-data scenario was not run publicly: the test lREACT budget ran out. The stale-data path did run unscripted after the campaign (the lease expired by itself and the registry refused 18 consecutive observations as `STALE_DATA`), but without a borrow attempt.
+- Unscripted as well: the coordinator ran out of lREACT on 4 December at about 23:17 UTC, Cron callbacks stopped and the lease stayed closed until it was refunded and `coverDebt()` was called. This is the designed fail-closed behaviour, and it means any live demo needs a funded coordinator.
+- Operator tooling added during the public run: RPC timeouts, a resumable campaign, `fund-coordinator` / `cover-debt` commands, a guard against lever commands without a value (four such no-op commands were sent by mistake and are annotated in the ops log), and concurrent dashboard reads (a slow sequential read made the public dashboard show "not verified" during the first scenario capture).
+- Demo video: [media/blackout-public-demo.mp4](media/blackout-public-demo.mp4), 2 min 18 s, a captioned time-lapse of the public renewal-stopped scenario plus explorer screenshots of the traced loop.
+
+Details and hashes for all of the above: [PUBLIC_EVIDENCE.md](PUBLIC_EVIDENCE.md). The local results below remain local and are not repeated as public evidence.
+
+## Delivery status (as of the start of 4 December)
+
+The local application has been redesigned and the independently reproduced defects have been corrected. The deployment and campaign scripts have also been exercised against three local HTTP networks with a simulated Reactive relay. At that point, public deployment and a real browser-wallet extension on public networks were pending test funding (see the update above for the public deployment).
 
 The default `npm start` now launches BLACKOUT at `http://127.0.0.1:4180`. The earlier FUSE application remains available as `npm run fuse:start`.
 
@@ -74,9 +92,12 @@ These deterministic-step simulations still execute transactions and therefore ca
 
 ## Remaining external acceptance
 
-1. Fund the test deployment and borrower accounts on Base Sepolia, Unichain Sepolia and Reactive Lasna.
-2. Deploy the corrected contracts; record addresses, receipts and explorer links. Historical manifests are not proof of this revision.
-3. Exercise a real browser wallet with zero allowances, approval rejection, account/network changes and all four operations.
-4. Run the public 30-renewal campaign and the four public scenarios. Measure actual fees and transport delays before choosing production-like timing parameters.
+Done on 4–5 December 2026 (see the update at the top): funding, public deployment of this revision with source verification, the 30-renewal campaign with measured latency and cost, and three of the four public incident scenarios.
 
-Until those checks pass, describe the deliverable as a tested local prototype with rehearsed deployment tooling, **not a publicly validated deployment or production-ready lending protocol**.
+Still open:
+
+1. Exercise a real browser-wallet extension on public networks: zero allowances, approval rejection, account/network changes and all four operations.
+2. Run the scripted stale-data scenario publicly (needs more test lREACT).
+3. Measure over a longer period, with more varied network conditions, before choosing production-like TTL, K and spacing.
+
+Describe the deliverable as a **publicly deployed test-token prototype**, validated on public testnets for the points above. It is **not a production-ready lending protocol**.
