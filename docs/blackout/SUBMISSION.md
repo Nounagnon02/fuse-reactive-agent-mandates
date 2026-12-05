@@ -11,7 +11,7 @@ measured across the full loop. (Alternative: Set It and Forget It. Not "Reactive
 **Repository / branch:** https://github.com/Nounagnon02/fuse-reactive-agent-mandates/tree/feature/blackout
 (the repository's default branch still holds the earlier FUSE project; BLACKOUT is on `feature/blackout`).
 
-**Video (3 min 50 s, with voice-over):** `docs/blackout/media/blackout-public-demo-narrated.mp4` in the repository — upload it
+**Video (2 min 38 s, with voice-over; the buildathon asks for under 3 minutes):** `docs/blackout/media/blackout-public-demo-narrated.mp4` in the repository — upload it
 (YouTube/Drive) and paste the link. It is a captioned time-lapse of a real public run, not a live screen recording; this is
 stated in the video. The voice is text-to-speech and the music is synthesized for the video
 ([media/VOICEOVER.md](media/VOICEOVER.md)). A silent 2 min 18 s cut (`blackout-public-demo.mp4`) is kept for live narration.

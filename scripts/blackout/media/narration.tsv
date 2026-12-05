@@ -1,21 +1,21 @@
-01	BLACKOUT. Cross-chain permissions that expire on their own. What follows is a time-lapse of a real run on three public testnets: Unichain Sepolia, Reactive Lasna, and Base Sepolia.
-02	The problem. A lending pool on Base depends on data that lives on Unichain. If the keeper, the relayer or the oracle goes silent, a classic pool keeps the last value, and keeps lending. A stop order cannot help: the component that would send it is the one that failed.
-03	BLACKOUT flips the default. Permission must be renewed, or it expires. A Reactive Cron tick on Lasna requests a probe on Unichain. The observation log triggers Reactive again, which calls renew on Base. Expiry is the source time plus a time to live. No fresh observation means no renewal, and borrowing stops by itself. Repayment always stays open.
-04	This dashboard reads the deployed contracts. The lease is open, with a T T L of four hundred and twenty seconds. Recovery needs three distinct fresh observations.
-05	One loop, with every hop public. Probe requested on Lasna, observation on Unichain, renewal requested, lease renewed on Base. About four seconds, end to end.
-06	On Reactscan, the system contract runs react on the Unichain observation log.
-07	That triggers three callbacks to Base Sepolia: the BLACKOUT registry and two control gates. All confirmed.
-08	On Unichain, the official callback proxy calls observe on our probe.
-09	On Base, the official callback proxy calls renew, which extends the lease.
-10	Now, a real incident. A borrow is confirmed. Then we pause Reactive renewal on Lasna. No stop transaction is ever sent to Base.
-11	Renewal is paused, but the lease is still valid. All three gates still authorize.
-12	Expires in fifty seconds. Nobody has to notice the outage.
-13	The lease expired by itself, three hundred and seventy-seven seconds after the fault. Base now refuses new borrowing.
-14	Same observation, different decisions. The naive relay still authorizes. A real borrow is refused on chain, while repayment is confirmed. Repayment is never blocked.
-15	Renewal resumes. The next fresh observation starts recovery: one of three. BLACKOUT keeps refusing, while the other gates have already reopened.
-16	Recovery needs three distinct fresh observations, at least ninety seconds apart.
+01	BLACKOUT: cross-chain permissions that expire on their own. A time-lapse of a real run on three public testnets.
+02	A lending pool on Base depends on data from Unichain. If the keeper or relayer goes silent, a classic pool keeps lending on the last value. A stop order cannot help: the component that would send it is the one that failed.
+03	BLACKOUT flips the default: permission must be renewed, or it expires. A Reactive Cron tick on Lasna probes Unichain. The observation triggers Reactive again, which renews the lease on Base. No fresh observation, no renewal: borrowing stops by itself. Repayment stays open.
+04	The dashboard reads the deployed contracts. The lease is open, with a seven-minute TTL.
+05	Every hop of one loop is public. About four seconds, end to end.
+06	Reactscan shows react running on the Unichain observation...
+07	...and three confirmed callbacks to Base.
+08	On Unichain, the official proxy calls observe.
+09	On Base, it calls renew.
+10	A real incident. A borrow is confirmed, then we pause Reactive renewal. No stop transaction is sent to Base.
+11	The lease is still valid, so all three gates still authorize.
+12	Fifty seconds left. Nobody has to notice.
+13	The lease expired by itself. Base now refuses new borrowing.
+14	The naive relay still authorizes. A real borrow is refused on chain, while repayment goes through.
+15	Renewal resumes. Recovery starts: one of three. BLACKOUT keeps refusing.
+16	It needs three fresh observations, ninety seconds apart.
 17	Two of three.
-18	Three of three. The lease reopened, three hundred and forty-one seconds after the restore.
-19	Borrowing is confirmed again. Every row links to a public explorer. The same check passed for stopped observations, and for an invalid status.
-20	The numbers. Thirty keeper-free renewals on Base. Median latency, one second; ninety-fifth percentile, four seconds. About zero point zero four five test REACT per renewal. Three public incident scenarios passed, and eleven contracts are verified on Sourcify.
-21	The honest limits. This is a test-token prototype, not a production lending market. A browser wallet and the scripted stale-data scenario were not shown publicly, and recovery friction can block otherwise safe borrowing. Code, evidence and every transaction hash are in the repository.
+18	Three of three: the lease reopened.
+19	Borrowing works again. The same check passed for stopped observations and for an invalid status.
+20	Thirty keeper-free renewals on Base. Median latency one second, p95 four seconds. Three public incident scenarios passed.
+21	A test-token prototype, not a production market. Code, limits and every transaction hash are in the repository.

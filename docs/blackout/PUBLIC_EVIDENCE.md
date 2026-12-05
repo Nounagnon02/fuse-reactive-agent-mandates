@@ -2,7 +2,7 @@
 
 Generated 2026-12-05T03:18:06.710Z by `npm run blackout:evidence` from the public manifest, the public campaign reports and public RPC reads. Every hash below is a transaction on a public test network (Unichain Sepolia, Reactive Lasna, Base Sepolia). Test tokens only. Local rehearsal results are reported separately in [COMPLETION.md](COMPLETION.md) and are not repeated here.
 
-Demo video: [media/blackout-public-demo-narrated.mp4](media/blackout-public-demo-narrated.mp4) (3 min 50 s with text-to-speech voice-over; silent 2 min 18 s cut: [media/blackout-public-demo.mp4](media/blackout-public-demo.mp4)). It shows explanatory cards, explorer screenshots of the loop below, and a captioned time-lapse of the public renewal-stopped scenario captured from the read-only dashboard.
+Demo video: [media/blackout-public-demo-narrated.mp4](media/blackout-public-demo-narrated.mp4) (2 min 38 s with text-to-speech voice-over; silent 2 min 18 s cut: [media/blackout-public-demo.mp4](media/blackout-public-demo.mp4)). It shows explanatory cards, explorer screenshots of the loop below, and a captioned time-lapse of the public renewal-stopped scenario captured from the read-only dashboard.
 
 ## Deployment
 
