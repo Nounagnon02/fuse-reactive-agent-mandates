@@ -1,0 +1,791 @@
+{
+  "tag": "testnet",
+  "environment": "PUBLIC TESTNETS",
+  "started": "2026-12-04T21:26:30.112Z",
+  "manifest": {
+    "coordinator": "0xC49418A7A3eCDddc73EBd72c34899f0EcDDf0076",
+    "source": "0x402944B795C93ef90E2b351C21DED0B34977D9Fd",
+    "registry": "0x91d38b17FD8F92149c222361935CE7390022DE15"
+  },
+  "params": {
+    "ttl": 420,
+    "skew": 30,
+    "k": 3,
+    "spacing": 90,
+    "maxAge": 420,
+    "probeEvery": 1,
+    "cron": "100"
+  },
+  "balancesBefore": {
+    "coordinator": "1.95442",
+    "source": "0.000496714421",
+    "registry": "0.000484351235",
+    "freshness": "0.000486721064",
+    "naive": "0.000487461584"
+  },
+  "renewals": [
+    {
+      "seq": 21,
+      "unichainTx": "0xb3eb11999e48d7b65336b93f18ffec4ed323f42ebd08432a34cb263c5935e764",
+      "unichainBlock": 69567259,
+      "observedAt": 1796419687,
+      "sourceUpdatedAt": 1796419592,
+      "seenWall": 1796419789548,
+      "lasna": {
+        "tx": "0xf0e55087a699fa0eabb4faf13762f0a985eaa458925d01aaac1287e0df9b4733",
+        "block": 9963103,
+        "time": 1796419687
+      }
+    },
+    {
+      "seq": 22,
+      "unichainTx": "0xcf9c9ba699830f7f5f89b1cb6041f3459006b36f36763150f715038b5a787726",
+      "unichainBlock": 69567368,
+      "observedAt": 1796419796,
+      "sourceUpdatedAt": 1796419592,
+      "seenWall": 1796419805572,
+      "lasna": {
+        "tx": "0x8fe94e2a9fa8401b5ffd2ebe96526093abd3424bc92f54b9963b19aace8b350d",
+        "block": 9963202,
+        "time": 1796419795
+      }
+    },
+    {
+      "seq": 23,
+      "unichainTx": "0xb7410ce17f141fb206ce1161426dddad2f640b5e4128cc34919160174ddbb690",
+      "unichainBlock": 69567478,
+      "observedAt": 1796419906,
+      "sourceUpdatedAt": 1796419849,
+      "seenWall": 1796420044726,
+      "lasna": {
+        "tx": "0x7f47f52e57ee4669702848c0587feedef5c90152f899e2db0b8eee744a8222b3",
+        "block": 9963303,
+        "time": 1796419905
+      }
+    },
+    {
+      "seq": 24,
+      "unichainTx": "0x7a76caa240cc848154e70231204d1838436ae062549a9ee11524a333236ca741",
+      "unichainBlock": 69567586,
+      "observedAt": 1796420014,
+      "sourceUpdatedAt": 1796419849,
+      "seenWall": 1796420044726,
+      "lasna": {
+        "tx": "0x4c0b8a0699e1d6d74e40c1e1a9eeb2e8086b15b0e16e05f8e57ad81f2a8fa912",
+        "block": 9963403,
+        "time": 1796420013
+      }
+    },
+    {
+      "seq": 25,
+      "unichainTx": "0x75e074aedfc5191fd5f5d45f44d399cd1d8751670e8e3e983b11903102a165a5",
+      "unichainBlock": 69567698,
+      "observedAt": 1796420126,
+      "sourceUpdatedAt": 1796420109,
+      "seenWall": 1796420131038,
+      "lasna": {
+        "tx": "0x29b5fc33c573827c9a2614a8c66d426ffb59dcb4909a4de57d92e26bd1bf04bf",
+        "block": 9963503,
+        "time": 1796420125
+      },
+      "base": {
+        "tx": "0x81f6b7ee3f078a901e1375470e0b9961db34fec7ad9952c04ffec01a3bcfa07f",
+        "block": 67491294,
+        "time": 1796420127,
+        "seenWall": 1796420131464
+      }
+    },
+    {
+      "seq": 26,
+      "unichainTx": "0xe4c4ecc00def6eda8e416259e3ee7e8fd4bc69d21748ba5c81aaecfe60da9a27",
+      "unichainBlock": 69567803,
+      "observedAt": 1796420231,
+      "sourceUpdatedAt": 1796420175,
+      "seenWall": 1796420238230,
+      "lasna": {
+        "tx": "0x7a5f4835dbffc115a8b980a43d5a69449dc2168085eab8bc118160e8e2d15de6",
+        "block": 9963603,
+        "time": 1796420231
+      },
+      "base": {
+        "tx": "0xbc8501dab40ffa090c6cdde761eebb93673cbf39b87fc80e9a48b1881070ed3f",
+        "block": 67491819,
+        "time": 1796420232,
+        "seenWall": 1796420238656
+      }
+    },
+    {
+      "seq": 27,
+      "unichainTx": "0x14eeeb9b60ccb1e0b3849c86ac397ce20bfb5014c12ffdec687c647f0dbf44dc",
+      "unichainBlock": 69567910,
+      "observedAt": 1796420338,
+      "sourceUpdatedAt": 1796420241,
+      "seenWall": 1796420504036,
+      "lasna": {
+        "tx": "0xd19f46814166e660eece3cdff70ece86d92e6456b9f1a97a91d2b4b5c9347aa1",
+        "block": 9963703,
+        "time": 1796420338
+      },
+      "base": {
+        "tx": "0x007422c4a8d453eca9047daa15a7560bd635e72347522f7063402cc068904a57",
+        "block": 67492355,
+        "time": 1796420339,
+        "seenWall": 1796420504604
+      }
+    },
+    {
+      "seq": 28,
+      "unichainTx": "0x49ebab139845e2c6e3a31f08c43e3e15973a95820b5ae27c235cbe38db25284f",
+      "unichainBlock": 69568021,
+      "observedAt": 1796420449,
+      "sourceUpdatedAt": 1796420241,
+      "seenWall": 1796420504036,
+      "lasna": {
+        "tx": "0xf64dda861144507441f02467e00e030f5b92c50f686b38280191e81bfcfdcc5f",
+        "block": 9963803,
+        "time": 1796420448
+      }
+    },
+    {
+      "seq": 29,
+      "unichainTx": "0x081d36b53d36a4aa5bfd13b0f67f04d1239949c6bbf8eb855aee025df9138327",
+      "unichainBlock": 69568130,
+      "observedAt": 1796420558,
+      "sourceUpdatedAt": 1796420558,
+      "seenWall": 1796420565503,
+      "lasna": {
+        "tx": "0xbddd6f707e075a0e5f9b6a15d7d4dd286d283832c13932389fe50900d6a52333",
+        "block": 9963903,
+        "time": 1796420557
+      },
+      "base": {
+        "tx": "0x2b2075331d1de6c0663ae1b69eed8d371a1e4a90eafaf4826b39aaf443bbad36",
+        "block": 67493454,
+        "time": 1796420559,
+        "seenWall": 1796420565901
+      }
+    },
+    {
+      "seq": 30,
+      "unichainTx": "0xb547bcc8433d87ac1fdc818b0307bdb81489079f1e7398ba979cca0b4fd6a7d8",
+      "unichainBlock": 69568240,
+      "observedAt": 1796420668,
+      "sourceUpdatedAt": 1796420624,
+      "seenWall": 1796420672210,
+      "lasna": {
+        "tx": "0x5e8ba8eb2313fb59533cb1142fc54d32dd1cba01cb8ca606cf2fa68e6995c82d",
+        "block": 9964003,
+        "time": 1796420667
+      },
+      "base": {
+        "tx": "0x19bfce6e655164defae53cf465e34864136530ad76386f784ce3d78bc71512e5",
+        "block": 67494018,
+        "time": 1796420672,
+        "seenWall": 1796420680371
+      }
+    },
+    {
+      "seq": 31,
+      "unichainTx": "0x247c2aaa8f17a69e5d053b8cd20d2c3166f54d6fbd24b77e3ee7e3a4d9a1a4b2",
+      "unichainBlock": 69568349,
+      "observedAt": 1796420777,
+      "sourceUpdatedAt": 1796420624,
+      "seenWall": 1796420880052,
+      "lasna": {
+        "tx": "0xd7ac2d51e72abf686079204a2a31b872af9fe7ef5d5da854215442866b520d93",
+        "block": 9964103,
+        "time": 1796420776
+      }
+    },
+    {
+      "seq": 32,
+      "unichainTx": "0xc7fb540c7d39f0955f2799927e0aeb8cdc9075b134161a656a47931b682f8549",
+      "unichainBlock": 69568458,
+      "observedAt": 1796420886,
+      "sourceUpdatedAt": 1796420624,
+      "seenWall": 1796420895858,
+      "lasna": {
+        "tx": "0x545e547a22e9bfe44da88fcb501d7416fab24a1270230e8361a28437769f2e2a",
+        "block": 9964203,
+        "time": 1796420885
+      }
+    },
+    {
+      "seq": 33,
+      "unichainTx": "0xda4d83c762df40e43b0354ba735cdb2ff0392a3ef00e726033d7304e6c532e46",
+      "unichainBlock": 69568567,
+      "observedAt": 1796420995,
+      "sourceUpdatedAt": 1796420971,
+      "seenWall": 1796421000377,
+      "lasna": {
+        "tx": "0x9989e3a063879eb233d1d1b4d1f628474bcb5141974cb78b0ecc87ded58de7cf",
+        "block": 9964303,
+        "time": 1796420995
+      },
+      "base": {
+        "tx": "0xa35163481bc3a09e410326a962429b7d524e229c5dd30a53289397c6059bd941",
+        "block": 67495640,
+        "time": 1796420996,
+        "seenWall": 1796421000825
+      }
+    },
+    {
+      "seq": 34,
+      "unichainTx": "0xe5f1db0707422a0d3c87638e2e8105a750edbf61532b544f4822dc93dc302017",
+      "unichainBlock": 69568676,
+      "observedAt": 1796421104,
+      "sourceUpdatedAt": 1796421037,
+      "seenWall": 1796421248097,
+      "lasna": {
+        "tx": "0x69e6c762254d779874fd4796d5287fe8c112704c3508e45902fef1706ffd80ef",
+        "block": 9964403,
+        "time": 1796421103
+      },
+      "base": {
+        "tx": "0x97e902ef957a24849e0f23d0eefeb1ceecd71760db6a8b8146cee3288e3e04e5",
+        "block": 67496182,
+        "time": 1796421105,
+        "seenWall": 1796421248671
+      }
+    },
+    {
+      "seq": 35,
+      "unichainTx": "0x923d0fe205f102509372c3c9e8cdfd22dd2a2a54a3246a8ba373805f6ac68ecc",
+      "unichainBlock": 69568784,
+      "observedAt": 1796421212,
+      "sourceUpdatedAt": 1796421037,
+      "seenWall": 1796421248097,
+      "lasna": {
+        "tx": "0x4e7b8ddc42afe6c22f8cfccbd99ce330f536b977be0c09af4574509a1db56815",
+        "block": 9964503,
+        "time": 1796421212
+      }
+    },
+    {
+      "seq": 36,
+      "unichainTx": "0x117070dfd612537a69efd54eb00b8727d6302437f0f499d1c63a165e4e5f0358",
+      "unichainBlock": 69568893,
+      "observedAt": 1796421321,
+      "sourceUpdatedAt": 1796421293,
+      "seenWall": 1796421330210,
+      "lasna": {
+        "tx": "0x9a989020f21c21f4d5c6e00ea6902e5231feba02732bf8575387f4c372460fc8",
+        "block": 9964603,
+        "time": 1796421320
+      },
+      "base": {
+        "tx": "0xaf95b8fcc65369b9a2e88e7b62bfed052db96821c1866f590fab5c01eb8963e0",
+        "block": 67497269,
+        "time": 1796421322,
+        "seenWall": 1796421330703
+      }
+    },
+    {
+      "seq": 37,
+      "unichainTx": "0x0194496f86536e5a890d130da421db9351768c967fb86d6d1500793aac427c13",
+      "unichainBlock": 69569001,
+      "observedAt": 1796421429,
+      "sourceUpdatedAt": 1796421425,
+      "seenWall": 1796421437661,
+      "lasna": {
+        "tx": "0x71caf9c76a5c51caf395fa5e50d9e4a1d2ba6850dbe7d5f3974e3bcd314ad4a0",
+        "block": 9964703,
+        "time": 1796421428
+      },
+      "base": {
+        "tx": "0xe8c212f8ee6a9c6aeebc0fd5a4a2e0e83a6aa9fc8681b3d730ae90e654b9e8b3",
+        "block": 67497807,
+        "time": 1796421430,
+        "seenWall": 1796421438130
+      }
+    },
+    {
+      "seq": 38,
+      "unichainTx": "0xaf9d630634a6e12b109f8eff59edce00592a670f1c426cb03e40ff196f684b0c",
+      "unichainBlock": 69569107,
+      "observedAt": 1796421535,
+      "sourceUpdatedAt": 1796421425,
+      "seenWall": 1796421677553,
+      "lasna": {
+        "tx": "0x4611177270e902989b334b5ed557c939d5258df44a011ff9c31d741672e0bbbe",
+        "block": 9964802,
+        "time": 1796421534
+      }
+    },
+    {
+      "seq": 39,
+      "unichainTx": "0x9b95be54b592da822051e8593f9496b6834b23e303a523d60bacf977db9e6dc8",
+      "unichainBlock": 69569218,
+      "observedAt": 1796421646,
+      "sourceUpdatedAt": 1796421425,
+      "seenWall": 1796421677553,
+      "lasna": {
+        "tx": "0x556015cc379bc7a06f5cbde90b62be732583eaedc36c3788427f34e7e7c728e2",
+        "block": 9964903,
+        "time": 1796421645
+      }
+    },
+    {
+      "seq": 40,
+      "unichainTx": "0x0b282762684e7fed790c8d6fea41a36bc4db7412dffb41f69125b7e144e7a165",
+      "unichainBlock": 69569326,
+      "observedAt": 1796421754,
+      "sourceUpdatedAt": 1796421747,
+      "seenWall": 1796421763922,
+      "lasna": {
+        "tx": "0x649a00594dc35042aac78e747b13806d5fed7f8d1352c4d8e8e78db421778774",
+        "block": 9965003,
+        "time": 1796421753
+      },
+      "base": {
+        "tx": "0x763be9479ad9bb08b8d23a5565f37b2c7b2c10a71853195be85eabad0d3fec47",
+        "block": 67499449,
+        "time": 1796421758,
+        "seenWall": 1796421764338
+      }
+    },
+    {
+      "seq": 41,
+      "unichainTx": "0x1dda3a3b25b640e7f2f76f4c106c4b72872ddac8fa189da9ee6af24f43779efe",
+      "unichainBlock": 69569434,
+      "observedAt": 1796421862,
+      "sourceUpdatedAt": 1796421809,
+      "seenWall": 1796421864290,
+      "lasna": {
+        "tx": "0xda73f78085c97d398a6a88e2059b4b1c0b848d4ce7d9fe11ec9704c75a74be30",
+        "block": 9965103,
+        "time": 1796421862
+      },
+      "base": {
+        "tx": "0xd95e75a7523d29ac12825b76f3311d117f33ec89d6ef3ad04a7ea2bfffe7bf21",
+        "block": 67499976,
+        "time": 1796421864,
+        "seenWall": 1796421872423
+      }
+    },
+    {
+      "seq": 42,
+      "unichainTx": "0x65299a21eea3c49c9232851b39011d2c512fac9cc90c2f1d23db21f74444df11",
+      "unichainBlock": 69569542,
+      "observedAt": 1796421970,
+      "sourceUpdatedAt": 1796421875,
+      "seenWall": 1796422078262,
+      "lasna": {
+        "tx": "0x72c3cbbb9c891c180af62088cacd7bc6f79d92a304b45dc447a1954f02fe8916",
+        "block": 9965203,
+        "time": 1796421969
+      },
+      "base": {
+        "tx": "0x0a9f149c5c09c7839edf46b02c84bd5e01f99a9f2e36f61bdaf93f8a5f11d053",
+        "block": 67500511,
+        "time": 1796421971,
+        "seenWall": 1796422078683
+      }
+    },
+    {
+      "seq": 43,
+      "unichainTx": "0x06e64558be394230fe3d9cb86e60cab290dc818afb7bfd4f300568fc86c07fec",
+      "unichainBlock": 69569650,
+      "observedAt": 1796422078,
+      "sourceUpdatedAt": 1796421875,
+      "seenWall": 1796422086703,
+      "lasna": {
+        "tx": "0x98cfeb2e96ef8532254a7f8ec33978c4381d33e00c78004016ad5b0f928b6b53",
+        "block": 9965303,
+        "time": 1796422077
+      }
+    },
+    {
+      "seq": 44,
+      "unichainTx": "0x0253c0d8c809231e51e813b9e0a08cce89de0ce0c68d064ad9c9453338dd1595",
+      "unichainBlock": 69569761,
+      "observedAt": 1796422189,
+      "sourceUpdatedAt": 1796422188,
+      "seenWall": 1796422196040,
+      "lasna": {
+        "tx": "0x45ae4d7c30644cdab0e6da9d15adc068a8a80a9769ee92ee9974477cf6496755",
+        "block": 9965403,
+        "time": 1796422188
+      },
+      "base": {
+        "tx": "0xa78d3d2abac1115014882f31214897119c0dba284e13f96a3ff5437a720d1409",
+        "block": 67501610,
+        "time": 1796422190,
+        "seenWall": 1796422196482
+      }
+    },
+    {
+      "seq": 45,
+      "unichainTx": "0x97db3e0510e6824e58eeced3265253f482fa98aa36d5b5152df0fd2795136f04",
+      "unichainBlock": 69569871,
+      "observedAt": 1796422299,
+      "sourceUpdatedAt": 1796422254,
+      "seenWall": 1796422301880,
+      "lasna": {
+        "tx": "0xbe29002823b91021feabb54a5a98eac57fc9be6bf69204f62061213bb50ac67c",
+        "block": 9965503,
+        "time": 1796422298
+      },
+      "base": {
+        "tx": "0xc8ab8bc44eb5ab46b766cc807fe20f631e7d889ef7efde01a09f260e27cc87f1",
+        "block": 67502156,
+        "time": 1796422300,
+        "seenWall": 1796422302290
+      }
+    },
+    {
+      "seq": 46,
+      "unichainTx": "0xe24765ae81099e361825aa28f1da3a5200d708cd5c35ba916ac25a24b55a4bd4",
+      "unichainBlock": 69569978,
+      "observedAt": 1796422406,
+      "sourceUpdatedAt": 1796422386,
+      "seenWall": 1796422410504,
+      "lasna": {
+        "tx": "0x59eed2ae0a2ba583e3150ea8edea06bcb90ea74fb0b4277fd6225c96c84e5fca",
+        "block": 9965603,
+        "time": 1796422405
+      },
+      "base": {
+        "tx": "0xc434f6c909132ebcb2475e1c1ae0d17e40390c1a1fc9951dcf767e28df4248fe",
+        "block": 67502693,
+        "time": 1796422407,
+        "seenWall": 1796422410950
+      }
+    },
+    {
+      "seq": 47,
+      "unichainTx": "0xa75aca17fd7783934b141f82658f015545590c886e5e001cb5ace3efa3f3d8fe",
+      "unichainBlock": 69570084,
+      "observedAt": 1796422512,
+      "sourceUpdatedAt": 1796422448,
+      "seenWall": 1796422519900,
+      "lasna": {
+        "tx": "0x2e7250adffaeca065865e2f039766cd8533b739cff00e9c46323142589a1b16e",
+        "block": 9965703,
+        "time": 1796422512
+      },
+      "base": {
+        "tx": "0xbb966edea2623934c8cac4d4037ccc6c8ddfa7746da538c2478962f4303f3103",
+        "block": 67503225,
+        "time": 1796422513,
+        "seenWall": 1796422520321
+      }
+    },
+    {
+      "seq": 48,
+      "unichainTx": "0x715fb013dec2dea87ce3f9dc76a7738a74f826cd562c66bb898281350329878b",
+      "unichainBlock": 69570195,
+      "observedAt": 1796422623,
+      "sourceUpdatedAt": 1796422581,
+      "seenWall": 1796422627384,
+      "lasna": {
+        "tx": "0x2c05f92b4ec5065267b36e4137697be3a98b13684aa9f44b993c2823d7f32773",
+        "block": 9965803,
+        "time": 1796422623
+      },
+      "base": {
+        "tx": "0x41daac74ebe76a72aca6b950f7a24196559b8a9d75fc22e99b750b85696e946b",
+        "block": 67503781,
+        "time": 1796422625,
+        "seenWall": 1796422627759
+      }
+    },
+    {
+      "seq": 49,
+      "unichainTx": "0xb4bea9138595263d043ec0866db694e70c605f23aa17a98fa5fd4edbd2817c9e",
+      "unichainBlock": 69570303,
+      "observedAt": 1796422731,
+      "sourceUpdatedAt": 1796422643,
+      "seenWall": 1796422896746,
+      "lasna": {
+        "tx": "0x43cdaf13215a1d98967f75107a19c535fdde629a8d3cad6c7667300d86652231",
+        "block": 9965903,
+        "time": 1796422731
+      },
+      "base": {
+        "tx": "0xcb49c1c450c23e6ade6d9b2297c8890ae93928a397f3995c33d15d0fd43a040b",
+        "block": 67504320,
+        "time": 1796422732,
+        "seenWall": 1796422897472
+      }
+    },
+    {
+      "seq": 50,
+      "unichainTx": "0x740a9f9f6e4f33757a94989b57e0512f14440efe12adc8bc53c3f3bedd0f6d17",
+      "unichainBlock": 69570414,
+      "observedAt": 1796422842,
+      "sourceUpdatedAt": 1796422643,
+      "seenWall": 1796422896746,
+      "lasna": {
+        "tx": "0x2fd7294d204f5c9272a654a7334404534c8f8f8ce25d76ba79055f071023fac8",
+        "block": 9966003,
+        "time": 1796422842
+      }
+    },
+    {
+      "seq": 51,
+      "unichainTx": "0x72d578a3640cfdeb9a1e7b96b821fbfe7487df0f381df84ab60e213c9aec56b8",
+      "unichainBlock": 69570521,
+      "observedAt": 1796422949,
+      "sourceUpdatedAt": 1796422901,
+      "seenWall": 1796422953905,
+      "lasna": {
+        "tx": "0x1eb38732e271948dc311869d10e21644d719cdcfe6a4535be20206c2bd838b06",
+        "block": 9966103,
+        "time": 1796422948
+      },
+      "base": {
+        "tx": "0xb18177fdcb2bdf6cee6d9e6c64adf1ee41a14e7a4dec4b7608b07da3a6b334e7",
+        "block": 67505410,
+        "time": 1796422950,
+        "seenWall": 1796422954586
+      }
+    },
+    {
+      "seq": 52,
+      "base": {
+        "tx": "0xd39380c2a26b8e429ccd2f472057e84ab904e7c5b5159789447776d8dd2d6de0",
+        "block": 67505969,
+        "time": 1796423062,
+        "seenWall": 1796423063807
+      },
+      "unichainTx": "0xf8d8524ed0ec1a56ce1dd628b91d1a9ccc5b8b55fe2d65668f451f4d08138de7",
+      "unichainBlock": 69570633,
+      "observedAt": 1796423061,
+      "sourceUpdatedAt": 1796423030,
+      "seenWall": 1796423072113,
+      "lasna": {
+        "tx": "0xa8aa1adc8f39f0f4c0117540efa502d05f998da762b6a53cff986fbc6bc24ea7",
+        "block": 9966203,
+        "time": 1796423060
+      }
+    },
+    {
+      "seq": 53,
+      "unichainTx": "0xa57d684aa122e03202a849c40442e812e2cb4161ea0b6e7b2e80f1515022fa0c",
+      "unichainBlock": 69570743,
+      "observedAt": 1796423171,
+      "sourceUpdatedAt": 1796423163,
+      "seenWall": 1796423174198,
+      "lasna": {
+        "tx": "0x0505228369feb79f318a20c22b6283542548ba5b8594b39646b546003fba91c2",
+        "block": 9966303,
+        "time": 1796423170
+      },
+      "base": {
+        "tx": "0x731e5125d370baa69ab110a1f309316f619d7213a51d7eaaf588b6cc3b446ccc",
+        "block": 67506519,
+        "time": 1796423172,
+        "seenWall": 1796423174914
+      }
+    },
+    {
+      "seq": 54,
+      "unichainTx": "0x3c9c1581ca6ac0745472ed7a97c56f12740b385c5b1d76353cf2008c494fde1c",
+      "unichainBlock": 69570853,
+      "observedAt": 1796423281,
+      "sourceUpdatedAt": 1796423230,
+      "seenWall": 1796423290016,
+      "lasna": {
+        "tx": "0xb4a64dfdbfb576fa103b44544bdc0cf92a1193ade59f13fdfa738d355eb8fd00",
+        "block": 9966403,
+        "time": 1796423280
+      },
+      "base": {
+        "tx": "0x50eed5416a983aaaf7af30a5bbbc4bbdd61840917cacc3c08b325658e1a07064",
+        "block": 67507070,
+        "time": 1796423282,
+        "seenWall": 1796423290425
+      }
+    },
+    {
+      "seq": 55,
+      "unichainTx": "0x22da9618b6bbf3b7c06f2884fd8ef3f605afa25bf883d4d6ae3e09cec6a762b5",
+      "unichainBlock": 69570963,
+      "observedAt": 1796423391,
+      "sourceUpdatedAt": 1796423363,
+      "seenWall": 1796423398530,
+      "lasna": {
+        "tx": "0x6e1817d1776f3dda6c034ff19ff9ebca4598a9f06db147ef9ccb5d8e2026e003",
+        "block": 9966502,
+        "time": 1796423390
+      },
+      "base": {
+        "tx": "0xafdd43f47510b114d5ba8479884924d23b4a8ad0fb22e3801f05ea0b6560da8a",
+        "block": 67507615,
+        "time": 1796423391,
+        "seenWall": 1796423398969
+      }
+    },
+    {
+      "seq": 56,
+      "unichainTx": "0x242f8272f97d938d50d1376f302dc62c877c7d28b45f9da8235a148533afbd5c",
+      "unichainBlock": 69571073,
+      "observedAt": 1796423501,
+      "sourceUpdatedAt": 1796423496,
+      "seenWall": 1796423504344,
+      "lasna": {
+        "tx": "0x76dd144b680bf11f035bc2eaf1136dd574fbbf34332be3cf0c5b613a207261d2",
+        "block": 9966603,
+        "time": 1796423501
+      },
+      "base": {
+        "tx": "0x9824b262b752bb43aaf6e09ae69ba1e681765318c5f1b900358d1e0f4d7c4df0",
+        "block": 67508171,
+        "time": 1796423503,
+        "seenWall": 1796423504850
+      }
+    },
+    {
+      "seq": 57,
+      "unichainTx": "0x48a065e902f905e1b9556a4fe15dc681229755c33c200db89c576bb0e67d6e35",
+      "unichainBlock": 69571181,
+      "observedAt": 1796423609,
+      "sourceUpdatedAt": 1796423562,
+      "seenWall": 1796423619265,
+      "lasna": {
+        "tx": "0x4dc57cab58b82ac40938bfbe7ee140c6cba464337f9185f26994143f1a03438e",
+        "block": 9966703,
+        "time": 1796423608
+      },
+      "base": {
+        "tx": "0x4b9b0652e604d09a7466b25ee91ddb3dd5f20bc1771bc389c10d450e1d10f256",
+        "block": 67508710,
+        "time": 1796423610,
+        "seenWall": 1796423619752
+      }
+    },
+    {
+      "seq": 58,
+      "unichainTx": "0x8624e2363b851b614b50ef2c2eaca2f867aa4afcee01b16b70d50d7b57ab558b",
+      "unichainBlock": 69571291,
+      "observedAt": 1796423719,
+      "sourceUpdatedAt": 1796423691,
+      "seenWall": 1796423724919,
+      "lasna": {
+        "tx": "0xea6eee08c6dcf3aff077b739241d960397a309c7d9f6a47331cb7613b52d53d3",
+        "block": 9966803,
+        "time": 1796423719
+      },
+      "base": {
+        "tx": "0x1f960d2acd4c9ec52f4285c9833b65ca23a24c0b5a69c73040df25cbef59facf",
+        "block": 67509260,
+        "time": 1796423720,
+        "seenWall": 1796423725465
+      }
+    },
+    {
+      "seq": 59,
+      "unichainTx": "0xe060c770416da2f239860063078f5680941966d660dede7c6d0020f3de05ed61",
+      "unichainBlock": 69571398,
+      "observedAt": 1796423826,
+      "sourceUpdatedAt": 1796423824,
+      "seenWall": 1796423833818,
+      "lasna": {
+        "tx": "0xf380330a73242dc86d5fd62e2b5850662b7e06fc4a04921917d2417d2ce9b0b7",
+        "block": 9966903,
+        "time": 1796423825
+      },
+      "base": {
+        "tx": "0xef1cc110b78c6c6640aae01060b88a3b0faaa67ab77ea3728f10d680d06b1839",
+        "block": 67509794,
+        "time": 1796423827,
+        "seenWall": 1796423834176
+      }
+    },
+    {
+      "seq": 60,
+      "unichainTx": "0x29f0c256deaefdffe3aac350c637e24a05c83622c05fd4cb1971ba8d804441fd",
+      "unichainBlock": 69571509,
+      "observedAt": 1796423937,
+      "sourceUpdatedAt": 1796423890,
+      "seenWall": 1796423946588,
+      "lasna": {
+        "tx": "0xe34eb7e3566fd3613d042ba4636c6f68db80ba4dd651d554493c79433ed3ac71",
+        "block": 9967003,
+        "time": 1796423936
+      },
+      "base": {
+        "tx": "0xc7b1d1d9c84a52a8f7dc95bae0ce1122f92bcbc5e431347dccf4c3109ef45c2c",
+        "block": 67510364,
+        "time": 1796423941,
+        "seenWall": 1796423946991
+      }
+    },
+    {
+      "seq": 61,
+      "unichainTx": "0x447da380c1114f5daec1f385a8365642c1c47bad067003cb7fb9efbca722fe1b",
+      "unichainBlock": 69571616,
+      "observedAt": 1796424044,
+      "sourceUpdatedAt": 1796424022,
+      "seenWall": 1796424046629,
+      "lasna": {
+        "tx": "0x1d2c46b2577c71cfdf057a008bdb501f03c5a00b495cd6ba048796e596a67ae7",
+        "block": 9967103,
+        "time": 1796424044
+      },
+      "base": {
+        "tx": "0xd2856ed6b8f543049ea0996032f21f12f836767d3af343c115cb9be9b8c8e186",
+        "block": 67510885,
+        "time": 1796424045,
+        "seenWall": 1796424055563
+      }
+    },
+    {
+      "seq": 62,
+      "unichainTx": "0xeab7453d3433a28c0758c4f78fa46723d976cf0247f5c40fac40bf3343b7850b",
+      "unichainBlock": 69571726,
+      "observedAt": 1796424154,
+      "sourceUpdatedAt": 1796424151,
+      "seenWall": 1796424161442,
+      "lasna": {
+        "tx": "0x47d8899a43e13cec92f544560eb196944af24f3eedb06f9e2e8f021a80cfb90b",
+        "block": 9967203,
+        "time": 1796424153
+      },
+      "base": {
+        "tx": "0x5e8937305de7b273a292f6d4e03296b2dba79693f723e7e3971dc7b3a7f587f0",
+        "block": 67511433,
+        "time": 1796424155,
+        "seenWall": 1796424161968
+      }
+    }
+  ],
+  "cursors": {
+    "unichain": 69571731,
+    "lasna": 9967207,
+    "base": 67511458
+  },
+  "pollErrors": {
+    "count": 175,
+    "last": "request timeout"
+  },
+  "latencyBlockTimeS": {
+    "n": 30,
+    "median": 1,
+    "p95": 4,
+    "max": 4
+  },
+  "notDelivered": [
+    21,
+    22,
+    23,
+    24,
+    28,
+    31,
+    32,
+    35,
+    38,
+    39,
+    43,
+    50
+  ],
+  "balancesAfter": {
+    "coordinator": "0.605884",
+    "source": "0.0004898147051",
+    "registry": "0.0004516688864",
+    "freshness": "0.0004593726044",
+    "naive": "0.0004615180664"
+  },
+  "finished": "2026-12-04T22:42:43.266Z"
+}
