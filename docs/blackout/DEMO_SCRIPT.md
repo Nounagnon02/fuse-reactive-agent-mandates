@@ -1,6 +1,9 @@
 # BLACKOUT — demo script (under 3 minutes)
 
-Two ways to present it. The recorded video (`media/blackout-public-demo.mp4`) is a **time-lapse of a real public run**:
+Two ways to present it. The recorded video is a **time-lapse of a real public run** — with text-to-speech voice-over and
+music in `media/blackout-public-demo-narrated.mp4` (3 min 50 s, script in [media/VOICEOVER.md](media/VOICEOVER.md)), or
+silent in `media/blackout-public-demo.mp4` (2 min 18 s, timings below) for a presenter speaking live, optionally over
+`media/blackout-demo-music.m4a` at low volume:
 every frame is a capture of the dashboard reading the public testnet contracts, compressed in time and captioned. It is
 labelled as such in the video. For a live presentation, use the same order with the commands at the end.
 
