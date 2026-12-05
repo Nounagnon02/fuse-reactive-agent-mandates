@@ -85,7 +85,7 @@ BLACKOUT lending pool (Base) `0xcCFd94F1Cd1E2Bbe7717Fc6533D42FA8BE5e457F`.
 
 ## Craft
 
-- 119 automated tests (contracts, runtime, HTTP, wallet client, regressions found in review), CI on GitHub.
+- 122 automated tests (contracts, runtime, HTTP, wallet client, seeded property tests, regressions found in review), all passing in GitHub CI.
 - A dashboard that labels every item as public / local simulation / injected fault, and degrades to "not verified"
   instead of showing stale authorization when reads fail.
 - Comparison with two controls behind the same pool code: a naive relay (no expiry) and a freshness + valid-status gate.
